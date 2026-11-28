@@ -41,7 +41,7 @@
 - 提案節奏：提前 6–8 週送審（LINE 審核 1–3 週），故春節案 12 月中旬前發出
 
 ## 本輪待辦（人審後執行）
-- [ ] 用戶執行：LINE OA 目錄抓 5 家咖啡廳名單（10 分鐘）→ 用 pitch 文件 LINE 短版發訊息
+- [ ] 用戶執行：發射隊列 5 封（見 `b2b-outreach-queue.md`，已具名 + 文案複製貼上），再從 PRO360 / LINE OA 目錄補 5 家咖啡廳
 - [ ] 代銷渠道：Email 長版寄 LINE Biz-Solutions 聯繫頁
 - [ ] 聯名：選 1 個區域（建議：先找自家所在城市的產業公會），1 篇介紹文投 FB 社團
 - [ ] 收據：任何回覆 → `revenue.json` 加 `b2b_commissions` 條目（pitch 文件 SOP）
