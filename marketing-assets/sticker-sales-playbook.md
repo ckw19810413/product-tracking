@@ -29,7 +29,9 @@
 | 1 | 選 1 組 8 張入門包設為「每日免費／免費領取」，導流作者頁 | 使用者＋cowork | 商店頁出現免費位 |
 | 2 | 前 10 組在架包重做主圖：同角色 3 聯 + 情境大字 | cowork（flux-schnell 出圖 + APNG 規格） | 主圖 CTR 可比較（商店後台） |
 | 3 | 標題補情境關鍵字（上班／收到／晚安／催稿） | cowork 批量改 | 搜尋「上班」可見我們 3 組以上 |
-| 4 | 確認全數 67 組的銷售區域含 TW＋JP＋TH（三大市場） | API sweep 檢查 areaCodes | 缺區補上 |
+| 4 | 確認全數 67 組的銷售區域含 TW＋JP＋TH（三大市場） | API sweep 檢查 areaCodes | 缺區補上 ✅ 2026-11-29 sweep 確認全數通過，無缺區 |
+
+> 執行細節（標題改寫表 15 組、Top-10 主圖 flux-schnell prompt seed、免費包結構、10 分鐘 checklist）：`marketing-assets/p0-title-and-mainimage-spec.md`
 
 ### P1 — 短影片漏斗（D1 既有節奏升級）
 - 維持 4 clips/天（cowork 產 1080×1920@30fps），內容改為**聊天情境示範**：LINE 對話視窗 + 貼圖飛出效果，每支只示範 1 組。
