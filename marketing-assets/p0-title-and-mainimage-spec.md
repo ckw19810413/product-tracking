@@ -54,6 +54,8 @@
 
 **製片流程**：ComfyUI flux-schnell 出 320×270 → 手動補氣泡文字（保证 readable 字距）→ 轉 APNG ≤290KB → 上傳覆蓋主圖。每組 2 候選圖 A/B，7 日後比 CTR 留勝者。
 
+**狀態（2026-11-29）**：Top-10 A/B 候選圖已生成並入庫 `marketing-assets/main-image-redo/{id}/A.png、B.png`（1024×864）+ `*_320.png`（320×270），flux-schnell、空氣泡出圖、氣泡文字留待手動補字。見該目錄 README。
+
 ## 3. 每日免費包 Spec（獲客貨幣，約 1 免費 : 4 付費）
 
 - **結構**：5 包 × 8 貼圖，從既有素材裁切，零新增產製
