@@ -191,14 +191,27 @@
       "submitted_at": "2026-11-28T18:22:45+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api confirmationStatus=waiting_for_review; 40 stickers; insurance zip tol=48; original 49526726 now on_sale"
+      "notes": "api confirmationStatus=waiting_for_review as of 2026-11-29 sweep; 40 stickers; insurance zip tol=48; original 49526726 now on_sale"
+    },
+    "line_whale_paopao_vol4": {
+      "name": "Whale Paopao 居家恋爱 第四彈 (set 49573445)",
+      "name_en": "Whale Paopao: Cozy Home Love 4",
+      "line_set_id": "49573445",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49573445",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "in_review",
+      "submitted_at": null,
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "animation set, tier 2, campaign 824 'Love Days Sticker'; first confirmed in api/v2 sweep 2026-11-29 00:30 as waiting_for_review; uploaded by 12h rotation after 11/28 20:15 sweep"
     }
   },
   "line_sticker_sets_meta": {
     "channel": "line_creators_tw",
     "fx": "jpy",
     "payout_note": "LINE Pay creator payout settles in JPY; >JPY 1,000 threshold, ~90-day lag",
-    "as_of": "2026-11-28T20:15:00+08:00",
-    "catalog_note": "api/v2/sticker shows ~59 sets in account (incl. many older sets not tracked here); statuses refreshed from api/v2/sticker on 2026-11-28. Direct /sticker/<id> URL probe renders dashboard body for on-sale sets — use API for status, not URL probe."
+    "as_of": "2026-11-29T00:36:00+08:00",
+    "catalog_note": "api/v2/sticker shows 66 sets in account (incl. many older sets not tracked here); statuses refreshed from api/v2/sticker on 2026-11-29 00:30 via cookie file check (cookie at ~/.priv/line_creators_cookies.json, user-verified login 11/29 00:09). Distribution: 58 ready_for_sale, 3 waiting_for_review, 3 in_review_1, 1 in_review_3, 1 editing. Direct /sticker/<id> URL probe renders dashboard body for on-sale sets — use API for status, not URL probe."
   }
 }
