@@ -35,7 +35,7 @@
     }
   },
   "weekly_revenue": [],
-  "last_updated": "2026-11-28 20:15:00",
+  "last_updated": "2026-11-29 17:40:00",
   "line_sticker_sets": {
     "line_mochi_shiba_vol1": {
       "name": "麻糬柴犬系列 第一彈 (set 49342233)",
@@ -257,13 +257,25 @@
       "sales_count": 0,
       "revenue_jpy": 0,
       "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): waiting_for_review"
+    },
+    "49590108": {
+      "id": 49590108,
+      "title": "Peach Lop Bunny Sweet Daily Vol. 3",
+      "status": "pending",
+      "notes": "waiting_for_approve (new set found in 2026-11-29 ~09:40 UTC sweep; not yet in ledger)"
+    },
+    "49573445": {
+      "id": 49573445,
+      "title": "Whale Paopao: Cozy Home Love 4",
+      "status": "pending",
+      "notes": "waiting_for_approve (was waiting_for_review in 06:38 UTC sweep; 2026-11-29 ~09:40 UTC)"
     }
   },
   "line_sticker_sets_meta": {
     "channel": "line_creators_tw",
     "fx": "jpy",
     "payout_note": "LINE Pay creator payout settles in JPY; >JPY 1,000 threshold, ~90-day lag",
-    "as_of": "2026-11-29T06:38:00+00:00",
-    "catalog_note": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (daily cookie-file reminder): 68 sets total. Distribution: 62 ready_for_sale, 3 in_review_1, 2 waiting_for_review, 1 editing. Changes vs 06:00 UTC sweep: billing/payout gate cleared — 49541865 Polar Bear Xiuxiu: Winter Love Dates, 49558286 Grumpy Little Frog Vol.2, 49566264 Wool Felt Tabby Cat Vol.2, 49575847 Peach Lop Bunny Vol.2 all moved waiting_for_approve -> ready_for_sale (user completed creator billing setup). Still pending: 49573445 Whale Paopao Vol.4 (waiting_for_review), 49513803/49372819/49342233 (in_review_1), 49336509 (editing)."
+    "as_of": "2026-11-29T09:40:00+00:00",
+    "catalog_note": "api/v2/sticker sweep 2026-11-29 ~09:40 UTC: 68 sets total. Distribution: 62 ready_for_sale, 3 in_review_1, 2 waiting_for_approve (49590108, 49573445), 1 editing (49336509). 49590108 + 49573445 added to ledger as pending."
   }
 }
