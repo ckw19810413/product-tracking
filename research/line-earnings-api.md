@@ -66,6 +66,14 @@ One command after a cookie refresh: `python3 scripts/line-earnings-probe.py`
 preserves last-known-good payloads on failure; `--max-pages N` controls history paging).
 Verified session-dead path on 2026-11-29 (cookie mtime 11-28 → HTTP 500 signature, exit 3).
 
+Post-capture ingest: `scripts/line-earnings-ingest.py` (2026-11-30).
+Reads `data/line-earnings.json`; if the latest probe record is live it merges a
+`line_earnings` entry into `data/revenue.json` (raw payloads captured verbatim +
+pattern-matched summary: total_revenue / available_amount / currency / threshold /
+status / units / period), atomic write, all existing ledger keys preserved.
+Exit 0 ingested / 2 bad input / 3 probe record not live (re-login + re-probe first).
+`--dry-run` prints the would-be summary without touching the ledger.
+
 ## Standing constraints
 
 - Ledger `data/revenue.json` keys = `str(id)`, enum `on_sale | in_review | pending`.
