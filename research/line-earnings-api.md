@@ -60,6 +60,12 @@ GET `revenue_share_history` + `requested_history` (follow `page` until empty),
 base `/payment_request` for account health; strip JSONP guard; append new rows to
 `data/line-earnings.json`; report delta vs previous day to user.
 
+Executable probe: `scripts/line-earnings-probe.py` (2026-11-30 pre-staged).
+One command after a cookie refresh: `python3 scripts/line-earnings-probe.py`
+(exits 0 live / 2 operational error / 3 session-dead; writes `data/line-earnings.json`,
+preserves last-known-good payloads on failure; `--max-pages N` controls history paging).
+Verified session-dead path on 2026-11-29 (cookie mtime 11-28 → HTTP 500 signature, exit 3).
+
 ## Standing constraints
 
 - Ledger `data/revenue.json` keys = `str(id)`, enum `on_sale | in_review | pending`.
