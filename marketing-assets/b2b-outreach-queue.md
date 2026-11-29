@@ -43,6 +43,7 @@
 
 ### #4 寵物好事 MroBoss（寵物品牌，B 渠道，更新案）
 - **定位**：已有 LINE 企業貼圖下載活動（LINE 案例 tw.linebiz.com/case-study/20231207-MroBoss/）→ 不是「從零」pitch，是「下一批 / 年度更新」pitch：既有貼圖的續集 + 節慶包。
+- **升級版**：春節包提案文案 + 40 張情境草稿 + 時程倒推，見 [b2b-cny-proposal.md](./b2b-cny-proposal.md) §3.1（硬期限 12/12）。
 - **渠道**：LINE OA / 官網表單
 - **訊息（短版）**：
 
