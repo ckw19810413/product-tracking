@@ -32,6 +32,36 @@
       "sales_count": 0,
       "revenue": 0,
       "notes": ""
+    },
+    "gumroad_peach_bunny_bundle": {
+      "name": "水蜜桃垂耳兔 甜心日常套組 (Gumroad)",
+      "gumroad_url": "",
+      "price": 9.5,
+      "currency": "USD",
+      "status": "pending",
+      "sales_count": 0,
+      "revenue": 0,
+      "notes": "SKU copy ready: marketing-assets/gumroad-sticker-skus.md; 80 張 PNG/APNG + 桌布; 上架日待填"
+    },
+    "gumroad_mochi_shiba_bundle": {
+      "name": "麻糬柴犬 軟萌日常套組 (Gumroad)",
+      "gumroad_url": "",
+      "price": 7.5,
+      "currency": "USD",
+      "status": "pending",
+      "sales_count": 0,
+      "revenue": 0,
+      "notes": "SKU copy ready: marketing-assets/gumroad-sticker-skus.md; 40 張 PNG/APNG + 桌布; Vol.1 審核通過後補入並送已買者"
+    },
+    "gumroad_office_moods_bundle": {
+      "name": "辦公室厭世動物 情緒貼圖大全 (Gumroad)",
+      "gumroad_url": "",
+      "price": 16.0,
+      "currency": "USD",
+      "status": "pending",
+      "sales_count": 0,
+      "revenue": 0,
+      "notes": "SKU copy ready: marketing-assets/gumroad-sticker-skus.md; 旗艦包 160 張 (水豚 V1/V2 + 青蛙 V1/V2); 水豚 Vol.2 審核中"
     }
   },
   "weekly_revenue": [],

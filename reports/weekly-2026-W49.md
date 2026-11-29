@@ -88,7 +88,7 @@
 - [ ] 用戶：發出 5 封 B2B（MroBoss 優先，春節時間最緊）
 - [ ] 用戶：上傳 20 張 `*_txt_320.apng` 主圖 A/B（P0）＋截 CTR 基線寫入帳本
 - [ ] 用戶：11/30 發 clips 05–08；12/1–12/4 依 queue 續發 09–24
-- [ ] 用戶：3 支 Gumroad SKU 掛牌（貼圖包數位商品化）
+- [ ] 用戶：3 支 Gumroad SKU 掛牌（貼圖包數位商品化；**文案已就緒** `marketing-assets/gumroad-sticker-skus.md`：Peach Lop 80 張 $9.50／Mochi Shiba 40 張 $7.50／Office Moods 160 張 $16，每支 5–10 分鐘，含 ZIP 打包規格）
 - [ ] cowork：LINE OA 啟動（P2，好友 0 是最大結構缺口）
 - [ ] cowork：跨年包 12/10、跨年免費包 12/29 產製排程確認
 - [ ] 定稿本報：以 11/30 sweep 更新 LINE 快照、填入 Day 1 影片數據、Gumroad 實測值
