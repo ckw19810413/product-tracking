@@ -95,5 +95,20 @@
 
 ---
 
+### 產線上傳佇列（待 cookie 刷新後補傳；11/30 02:50 記錄）
+
+| pack_id | 張數 | 狀態 | 備註 |
+|---------|------|------|------|
+| cream-otter-cozy-20261128-0001 | 40 | 未上傳（rc 5） | 11/28 首次 upload_failed |
+| peach-bunny-sweet-20261129-0000 | 40 | 未上傳（rc 5） | 11/29 00:38 失敗 |
+| peach-bunny-sweet-20261129-1203 | 40 | 未上傳（rc 5） | 11/29 12:39 重試仍失敗 |
+| felt-penguin-chubby-20261130-0001 | 40 | 未上傳（rc 3 auth_checkpoint） | 11/30 00:45；theme_index 6 |
+
+- 阻塞原因：`~/.priv/line_creators_cookies.json` session 失效（11/28 23:55 起），cowork 產線連 3 日無法 submit。
+- 解除動作：用戶於 `http://localhost:6868/line-login.html` 重新登入 → 上述 4 包依序補傳（peach-bunny 取 1203 版本即可，0000 可跳過）。
+- 補傳成功後：寫入 LINE sweep 新組數、更新 W50 報告與 `data/revenue.json` 的 `line_sticker_sets`。
+
+---
+
 *資料來源: LINE Creators API sweep（cookie 檔，11/29 06:38 UTC）＋ marketing-assets 追蹤表*
 *生成時間: 2026-11-29 17:05 CST（草稿；11/30 09:00 rollup 定稿）*
