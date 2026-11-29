@@ -35,21 +35,21 @@
 
 ## 3. 證明點（Proof Points — 發送前核實）
 
-- LINE Creators 帳號實檔 **67 組貼圖在架**（58 組 ready_for_sale，含 LINE 特輯 premium 參與）— 2026-11-29 api/v2/sticker sweep
-- 追蹤帳本 13 組：9 組 on_sale + 4 組審查中（`data/revenue.json`）
+- LINE Creators 帳號實檔 **68 組貼圖在架**（62 組 ready_for_sale，含 LINE 特輯 premium 參與）— 2026-11-29 api/v2/sticker sweep
+- 追蹤帳本 17 組：12 組 on_sale + 5 組審查中（`data/revenue.json`）
 - 20+ 原創角色線（水豚、青蛙、馬鈴薯小鴨、奶油水獺、鯨魚 Paopao…），靜態＋動畫兩條線都有實績
 - 40 張／包、2–3 週交付為既有產能（12 小時排程產線持續出包）
 - IP 保證：全部原創角色，無授權第三方素材；客戶取得最終素材的商用權
 - 生產流程：AI 輔助生成 + 手工精修 + IP 檢查（ai_generated_checked），時程與品質可控
 
-> ⚠️ 對客戶文案時只用「67 組在架、58 組銷售中、特輯參與」，不說 0 銷量事實，也不虛報銷量。
+> ⚠️ 對客戶文案時只用「68 組在架、62 組銷售中、特輯參與」，不說 0 銷量事實，也不虛報銷量。
 
 ## 4. 外聯模板
 
 ### 4.1 短版（LINE / IG DM，<80 字）
 
 > 你好！我們是 LINE 貼圖吧工作室，幫官方帳號做專屬貼圖吧（40 張、含動畫，2–3 週交付）。
-> LINE 帳號上已經有 58 組貼圖在賣、參與 LINE 特輯。
+> LINE 帳號上已經有 62 組貼圖在賣、參與 LINE 特輯，作品可看 store.line.me/stickershop/author/6564520。
 > 如果貴官方帳號想開貼圖吧（或是更新一批新貼圖），可以約 30 分鐘看看我們的作品集＋免費幫你出一張概念圖？
 
 ### 4.2 長版（Email）
@@ -63,7 +63,7 @@
 **我們做什麼**：把貴品牌角色變成 40 張 LINE 貼圖（可含 APNG 動畫），完成 LINE 審查上架，之後官方帳號粉絲可直接購買使用 — 對貴帳號是一個新的互動＋收入來源。
 
 **為什麼是我們**：
-- 實績：LINE 帳號 67 組貼圖在架（58 組銷售中、參與 LINE 特輯），40 張／包、2–3 週交付是我們的標準產能
+- 實績：LINE 帳號 68 組貼圖在架（62 組銷售中、參與 LINE 特輯），40 張／包、2–3 週交付是我們的標準產能
 - 全部原創角色與素材，IP 乾淨，最終素材商用權歸貴公司
 - 流程固定：brief → 角色定稿 → 40 張貼圖 → LINE 上架 → 首月數據報告
 
@@ -72,12 +72,12 @@
 **下一步**：約 30 分鐘線上簡報，我們免費幫貴角色出一張概念草圖給你先看看風格。
 
 謝謝！
-[署名：LINE Creators 頁面連結]
+[署名：https://store.line.me/stickershop/author/6564520]
 [支援／聯絡：ko-fi.com/ytstories0413]
 
 ### 4.3 英文短版（海外品牌／代營運）
 
-> Hi — we build custom LINE sticker shops for official accounts: 40 stickers (static + APNG animation) per pack, 2–3 week delivery, LINE review handled. We currently have 58 packs live on our LINE Creators account, including LINE premium collection participation. Happy to send a one-pager and a free concept sketch of your character — 30 min call?
+> Hi — we build custom LINE sticker shops for official accounts: 40 stickers (static + APNG animation) per pack, 2–3 week delivery, LINE review handled. We currently have 62 packs live on our LINE Creators account, including LINE premium collection participation. Happy to send a one-pager and a free concept sketch of your character — 30 min call?
 
 ## 5. 目標名單策略（First 5 Prospects）
 
