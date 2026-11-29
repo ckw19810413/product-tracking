@@ -1,0 +1,16 @@
+{
+  "description": "Cumulative TikTok/Shorts clip-view ledger. Feeds the 12/04 kill-criterion pre-check (threshold: total < 5,000 views -> early re-evaluation; full kill criterion = <10 sales in 4 weeks AND <5k clip views).",
+  "launch_day1": "2026-11-29",
+  "pre_check_date": "2026-12-04",
+  "threshold_total_views": 5000,
+  "entries": [
+    {
+      "date": "2026-11-30",
+      "tiktok_total": null,
+      "shorts_total": null,
+      "total": null,
+      "source": "stub-created-by-agent",
+      "note": "Launch Day 1. No view totals reported yet; fill from user-reported TikTok/Shorts numbers as they arrive."
+    }
+  ]
+}
