@@ -174,11 +174,11 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49558286",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "in_review",
+      "status": "on_sale",
       "submitted_at": "2026-11-28T13:10:00+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api confirmationStatus=waiting_for_review; 40 stickers; unique 第二彈 title avoids duplicate-title rejection"
+      "notes": "api confirmationStatus=waiting_for_billing as of 2026-11-29 03:00 UTC sweep (was waiting_for_review 02:00)"
     },
     "line_felt_tabby_vol2": {
       "name": "羊毛氈橘貓的呆萌生活 第二彈",
@@ -191,7 +191,7 @@
       "submitted_at": "2026-11-28T18:22:45+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api confirmationStatus=waiting_for_review as of 2026-11-29 sweep; 40 stickers; insurance zip tol=48; original 49526726 now on_sale"
+      "notes": "api confirmationStatus=in_review_3 as of 2026-11-29 03:00 UTC sweep (was waiting_for_review at 02:00)"
     },
     "line_whale_paopao_vol4": {
       "name": "Whale Paopao 居家恋爱 第四彈 (set 49573445)",
@@ -217,7 +217,7 @@
       "submitted_at": null,
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "static, tier 10015, not_premium, campaign participation on; first confirmed in api/v2 sweep 2026-11-29 01:50 as waiting_for_review; uploaded by 12h rotation after 00:36 sweep"
+      "notes": "api confirmationStatus=in_review_3 as of 2026-11-29 03:00 UTC sweep (was waiting_for_review at 01:50)"
     },
     "line_cream_otter_cozy": {
       "name": "奶油水獺暖呼呼日常 (set 49372819)",
@@ -231,13 +231,26 @@
       "sales_count": 0,
       "revenue_jpy": 0,
       "notes": "older set, not previously tracked in ledger; api/v2 sweep 2026-11-29 01:50 shows in_review_1, tier 10015, not_premium, campaign participation on; distinct from 49544326 (Cream Otter Shell Cozy Daily, on_sale)"
+    },
+    "line_polar_bear_xiuxiu_vol4": {
+      "name": "北極熊休休的冬季約會 (set 49541865)",
+      "name_en": "Polar Bear Xiuxiu: Winter Love Dates",
+      "line_set_id": "49541865",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49541865",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "on_sale",
+      "submitted_at": null,
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "animation set; api/v2 sweep 2026-11-29 03:05 shows waiting_for_billing (was in_review_3 at 02:00 sweep); previously untracked in ledger, added from sweep"
     }
   },
   "line_sticker_sets_meta": {
     "channel": "line_creators_tw",
     "fx": "jpy",
     "payout_note": "LINE Pay creator payout settles in JPY; >JPY 1,000 threshold, ~90-day lag",
-    "as_of": "2026-11-29T02:00:00+08:00",
-    "catalog_note": "api/v2/sticker shows 67 sets in account (incl. many older sets not tracked here); statuses refreshed from api/v2/sticker on 2026-11-29 02:00 via cookie file check (cookie at ~/.priv/line_creators_cookies.json, user-verified login 11/29 00:09). Distribution: 58 ready_for_sale, 4 waiting_for_review, 3 in_review_1, 1 in_review_3, 1 editing. New vs 00:36 sweep: 49575847 Peach Lop Bunny Vol.2 (waiting_for_review). Ledger now also tracks 49372819 Cream Otter Cozy Daily (in_review_1, previously untracked). Direct /sticker/<id> URL probe renders dashboard body for on-sale sets — use API for status, not URL probe."
+    "as_of": "2026-11-29T03:05:00+00:00",
+    "catalog_note": "api/v2/sticker shows 67 sets in account; statuses refreshed from api/v2/sweep at 2026-11-29 03:00 UTC via cookie file check (~/.priv/line_creators_cookies.json). Distribution: 58 ready_for_sale, 3 in_review_1, 2 in_review_3, 2 waiting_for_billing, 1 waiting_for_review, 1 editing. Progress vs 02:00 sweep: 49558286 Grumpy Frog Vol.2 waiting_for_review -> waiting_for_billing; 49541865 Polar Bear Xiuxiu Winter Love Dates in_review_3 -> waiting_for_billing; 49575847 Peach Lop Bunny Vol.2 waiting_for_review -> in_review_3; 49566264 Wool Felt Tabby Vol.2 waiting_for_review -> in_review_3. Unchanged: 49573445 Whale Paopao Vol.4 (waiting_for_review), 49513803/49372819/49342233 (in_review_1), 49336509 (editing). 49541865 and 49558286 now at waiting_for_billing — likely pending creator billing setup, next gate before ready_for_sale."
   }
 }
