@@ -74,6 +74,7 @@
 
 - LINE 審核 1–3 週，提案要提前 6–8 週 → **春節貼圖包提案 12 月中旬前送出的最後期限是 12/12 前後**。
 - 任何回覆 → `data/revenue.json` 加 `b2b_commissions` 條目（pitch 文件 §6 SOP），週報 B2B 段記 `date | prospect | channel | status | 備註`。
+- 未回覆 → 12/06 追一輪：複製貼上 [b2b-chase-1206.md](./b2b-chase-1206.md)（MroBoss 第一，同一 case 回貼，不新開）。
 
 ---
 Built by @slashman413 · [Kofi](https://ko-fi.com/ytstories0413)

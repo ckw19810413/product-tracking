@@ -72,7 +72,7 @@
 1. `data/revenue.json` 加 `b2b_commissions` 條目：`{client, set: "cny-<client-slug>", price_ntd, status: "in_production"}`（pitch 文件 §6）。
 2. 週報 B2B 段記 `date | prospect | channel | status | 備註`。
 3. 開案 → 走 12h rotation 產線（角色定稿 12/19 前），產出 zip 交 LINE 審查；上架後收客戶首月數據截圖存 `reports/`。
-4. 未回覆 → 12/06 前再追一輪（同一訊息，不新開 case）。
+4. 未回覆 → 12/06 前再追一輪（同一訊息，不新開 case）。追訊文案已預備好：[b2b-chase-1206.md](./b2b-chase-1206.md)（MroBoss 第一，各 1 行追加時效行，12/09 為最後開案日）。
 
 ---
 
