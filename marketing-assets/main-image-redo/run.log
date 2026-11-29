@@ -1,0 +1,22 @@
+OK   48303994/A: text '下班' size=14 bbox=(250, 59, 291, 99) apng=82566B
+OK   48303994/B: text '下班' size=32 bbox=(32, 22, 119, 107) apng=77684B
+OK   48590420/A: text '哈' size=32 bbox=(14, 14, 83, 79) apng=123311B
+OK   48590420/B: text '哈' size=30 bbox=(25, 40, 89, 102) apng=111682B
+OK   48617027/A: text '收到' size=17 bbox=(20, 15, 67, 59) apng=119138B
+OK   48617027/B: text '收到' size=15 bbox=(34, 50, 80, 95) apng=122303B
+OK   49390325/A: text '收到' size=23 bbox=(14, 13, 79, 71) apng=115595B
+OK   49390325/B: text '收到' size=20 bbox=(41, 50, 96, 103) apng=104735B
+OK   49402751/A: text '撒嬌' size=21 bbox=(31, 114, 91, 164) apng=92901B
+OK   49402751/B: text '撒嬌' size=22 bbox=(55, 120, 114, 185) apng=77210B
+SKIP 49451304/A: no bubble detected (manual text needed)
+OK   49451304/B: text '呆' size=49 bbox=(32, 43, 141, 136) apng=77512B
+OK   49464117/A: text '喵' size=29 bbox=(27, 109, 103, 167) apng=83393B
+OK   49464117/B: text '喵' size=28 bbox=(38, 52, 104, 108) apng=84002B
+OK   49495462/A: text '摸摸' size=18 bbox=(14, 21, 65, 93) apng=87466B
+OK   49495462/B: text '摸摸' size=15 bbox=(259, 38, 301, 79) apng=98806B
+SKIP 49510772/A: no bubble detected (manual text needed)
+OK   49510772/B: text '喜歡你' size=15 bbox=(133, 137, 197, 184) apng=56178B
+OK   49526726/A: text '收到' size=38 bbox=(15, 60, 116, 151) apng=125602B
+OK   49526726/B: text '收到' size=26 bbox=(37, 45, 109, 113) apng=130657B
+49510772 OK 2026-11-29T09:36:09+08:00
+49510772/A OK box=(36,68,104,109) size=17 apng=63397B 2026-11-29T10:25:20+08:00

@@ -52,9 +52,9 @@
 | 9 | 49402751 Peach Lop Bunny | `peach-colored lop bunny, big soft ears, speech bubble "撒嬌", tiny peach prop, solid peach background, kawaii sticker key visual, 320x270` |
 | 10 | 49526726 Wool Felt Tabby | `wool felt textured tabby cat, chunky plush look, speech bubble "收到", yarn ball prop, solid lavender background, kawaii sticker key visual, 320x270` |
 
-**製片流程**：ComfyUI flux-schnell 出 320×270 → 手動補氣泡文字（保证 readable 字距）→ 轉 APNG ≤290KB → 上傳覆蓋主圖。每組 2 候選圖 A/B，7 日後比 CTR 留勝者。
+**製片流程**：ComfyUI flux-schnell 出 320×270（空氣泡）→ `add_bubble_text.py` 事後疊 CJK 氣泡文字（自動偵測 + 必要時手動 bbox）→ 單幀 APNG ≤290KB → 上傳覆蓋主圖。每組 2 候選圖 A/B，7 日後比 CTR 留勝者。
 
-**狀態（2026-11-29）**：Top-10 A/B 候選圖已生成並入庫 `marketing-assets/main-image-redo/{id}/A.png、B.png`（1024×864）+ `*_320.png`（320×270），flux-schnell、空氣泡出圖、氣泡文字留待手動補字。見該目錄 README。
+**狀態（2026-11-29）**：Top-10 A/B 候選圖已生成並入庫 `marketing-assets/main-image-redo/{id}/A.png、B.png`（1024×864）+ `*_320.png`（320×270）+ **`*_txt_320.{png,apng}` 氣泡文字已自動補上（20/20 變體，均 320×270、單幀 APNG ≤290KB、近白 sanity 通過）**。剩最後一步：上傳 LINE 創作者後台替換主圖（每組 A/B 各傳一半做 CTR 比對）→ 7 日後比 CTR 留勝者。見該目錄 README。
 
 ## 3. 每日免費包 Spec（獲客貨幣，約 1 免費 : 4 付費）
 
