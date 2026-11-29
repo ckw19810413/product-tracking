@@ -54,8 +54,8 @@
 - [ ] 用戶：5 封 B2B 首發（queue #1–5）→ 12/06 未回覆追一輪（`marketing-assets/b2b-chase-1206.md`）
 - [ ] 用戶：Day-1/Day-2 clips（01–06）TikTok + Shorts 發布、總觀看寫入 `data/clip-views.json`
 - [ ] 用戶：LINE 後台完成 49558286 / 49541865 家族 billing 設置確認
-- [ ] 產線：跨年包 12/10、跨年免費包 12/29（cowork）
-- [ ] 產線：表情回應短文案包（playbook §4 L2，9.4M MAU 表情回應窗口）
+- [ ] 產線：跨年包 12/10、跨年免費包 12/29（cowork，spec：`production/pack-specs/nye-2026-pack-spec.md`、`production/pack-specs/free-pack-spec.md`）
+- [ ] 產線：表情回應短文案包（playbook §4 L2，9.4M MAU 表情回應窗口；spec：`production/pack-specs/reply-pack-spec.md`）
 
 ---
 
