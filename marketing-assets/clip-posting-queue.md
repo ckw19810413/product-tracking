@@ -211,3 +211,5 @@
 | 12/4 | 24 晚安～ | | | | | |
 
 KPI：本週目標 20k views（W4 KPI）；kill 門檻 = 4 週 <5k clip views。
+
+**觀看數 ledger**：每批貼完後把 TikTok/Shorts 累計觀看數寫入 `data/clip-views.json`（`{date, tiktok_total, shorts_total, total, source}`，source 標明 "user-reported" 或 "TikTok analytics"）。12/04 kill-criterion pre-check（Day 6 預檢）會讀此檔對照 5k 門檻。
