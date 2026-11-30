@@ -5,7 +5,8 @@
 **資料來源:** LINE Creators API sweep（cookie 檔）／Gumroad API（slashmaster6）／marketing-assets 追蹤表
 
 > 本檔為預建骨架；由 W50 rollup 排程（12/07 09:00+08）定稿，以當週 sweep / earnings probe 實測值更新。
-> 前週（W49）基線：68 組在架、62 組銷售中、0 銷售；Gumroad 0 訂單；B2B 0 成交。
+> 前週（W49）基線：68 組在架、62 組銷售中；**LINE 實際銷售並非 0** — 最後一次 live 讀取（11/30 13:34+08，cowork task e69164b1）：MTD **¥723 ≈ NT$149.46**（FX 0.206718），頂組：北極熊秀秀・療癒拍拍抱抱動起來（48780691）¥389、小鯨魚泡泡動態語音 ¥186；特輯 824（12/13 截止）4 組已入、特輯 841（2027/1/8 截止）1 組；sends/usage 全 0（異常待查）。完整數字見 `data/line-revenue-snapshot-2026-11-30.json`。Gumroad 0 訂單；B2B 0 成交。
+> LINE 該 session 當晚死亡（probe exit 3、端點 500），11/30 15:50+08 起所有 earnings 讀數不可用，重登前 LINE 收入只能引用上列 snapshot。
 
 ---
 
@@ -27,8 +28,8 @@
 
 | 指標 | 數值 |
 |------|------|
-| LINE 貼圖月收入 | NT$0（基線；billing 閘門已解，等待首單） |
-| LINE 收入 API 實測 | 依 `data/line-earnings.json` 最新記錄（exit 0 時填 delta） |
+| LINE 貼圖月收入 | 最後 live 讀取（11/30 13:34）MTD ¥723 ≈ NT$149；session 死亡中，定稿時以重登後 probe 補齊 |
+| LINE 收入 API 實測 | 11/30 15:50 起 session-dead（全端點 500）→ 定稿前重登；參考 `data/line-revenue-snapshot-2026-11-30.json`＋`data/line-earnings.json` |
 | Gumroad 月收入 | $0.00（SKU 仍待用戶手動登記 3 支：$9.50/$7.50/$16） |
 | B2B 委案 | 0（春節案管道：MroBoss 主目標、12CM / DogCat Star / Digital Origin / Sky Digital 備援） |
 | 目標 Mix（30k 月收） | LINE ~NT$15k + Gumroad ~NT$7k + B2B ~NT$7k（M3 = 春節檔 12/29 週） |
@@ -44,7 +45,7 @@
 | OA 好友 | 0 | 500 目標推進中 | |
 | 短影片週觀看 | 0（Day-1 11/29 起） | 20k 目標；12/04 預檢 <5k 即觸發復評 | |
 | B2B 發出 / 成交 | 0 / 0 | 5 發 + 12/06 追一輪 → 春節案 ≥1 開案（12/12 前） | |
-| 月收入 | NT$0 | NT$1k–2k（M2 下沿）→ NT$8k–15k（M3 春節檔） | |
+| 月收入 | NT$149（LINE 實測 11/30） | NT$1k–2k（M2 下沿）→ NT$8k–15k（M3 春節檔） | |
 
 ---
 

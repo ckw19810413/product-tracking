@@ -1,10 +1,10 @@
 {
-  "probed_at_utc": "2026-11-30T06:38:27.139187+00:00",
+  "probed_at_utc": "2026-11-30T07:49:13.996066+00:00",
   "seller_token": "W92XqLPqBOQfJ2Ro",
   "cookie_file_mtime_utc": "2026-11-30T05:31:07.822713+00:00",
   "cookie_count": 16,
   "status": "session_dead",
   "endpoints": {},
-  "cookie_age_hours": 1.12,
+  "cookie_age_hours": 2.3,
   "error": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/seller: HTTP 500 session-dead variant — re-login at http://localhost:6868/line-login.html"
 }
