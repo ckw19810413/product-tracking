@@ -3,10 +3,15 @@
 唯一使用者動作：於 `http://localhost:6868/line-login.html` 重新登入，
 會自動覆寫 `~/.priv/line_creators_cookies.json`（18 cookies；本檔是 LINE 創作者自動化的唯一來源，cookie-only，不用 playwright）。
 
-## 確認 cookie 已更新
+## 確認 cookie 已更新（以服務狀態為準，勿只看 mtime）
 ```bash
-stat -c '%y' ~/.priv/line_creators_cookies.json   # mtime 應為剛登入時間
+curl -s http://localhost:6868/line-login/status.json | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['status'])"
+# LOGGED_IN = 掃描完成、cookie 已寫回檔案 → 進入代理端序列
+# WAITING_SCAN / PIN_REQUIRED = 尚未完成 → 等使用者掃描
 ```
+注意：服務重啟或 QR 刷新時也可能重寫 cookie 檔（例：11/30 13:31 重啟，
+檔從 18 收縮為 16 個 cookie，但 probe 仍 exit 3）——mtime 變化 ≠ 登入成功。
+真正的完成訊號是 status=LOGGED_IN 且 `line-earnings-probe.py` exit 0。
 
 ## 代理端序列（cookie 刷新後照此執行）
 1. `python3 scripts/line-earnings-probe.py`（exit 0 = live；3 = 仍舊失效，回上面重登）

@@ -13,7 +13,7 @@
 
 | 日期 | 節點 | 狀態 / 備註 |
 |------|------|------|
-| 12/04 | Kill-criterion 預檢查（總觀看 <5k → 提前復評） | `schedule-7bb349b0` 已排程；產出 `reports/kill-precheck-2026-12-04.md` |
+| 12/04 | Kill-criterion 預檢查（總觀看 <5k → 提前復評） | `schedule-7bb349b0` 已排程；執行 `python3 scripts/kill-precheck.py`（exit 0=未觸發 / 1=KILL 或 EARLY RE-EVAL / 2=INCONCLUSIVE）→ 產出 `reports/kill-precheck-2026-12-04.md` |
 | 12/06 | B2B 未回覆追一輪（`b2b-chase-1206.md`，MroBoss 第一） | `schedule-a0d4b6a5` 已排程 |
 | **12/09** | 春節案最後開案日（1/26 上架還來得及的最後開案日） | MroBoss CNY 案若未開案 → 該家春節案關窗、改排 2 月開工包 |
 | 12/10 | 跨年包上架（cowork 產線，排程中） | W49 行動項 |
