@@ -22,8 +22,8 @@
 
 | 產品 | 價格 | 銷售量 | 收入 | 狀態 |
 |------|------|--------|------|------|
-| B2B AI Implementation — $1,250 Kickoff Deposit (50% of $2,500 Sprint) | $1,250 | 0 | $0.00 | ⚠️ 待檢查 |
-| B2B AI Workflow Builder Implementation — $2,500 Fixed-Scope Sprint | $2,500 | 0 | $0.00 | ⚠️ 待檢查 |
+| B2B AI Implementation — $1,250 Kickoff Deposit (50% of $2,500 Sprint) | $1,250 | 0 | $0.00 | 📋 listing fix ready（缺封面/檔案/內文）→ marketing-assets/b2b-service-listing-copy.md |
+| B2B AI Workflow Builder Implementation — $2,500 Fixed-Scope Sprint | $2,500 | 0 | $0.00 | 📋 listing fix ready（缺封面/檔案/內文）→ marketing-assets/b2b-service-listing-copy.md |
 | LINE 對話生成器 Pro 授權 · LINE Chat Generator Pro | NT$39 | 0 | $0.00 | ✅ 可購買 |
 | The One-Person Studio | $12 | 0 | $0.00 | ✅ 可購買 |
 | AI Workflow Builder — Free Sample Workflow | $0+ | 0 | $0.00 | ✅ 可購買 |
