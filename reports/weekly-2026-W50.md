@@ -40,7 +40,7 @@
 
 | KPI | W49 基線 | W50 目標 | 實測（定稿填） |
 |------|------|------|------|
-| 在架貼圖組數 | 68 | 70+（+4 組佇列上傳：cream-otter / peach-bunny×2 / felt-penguin） | |
+| 在架貼圖組數 | 68 | 70+（+2 組佇列補傳：cream-otter / peach-bunny 1203；felt-penguin 已 11/30 手動補傳 set 49623558，peach 0000 被 1203 取代） | |
 | 月產能 | ~5 組/月 | 8–10 組/月（跨年包 + 免費包 + 表情回應包） | |
 | OA 好友 | 0 | 500 目標推進中 | |
 | 短影片週觀看 | 0（Day-1 11/29 起） | 20k 目標；12/04 預檢 <5k 即觸發復評 | |
@@ -51,7 +51,7 @@
 
 ### 待辦接棒（自 W49 未結項）
 
-- [ ] 用戶：重登 LINE Creators（`http://localhost:6868/line-login.html`）→ 解鎖 4 組產線佇列上傳 + earnings ingest（runbook：`research/cookie-refresh-runbook.md`）
+- [ ] 用戶：重登 LINE Creators（`http://localhost:6868/line-login.html`）→ 解鎖 2 組產線佇列補傳（cream-otter-0001 / peach-bunny-1203）+ earnings ingest（runbook：`research/cookie-refresh-runbook.md`）
 - [ ] 用戶：登記 Gumroad 3 SKU（`marketing-assets/gumroad-sticker-skus.md`）
 - [ ] 用戶：5 封 B2B 首發（queue #1–5）→ 12/06 未回覆追一輪（`marketing-assets/b2b-chase-1206.md`）
 - [ ] 用戶：Day-1/Day-2 clips（01–06）TikTok + Shorts 發布、總觀看寫入 `data/clip-views.json`
