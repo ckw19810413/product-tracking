@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-23",
-  "week": "2026-W48",
+  "date": "2026-11-30",
+  "week": "2026-W49",
   "account": {
     "name": "Kai Wei Chang",
     "display_name": "Kai Wei Chang",
@@ -12,6 +12,30 @@
   "sales_count": 0,
   "total_revenue_cents": 0,
   "products": [
+    {
+      "name": "B2B AI Implementation — $1,250 Kickoff Deposit (50% of $2,500 Sprint)",
+      "price": "$1,250",
+      "sales_count": 0,
+      "sales_usd_cents": 0.0,
+      "short_url": "https://slashmaster6.gumroad.com/l/b2b-ai-implementation-deposit",
+      "has_cover": false,
+      "has_file": false,
+      "files_count": 0,
+      "has_rich_content": false,
+      "tags_count": 0
+    },
+    {
+      "name": "B2B AI Workflow Builder Implementation — $2,500 Fixed-Scope Sprint",
+      "price": "$2,500",
+      "sales_count": 0,
+      "sales_usd_cents": 0.0,
+      "short_url": "https://slashmaster6.gumroad.com/l/b2b-ai-implementation",
+      "has_cover": false,
+      "has_file": false,
+      "files_count": 0,
+      "has_rich_content": false,
+      "tags_count": 0
+    },
     {
       "name": "LINE 對話生成器 Pro 授權 · LINE Chat Generator Pro",
       "price": "NT$39",
@@ -146,7 +170,7 @@
     },
     {
       "name": "AI Prompt Library — 95+ Battle-Tested Prompts, Copy-Paste Ready",
-      "price": "$19",
+      "price": "$39",
       "sales_count": 0,
       "sales_usd_cents": 0.0,
       "short_url": "https://slashmaster6.gumroad.com/l/diwoc",
@@ -170,7 +194,7 @@
     },
     {
       "name": "SAAS Starter Kit",
-      "price": "$49.99",
+      "price": "$99.99",
       "sales_count": 0,
       "sales_usd_cents": 0.0,
       "short_url": "https://slashmaster6.gumroad.com/l/kuvajr",
