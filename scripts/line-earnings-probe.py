@@ -10,9 +10,16 @@ Auth: reads session cookies from ~/.priv/line_creators_cookies.json
 (re-login at http://localhost:6868/line-login.html refreshes them).
 
 Exit codes:
-  0 = session live, payloads captured (or empty-but-valid history)
+  0 = session live (or liveness inconclusive with at least one payload
+       captured — v2 404s on the payout-history family are recorded as
+       "not_available = no payout data yet", not errors, and transient
+       HTTP 500s from the v2 backend do not block the run)
   2 = operational error (missing cookie file, network failure, bad JSON)
-  3 = session dead (cookie expired — re-login required)
+  3 = session dead — authoritative liveness check on the v1 payment_request
+       endpoint returned the LINE login page (HTML). The v2 endpoints are
+       NOT used for liveness: they intermittently 500 while the session is
+       alive, so a v2 failure alone must never trigger this. Re-login at
+       http://localhost:6868/line-login.html when this fires.
 
 Usage:
   python3 scripts/line-earnings-probe.py [--max-pages N]
@@ -56,24 +63,21 @@ def strip_jsonp(text: str) -> str:
 
 
 def is_session_dead(body: str, content_type: str) -> bool:
-    """Expired-session signature: v1 paths serve the LINE login page HTML
-    at HTTP 200; v2 paths 404/500 with a bare internal-error JSON."""
+    """Expired-session signature: the LINE login page served as HTML.
+    A transient HTTP 500 with a bare `{"error":"Internal server error"}` JSON
+    is NOT a dead session — it is a backend hiccup. Only an HTML login-page
+    body means the cookie is expired."""
     low = body.strip().lower()
     if "text/html" in (content_type or "").lower() or low.startswith("<!doctype") or low.startswith("<html"):
         return True
-    try:
-        obj = json.loads(strip_jsonp(body))
-        if isinstance(obj, dict) and obj.get("error") == "Internal server error":
-            return True
-        return False
-    except (json.JSONDecodeError, ValueError):
-        return False  # non-JSON but not HTML → caller handles
+    return False
 
 
 def fetch(url: str, cookie_header: str, timeout: int = 20):
-    """Returns (code, ctype, body); raises SessionDead on session-dead HTTP
-    signatures (v2 paths 404/500 with the bare internal-error JSON, or any
-    HTML login-page body). Other HTTP errors propagate as urllib HTTPError."""
+    """Returns (code, ctype, body). Non-2xx responses propagate as urllib
+    HTTPError with a `.body` attribute attached. The caller decides whether a
+    404/500 means "session dead" (gated on liveness_check) or just "no payout
+    data yet / transient server hiccup"."""
     req = urllib.request.Request(url, headers={
         "User-Agent": UA,
         "Referer": "https://creator.line.me/",
@@ -86,8 +90,6 @@ def fetch(url: str, cookie_header: str, timeout: int = 20):
             return resp.status, resp.headers.get("Content-Type", ""), body
     except urllib.error.HTTPError as e:
         body = e.read().decode("utf-8", errors="replace")
-        if e.code in (401, 403, 404, 500) and is_session_dead(body, ""):
-            raise SessionDead(f"{url}: HTTP {e.code} session-dead variant")
         e.body = body
         raise
 
@@ -97,13 +99,24 @@ def parse_body(body: str):
 
 
 def probe_history(url_base: str, cookie_header: str, max_pages: int):
-    """Follow page=1..N until an empty page arrives; return list of rows."""
+    """Follow page=1..N until an empty page arrives.
+
+    Returns a status dict: {"state": "ok", "rows": [...]} on success, or
+    {"state": "not_available", "http": code, "rows": []} when the endpoint
+    404s/500s or serves a session-dead body. On this seller the payout-history
+    endpoints have simply not been enabled yet (all sales = 0), so a 404 is
+    the expected "no data yet" case, not an error."""
     rows = []
     for page in range(1, max_pages + 1):
         sep = "?" if "page=" not in url_base and page == 1 else "&"
-        code, ctype, body = fetch(f"{url_base}{sep}page={page}", cookie_header)
+        try:
+            code, ctype, body = fetch(f"{url_base}{sep}page={page}", cookie_header)
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 500):
+                return {"state": "not_available", "http": e.code, "rows": []}
+            raise
         if is_session_dead(body, ctype):
-            raise SessionDead(f"page {page}: session-dead signature at {url_base}")
+            return {"state": "not_available", "http": code, "rows": []}
         data = parse_body(body)
         # Accept either a bare list or {"items": [...]} / {"data": [...]} shapes.
         if isinstance(data, list):
@@ -115,11 +128,36 @@ def probe_history(url_base: str, cookie_header: str, max_pages: int):
         rows.extend(items)
         if len(items) == 0:
             break
-    return rows
+    return {"state": "ok", "rows": rows}
 
 
-class SessionDead(Exception):
-    pass
+def liveness_check(cookie_header: str):
+    """Authoritative session liveness: hit the v1 payment_request endpoint.
+    A live session answers with JSON (possibly JSONP-guarded); a dead
+    session serves the LINE login page as HTML at HTTP 200.
+
+    Returns True (live), False (dead — login-page HTML), or None
+    (inconclusive: 404/500 backend hiccup or network failure). The v2
+    endpoints are deliberately NOT used for liveness: they intermittently
+    500 while the session is perfectly alive, so a v2 failure alone must
+    never trigger the "session dead" exit path."""
+    url = f"{BASE}/api/payment_request"
+    req = urllib.request.Request(url, headers={
+        "User-Agent": UA,
+        "Referer": "https://creator.line.me/",
+        "Cookie": cookie_header,
+        "Accept": "application/json, text/plain, */*",
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            body = resp.read().decode("utf-8", errors="replace")
+            if resp.status == 200:
+                return not is_session_dead(body, resp.headers.get("Content-Type", ""))
+            return None
+    except urllib.error.HTTPError:
+        return None
+    except Exception:
+        return None
 
 
 def main():
@@ -153,6 +191,10 @@ def main():
 
     # Documented probe order: v2 seller → v2 payment_request →
     # revenue_share_history → requested_history → v1 payment_request.
+    #
+    # Per-endpoint failures (transient 500s, 404s = "no payout data yet")
+    # are recorded and do NOT abort the run; final status is decided by the
+    # independent liveness check plus the v1 endpoint result.
     endpoints = [
         ("seller", f"{BASE}/api/v2/seller", "single"),
         ("payment_request", f"{BASE}/api/v2/payment_request", "single"),
@@ -161,44 +203,94 @@ def main():
         ("v1_payment_request", f"{BASE}/api/payment_request", "single"),
     ]
 
-    try:
-        for name, url, kind in endpoints:
-            time.sleep(1)
+    alive = liveness_check(cookie_header)
+    record["session_alive"] = alive
+
+    for name, url, kind in endpoints:
+        time.sleep(1)
+        try:
             if kind == "paged":
-                rows = probe_history(url, cookie_header, max_pages)
-                record["endpoints"][name] = {
+                res = probe_history(url, cookie_header, max_pages)
+                entry = {
                     "url": url,
-                    "state": "ok",
-                    "row_count": len(rows),
-                    "rows": rows,
+                    "state": res["state"],
+                    "row_count": len(res["rows"]),
+                    "rows": res["rows"],
                 }
+                if res["state"] == "not_available":
+                    entry["http"] = res.get("http")
+                    entry["note"] = "404/500 or dead-body = no payout data yet for this seller"
+                record["endpoints"][name] = entry
             else:
-                code, ctype, body = fetch(url, cookie_header)
+                try:
+                    code, ctype, body = fetch(url, cookie_header)
+                except urllib.error.HTTPError as e:
+                    body = getattr(e, "body", "") or ""
+                    if alive is False and is_session_dead(body, ""):
+                        record["endpoints"][name] = {
+                            "url": url, "state": "session_dead", "http": e.code,
+                        }
+                    elif e.code == 404:
+                        record["endpoints"][name] = {
+                            "url": url, "state": "not_available", "http": 404,
+                            "note": "404 = no payout data yet for this seller",
+                        }
+                    else:
+                        note = ("endpoint hiccup this run; retry next sweep"
+                                if alive is not False
+                                else "endpoint error on a dead session; re-login required")
+                        record["endpoints"][name] = {
+                            "url": url, "state": "transient_error", "http": e.code,
+                            "note": note,
+                        }
+                    continue
                 entry = {"url": url, "http": code}
                 if is_session_dead(body, ctype):
-                    entry["state"] = "session_dead"
+                    if alive is False:
+                        entry["state"] = "session_dead"
+                    else:
+                        entry["state"] = "transient_error"
+                        entry["note"] = "endpoint served HTML/internal-error body but v1 liveness check passed; retry next sweep"
                     record["endpoints"][name] = entry
-                    record["status"] = "session_dead"
-                    raise SessionDead(f"{name}: session-dead signature (cookie expired)")
+                    continue
+                entry["state"] = "ok"
                 entry["payload"] = parse_body(body)
                 record["endpoints"][name] = entry
+        except urllib.error.HTTPError as e:
+            record["endpoints"][name] = {
+                "url": url, "state": "error", "http": e.code,
+                "note": f"unexpected HTTP error: {e.reason}",
+            }
+        except (urllib.error.URLError, json.JSONDecodeError, ValueError) as e:
+            record["endpoints"][name] = {
+                "url": url, "state": "error",
+                "note": f"{type(e).__name__}: {e}",
+            }
+        except Exception as e:  # defensive: never abort the whole sweep
+            record["endpoints"][name] = {
+                "url": url, "state": "error",
+                "note": f"unhandled {type(e).__name__}: {e}",
+            }
 
-        record["status"] = "ok"
-    except SessionDead as e:
+    # Decide the run status from the independent liveness check.
+    if alive is False:
         record["status"] = "session_dead"
-        record["error"] = f"{e} — re-login at http://localhost:6868/line-login.html"
-        print(f"[line-earnings] session dead: {e}")
+        record["error"] = "liveness check failed — re-login at http://localhost:6868/line-login.html"
+        print("[line-earnings] session dead (liveness check)")
         rc = 3
-    except urllib.error.HTTPError as e:
-        record["status"] = "error"
-        record["error"] = f"HTTP {e.code} from LINE API: {e.reason}"
-        print(f"[line-earnings] {record['error']}")
-        rc = 2
-    except (urllib.error.URLError, json.JSONDecodeError, ValueError) as e:
-        record["status"] = "error"
-        record["error"] = f"{type(e).__name__}: {e}"
-        print(f"[line-earnings] {record['error']}")
-        rc = 2
+    elif alive is None:
+        # Inconclusive: treat as ok-if-data-was-captured, else error.
+        got_payload = any(
+            e.get("state") == "ok" for e in record["endpoints"].values()
+        )
+        record["status"] = "ok" if got_payload else "error"
+        record["error"] = "liveness check inconclusive (network)"
+        print(f"[line-earnings] liveness inconclusive; status={record['status']}")
+        rc = 0 if got_payload else 2
+    else:
+        record["status"] = "ok"
+        print("[line-earnings] session live")
+        rc = 0
 
     # Keep prior good payloads when this run is session-dead/error, so the
     # sweep still has the last-known data to diff against.

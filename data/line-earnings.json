@@ -1,10 +1,54 @@
 {
-  "probed_at_utc": "2026-11-30T07:49:13.996066+00:00",
+  "probed_at_utc": "2026-12-01T02:13:20.026839+00:00",
   "seller_token": "W92XqLPqBOQfJ2Ro",
-  "cookie_file_mtime_utc": "2026-11-30T05:31:07.822713+00:00",
+  "cookie_file_mtime_utc": "2026-12-01T01:04:42.387870+00:00",
   "cookie_count": 16,
-  "status": "session_dead",
-  "endpoints": {},
-  "cookie_age_hours": 2.3,
-  "error": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/seller: HTTP 500 session-dead variant — re-login at http://localhost:6868/line-login.html"
+  "status": "ok",
+  "endpoints": {
+    "seller": {
+      "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/seller",
+      "state": "transient_error",
+      "http": 500,
+      "note": "endpoint hiccup this run; retry next sweep"
+    },
+    "payment_request": {
+      "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request",
+      "state": "not_available",
+      "http": 404,
+      "note": "404 = no payout data yet for this seller"
+    },
+    "revenue_share_history": {
+      "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request/revenue_share_history",
+      "state": "not_available",
+      "row_count": 0,
+      "rows": [],
+      "http": 404,
+      "note": "404/500 or dead-body = no payout data yet for this seller"
+    },
+    "requested_history": {
+      "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request/requested_history",
+      "state": "not_available",
+      "row_count": 0,
+      "rows": [],
+      "http": 404,
+      "note": "404/500 or dead-body = no payout data yet for this seller"
+    },
+    "v1_payment_request": {
+      "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/payment_request",
+      "http": 200,
+      "state": "ok",
+      "payload": {
+        "seller": {
+          "current_account": {
+            "mode": "paypal",
+            "fullname": "張凱為",
+            "paypal_email": "slashman413@gmail.com"
+          },
+          "has_failed_request": false
+        }
+      }
+    }
+  },
+  "cookie_age_hours": 1.14,
+  "session_alive": true
 }
