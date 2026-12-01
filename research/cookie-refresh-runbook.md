@@ -30,7 +30,8 @@ WF=/home/wayne/workspace/forgejo/wayne/line-sticker-workflow
 python3 "$WF/scripts/run_scheduled_pack.py" --work-dir ~/.cowork/artifacts/ --outputs-dir ~/.cowork/outputs/ --theme-index 12 --upload-mode submit
 # 13: 厭世水豚回覆包 16 張（NT$60 L2 例外階梯）
 python3 "$WF/scripts/run_scheduled_pack.py" --work-dir ~/.cowork/artifacts/ --outputs-dir ~/.cowork/outputs/ --theme-index 13 --upload-mode submit
-# 14: 北極熊休休 免費 8 張（漏斗入口，交叉導流付費 24 張版）
+# 14: 北極熊休休 NYE Mini 8 張（NT$30 付費迷你包；原免費包依 12/01 CEO 決議取消 → 改 mini 付費）
+# 12/01 12:12、12:38 兩試 rc=5（根因見下）；catalog 已修正為 -mini 乾淨 ASCII desc，12h cron 會重試，無需手動觸發
 python3 "$WF/scripts/run_scheduled_pack.py" --work-dir ~/.cowork/artifacts/ --outputs-dir ~/.cowork/outputs/ --theme-index 14 --upload-mode submit
 ```
 - `--count` 可省略：catalog 內每主題的 `count` key（24/16/8）會覆蓋 `--count` 旗標（Cowork task JSON 硬編碼 `--count 40`，故須在 runner 端強制）。
@@ -40,8 +41,19 @@ python3 "$WF/scripts/run_scheduled_pack.py" --work-dir ~/.cowork/artifacts/ --ou
 - **APNG（自動，stage 3b，不需手動跑）**：theme 12 的 `dynamic` block 由 `configs/theme_rotation.json` 注入 pack spec，`run_scheduled_pack.py` 在 static 上傳後自動執行 `generate_dynamic.py`（非致命；H3 :8189 離線或主機 RAM 不足時 fallback procedural，320×270 APNG，LINE 合法）。產出於 pack `outputs/dynamic/apng/08.png…23.png`（5 個，ids 零補 `08/09/14/19/23`）+ `dynamic_manifest.json`。
   - 檢查 manifest `backend_used`（預期 `procedural`，fallback 原因 = H3 RAM preflight 24.8 < 56 GB）/`fallback_reason`/`all_apng_ok`；`dynamic_rc` 另記錄於 `~/.cowork/line-sticker-runs.jsonl`
   - LINE 動態貼圖是獨立商品類型：於 LINE dashboard 另行建案送審，上傳 `outputs/dynamic/apng/*.png`；static ZIP 不含 APNG
-- **價格階梯**：NT$72 / NT$60 / 免費只能在 LINE dashboard billing setup 指派（管線無 price flag）；上傳後 3 包都先歸 49541865 家族 billing。
-- 3 包皆走 `configs/theme_rotation.json` 索引 12–14（`one_shot: true`），產出排程：NYE 12/03–05、reply 12/05–07、free 12/12–15（spec 檔 `production/pack-specs/`）。
+- **價格階梯**：NT$72 / NT$60 / NT$30（mini）只能在 LINE dashboard billing setup 指派（管線無 price flag）；上傳後 3 包都先歸 49541865 家族 billing。
+- 3 包皆走 `configs/theme_rotation.json` 索引 12–14（`one_shot: true`），產出排程：NYE 12/03–05、reply 12/05–07；theme 14 原為免費包（free 12/12–15），已改付費 NT$30 mini 包（12/01 12:38 前 catalog 更新），排程隨 12h cron。
+- 上傳成功後：mini 包 NT$30 tier 需於 LINE dashboard billing setup 另行指派（管線無 price flag）。
+
+## Theme-14 rc=5 根因（2026-12-01 14:15+08 診斷）
+- `diag14.py`（`~/.cowork/artifacts/`，log `/tmp/diag14.log`）以網路抓包重現：draft save 的 POST **有發射**，
+  `POST /my/W92XqLPqBOQfJ2Ro/api/v2/sticker` 回 **400 "Invalid description for language English: contains forbidden characters"**。
+- 冒犯字元 = 舊 `-free` pack spec `desc_en` 中的 em dash「—」（U+2014，唯一非 ASCII 字元；冒號/逗號安全——12:01 capybara 包 49653975 含 ":" 通過）。
+- 400 後 URL 停留在 `/sticker/create`，表單無錯誤、無 toast → 上傳腳本回報 rc=5「Draft save failed… Form errors: []」為**真失敗**（非假陰性），set 未建立。
+- 修正：catalog 主題 14 已改名 `polar-bear-xiuxiu-nye-free` → **`polar-bear-xiuxiu-nye-mini`**（付費 NT$30，CEO 決議 12/01 option b：LINE 無免費創作者包），`desc_en` 純 ASCII（全 15 主題已掃過）。
+- 後果：JSONL 中 `-free` slug 的 rc=5 記錄（12:12、12:38）對 `-mini` 的 one-shot skip 規則無影響（skip 依 slug 比對）；12h cron 下次執行將以乾淨 spec 建立 mini 包，預期 rc=0。
+- **切勿**重傳舊 `~/.cowork/artifacts/build/polar-bear-xiuxiu-nye-free-20261201-1238.zip`（已過時）。
+- 下次 cron 成功後：API sweep 驗證新 set id → 帳本補 `pending` 條目 + 升 `as_of` → commit + push → LINE dashboard 指派 NT$30 tier。
 
 ## 解鎖的下游
 - 真實 LINE 收益數據（目前 0 銷售、0 營收，帳本無法驗證首筆成交）
