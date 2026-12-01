@@ -17,18 +17,10 @@ curl -s http://localhost:6868/line-login/status.json | python3 -c "import json,s
 1. `python3 scripts/line-earnings-probe.py`（exit 0 = live；3 = 仍舊失效，回上面重登）
 2. `python3 scripts/line-earnings-ingest.py`（把 live payload 併入 `data/revenue.json` 的 `line_earnings`）
 3. 檢查首次 live payload 結構，若摘要欄位映射不足，補 `research/line-earnings-api.md` 的端點表
-4. 補傳 LINE 佇列 pack（zip/spec 已存在於舊 work_dir，**不需重產**；work_dir 依 pack_id 查 `~/.cowork/line-sticker-runs.jsonl`）：
+4. ~~補傳 LINE 佇列 pack~~ **已取消（12/01 sweep 核實）：實際待補傳 0 包，原已上傳成功、無需重傳**
    - W49「4 包排隊」（`reports/weekly-2026-W49.md` KPI 表「4 包排队 + 3 包 one-shot」）：cream-otter-cozy-20261128-0001、peach-bunny-sweet-20261129-0000、peach-bunny-sweet-20261129-1203、felt-penguin-chubby-20261130-0001
-   - 現況修正（11/30 核實）：peach-0000 被 1203 取代（不傳）；felt-penguin-0001 已於 11/30 13:38 手動補傳 set `49623558` → **實際待補傳 2 包**：cream-otter-cozy-20261128-0001、peach-bunny-sweet-20261129-1203
-   ```bash
-   WF=/home/wayne/workspace/forgejo/wayne/line-sticker-workflow
-   # 依 pack_id 解析 work_dir（同式兩包，改 pack_id 即可）：
-   W=$(python3 -c "import json,os;R=[json.loads(l) for l in open(os.path.expanduser('~/.cowork/line-sticker-runs.jsonl')) if l.strip()];print(max((r['work_dir'] for r in R if r['pack_id']=='cream-otter-cozy-20261128-0001'),default=None))")
-   # 先 dry-run 驗證 session，再 submit：
-   python3 "$WF/scripts/upload_line_creators.py" --zip "$W/outputs/cream-otter-cozy-20261128-0001.zip" --spec "$W/pack_spec.json" --prompt-manifest "$W/outputs/prompt_manifest.json" --mode dry-run
-   python3 "$WF/scripts/upload_line_creators.py" --zip "$W/outputs/cream-otter-cozy-20261128-0001.zip" --spec "$W/pack_spec.json" --prompt-manifest "$W/outputs/prompt_manifest.json" --mode submit
-   # peach-bunny-sweet-20261129-1203：同式，pack_id 換成 peach-bunny-sweet-20261129-1203
-   ```
+   - 12/01 09:25+08 sweep（71 sets）確認三包全部已在 LINE：cream-otter-cozy-20261128-0001 → set `49544326`（ready_for_sale）、peach-bunny-sweet-20261129-1203 → set `49590108`（ready_for_sale）、felt-penguin-chubby-20261130-0001 → set `49623558`（in_review_3）。
+   - rc=5（submit 回報失敗）是**假陰性**：伺服器端 set 已建立；勿重傳，重傳只會產生重複標題包。若日後需對 work_dir，依 pack_id 查 `~/.cowork/line-sticker-runs.jsonl`。
 5. sweep 新組數 + 審查狀態 → 更新 `data/revenue.json` 的 `line_sticker_sets` / `_meta`，定稿 W50 報告
 
 ## 觸發 3 個 one-shot pack（cookie 刷新後、審查窗口 01/10 前依序執行）
@@ -53,5 +45,5 @@ python3 "$WF/scripts/run_scheduled_pack.py" --work-dir ~/.cowork/artifacts/ --ou
 
 ## 解鎖的下游
 - 真實 LINE 收益數據（目前 0 銷售、0 營收，帳本無法驗證首筆成交）
-- cowork LINE 上傳管線（11/28 起 rc 5/3 阻塞 3 日；felt-penguin-0001 已於 11/30 13:38 手動補傳 set `49623558`，佇列剩 2 包）
+- cowork LINE 上傳管線（11/28 起 rc 5/3 阻塞 3 日；12/01 sweep 確認三包全部已 live：49544326、49590108、49623558，**佇列清空**，rc=5 為假陰性）
 - CNY B2B 案 12/12 hard deadline 前可再推 2 組新包入審查

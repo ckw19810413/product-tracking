@@ -195,7 +195,7 @@
       "submitted_at": "2026-11-28T00:23:32+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (upload rc=5 report was a false negative; set was created server-side)"
     },
     "line_grumpy_frog_vol2": {
       "name": "微厭世青蛙的上班吐槽 第二彈",
@@ -208,7 +208,7 @@
       "submitted_at": "2026-11-28T13:10:00+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (previously queued waiting_for_billing)"
     },
     "line_felt_tabby_vol2": {
       "name": "羊毛氈橘貓的呆萌生活 第二彈",
@@ -230,11 +230,11 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49573445",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "in_review",
+      "status": "on_sale",
       "submitted_at": null,
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): waiting_for_review"
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (promoted from waiting_for_review; earlier ledger status was stale)"
     },
     "line_peach_lop_bunny_vol2": {
       "name": "水蜜桃長耳兔的甜心日常 第二彈 (set 49575847)",
@@ -273,7 +273,7 @@
       "submitted_at": null,
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (previously queued waiting_for_billing)"
     },
     "line_peach_bunny_vol3": {
       "name": "蜜桃垂耳兔甜心日常 第三彈 (set 49590108)",
@@ -282,30 +282,102 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49590108",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "in_review",
+      "status": "on_sale",
       "submitted_at": "2026-11-29T00:00:00+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): waiting_for_review"
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (promoted from waiting_for_review; earlier ledger status was stale)"
     },
     "49590108": {
       "id": 49590108,
       "title": "Peach Lop Bunny Sweet Daily Vol. 3",
-      "status": "pending",
-      "notes": "waiting_for_approve (new set found in 2026-11-29 ~09:40 UTC sweep; not yet in ledger)"
+      "status": "on_sale",
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale; duplicate key of line_peach_bunny_vol3 (set 49590108)"
     },
     "49573445": {
       "id": 49573445,
       "title": "Whale Paopao: Cozy Home Love 4",
+      "status": "on_sale",
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale; duplicate key of line_whale_paopao_vol4 (set 49573445)"
+    },
+    "49623558": {
+      "id": 49623558,
+      "title": "Wool Felt Baby Penguin Daily Vol. 2",
+      "status": "in_review",
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: in_review_3 (new set found in sweep; not previously in ledger)"
+    },
+    "49641309": {
+      "id": 49641309,
+      "title": "Toast Bear: Lazy Every Day",
       "status": "pending",
-      "notes": "waiting_for_approve (was waiting_for_review in 06:38 UTC sweep; 2026-11-29 ~09:40 UTC)"
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: waiting_for_review (new set found in sweep; not previously in ledger)"
+    },
+    "49649598": {
+      "id": 49649598,
+      "title": "Polar Bear Xiuxiu: Christmas Date 2",
+      "status": "pending",
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: waiting_for_review (new set found in sweep; not previously in ledger)"
     }
   },
   "line_sticker_sets_meta": {
     "channel": "line_creators_tw",
     "fx": "jpy",
     "payout_note": "LINE Pay creator payout settles in JPY; >JPY 1,000 threshold, ~90-day lag",
-    "as_of": "2026-11-29T09:40:00+00:00",
-    "catalog_note": "api/v2/sticker sweep 2026-11-29 ~09:40 UTC: 68 sets total. Distribution: 62 ready_for_sale, 3 in_review_1, 2 waiting_for_approve (49590108, 49573445), 1 editing (49336509). 49590108 + 49573445 added to ledger as pending."
+    "as_of": "2026-12-01T01:25:00+00:00",
+    "catalog_note": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: 71 sets total. Distribution: 64 ready_for_sale, 3 in_review_1 (49513803, 49372819, 49342233), 1 in_review_3 (49623558), 2 waiting_for_review (49641309, 49649598), 1 editing (49336509); no waiting_for_billing. New sets added to ledger: 49623558, 49641309, 49649598. 49590108 + 49573445 promoted pending -> on_sale."
+  },
+  "line_earnings": {
+    "last_probed_at_utc": "2026-12-01T02:13:20.026839+00:00",
+    "ingested_at_utc": "2026-12-01T02:13:38.931687+00:00",
+    "seller_token": "W92XqLPqBOQfJ2Ro",
+    "probe_status": "ok",
+    "summary": {
+      "note": "raw captured; summary field mapping pending first live payload"
+    },
+    "raw": {
+      "seller": {
+        "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/seller",
+        "state": "transient_error",
+        "http": 500,
+        "note": "endpoint hiccup this run; retry next sweep"
+      },
+      "payment_request": {
+        "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request",
+        "state": "not_available",
+        "http": 404,
+        "note": "404 = no payout data yet for this seller"
+      },
+      "revenue_share_history": {
+        "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request/revenue_share_history",
+        "state": "not_available",
+        "row_count": 0,
+        "rows": [],
+        "http": 404,
+        "note": "404/500 or dead-body = no payout data yet for this seller"
+      },
+      "requested_history": {
+        "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request/requested_history",
+        "state": "not_available",
+        "row_count": 0,
+        "rows": [],
+        "http": 404,
+        "note": "404/500 or dead-body = no payout data yet for this seller"
+      },
+      "v1_payment_request": {
+        "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/payment_request",
+        "http": 200,
+        "state": "ok",
+        "payload": {
+          "seller": {
+            "current_account": {
+              "mode": "paypal",
+              "fullname": "張凱為",
+              "paypal_email": "slashman413@gmail.com"
+            },
+            "has_failed_request": false
+          }
+        }
+      }
+    }
   }
 }

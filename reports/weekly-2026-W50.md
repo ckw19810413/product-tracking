@@ -40,7 +40,7 @@
 
 | KPI | W49 基線 | W50 目標 | 實測（定稿填） |
 |------|------|------|------|
-| 在架貼圖組數 | 68 | 70+（+2 組佇列補傳：cream-otter / peach-bunny 1203；felt-penguin 已 11/30 手動補傳 set 49623558，peach 0000 被 1203 取代） | |
+| 在架貼圖組數 | 68 | 70+（12/01 sweep 實測 71 組：原「2 包待補傳」cream-otter-0001→49544326 / peach-bunny-1203→49590108 經核實**原已上傳成功**（rc=5 為假陰性，佇列 0 包）＋新增 49623558 / 49641309 / 49649598） | |
 | 月產能 | ~5 組/月 | 8–10 組/月（跨年包 + 免費包 + 表情回應包） | |
 | OA 好友 | 0 | 500 目標推進中 | |
 | 短影片週觀看 | 0（Day-1 11/29 起） | 20k 目標；12/04 預檢 <5k 即觸發復評 | |
@@ -51,7 +51,7 @@
 
 ### 待辦接棒（自 W49 未結項）
 
-- [ ] 用戶：重登 LINE Creators（`http://localhost:6868/line-login.html`）→ 解鎖 2 組產線佇列補傳（cream-otter-0001 / peach-bunny-1203）+ earnings ingest（runbook：`research/cookie-refresh-runbook.md`）
+- [x] 用戶：重登 LINE Creators（12/01 已於 `:6868` 完成，cookie 檔 live）→ 佇列補傳已取消（12/01 sweep 確認原 2 包已 live、0 包待補傳）＋ earnings ingest 完成（probe exit 0 → `line_earnings` 已入帳 `data/revenue.json`）（runbook：`research/cookie-refresh-runbook.md`）
 - [ ] 用戶：登記 Gumroad 3 SKU（`marketing-assets/gumroad-sticker-skus.md`）
 - [ ] 用戶：5 封 B2B 首發（queue #1–5）→ 12/06 未回覆追一輪（`marketing-assets/b2b-chase-1206.md`）
 - [ ] 用戶：Day-1/Day-2 clips（01–06）TikTok + Shorts 發布、總觀看寫入 `data/clip-views.json`

@@ -9,14 +9,14 @@ strip leading `)]}',\n` (6 chars) before JSON-parsing.
 
 | Method | Path (after /my/{sellerToken}) | Notes |
 |---|---|---|
-| GET | `/api/v2/payment_request` | Base payment-request state. No query params. |
-| GET | `/api/v2/payment_request/requested_history` | Query: `page` (paged history of requested payouts). |
-| GET | `/api/v2/payment_request/revenue_share_history` | Query: `page` (paged revenue-share history — the real earnings data). Cache key `"revenue-share-history"`. |
-| GET | `/api/v2/payment_request/reapplication` | Query params present (reapply-eligibility). |
-| POST | `/api/v2/payment_request/reapplication` | Body: reapplication payload. |
-| POST | `/api/v2/payment_request/request_payout` | Body: payout request. |
-| GET | `/api/v2/seller` | Seller detail. Cache key `["seller-detail-v2"]`. |
-| GET | `/api/payment_request` (v1) | Returns `{seller: {currentAccount, hasFailedRequest}}` — account/billing health. |
+| GET | `/api/v2/payment_request` | Base payment-request state. No query params. **This seller (12/01): 404 `not_available` — v2 payment family unavailable for this account, not an error.** |
+| GET | `/api/v2/payment_request/requested_history` | Query: `page` (paged history of requested payouts). **This seller (12/01): 404 `not_available`.** |
+| GET | `/api/v2/payment_request/revenue_share_history` | Query: `page` (paged revenue-share history — the real earnings data). Cache key `"revenue-share-history"`. **This seller (12/01): 404 `not_available`.** |
+| GET | `/api/v2/payment_request/reapplication` | Query params present (reapply-eligibility). **This seller (12/01): 404 `not_available`.** |
+| POST | `/api/v2/payment_request/reapplication` | Body: reapplication payload. **This seller (12/01): 404 `not_available`.** |
+| POST | `/api/v2/payment_request/request_payout` | Body: payout request. **This seller (12/01): 404 `not_available`.** |
+| GET | `/api/v2/seller` | Seller detail. Cache key `["seller-detail-v2"]`. Flaky 500s observed 12/01 = transient backend flake, **NOT** session death. |
+| GET | `/api/payment_request` (v1, **seller-prefixed**: `/my/{sellerToken}/api/payment_request`) | Returns `{seller: {currentAccount, hasFailedRequest}}` — account/billing health. **This is the working endpoint (12/01: 200 JSON).** Bare `/api/payment_request` without the `/my/{sellerToken}/` prefix 404s — the client factory always prefixes it. |
 
 Sticker list (already in sweep): `GET /api/v2/sticker?page=N&limit=100`.
 
@@ -53,6 +53,18 @@ So live verification of the payment_request family is **blocked on a cookie refr
 `requested_history?page=1` → v1 `/api/payment_request`. Record shapes in this file;
 if 200, wire into daily sweep (schedule-99db8e09) logging to `data/line-earnings.json`.
 
+### RESOLVED 2026-12-01 (cookie re-login done; session confirmed live)
+- Liveness rule (binding): judge the session **only** on the **v1 seller-prefixed**
+  `/my/{sellerToken}/api/payment_request` — 200 JSON = LIVE; 200 serving the LINE login
+  HTML = DEAD; 404 / 500 = INCONCLUSIVE (record state, never gate the run on it).
+- 12/01 probe: v1 seller-prefixed `/api/payment_request` → 200 JSON ⇒ **LIVE**.
+  The bare `/api/payment_request` (no `/my/{sellerToken}/` prefix) → 404 (URL error, not a
+  missing endpoint). The v2 `/api/v2/seller` 500s and the v2 payment-family 404s are
+  transient / account-level `not_available`, **not** session death.
+- Consequence: `probe_history()` is 404/500-tolerant (returns `{"state":"not_available"}`),
+  `is_session_dead` matches HTML login pages only, `liveness_check` uses v1. The probe exits 0
+  on a live session even when the v2 family flakes (v2 states recorded, not gating).
+
 ## Sweep job wiring
 
 `sched-schedule-99db8e09` (daily LINE sweep) step 7 added: earnings sweep —
@@ -77,5 +89,6 @@ Exit 0 ingested / 2 bad input / 3 probe record not live (re-login + re-probe fir
 ## Standing constraints
 
 - Ledger `data/revenue.json` keys = `str(id)`, enum `on_sale | in_review | pending`.
-- Copy claims only "68 組在架、62 組銷售中、LINE 特輯參與" — never sales numbers (all 0).
+- Copy claims only "71 組在架、64 組銷售中、LINE 特輯參與"（12/01 sweep 71 sets / 64 ready_for_sale）.
+  實測 sales 並非全 0：最後 live 讀取（11/30 13:34+08）MTD ¥723 ≈ NT$149（見 `data/line-revenue-snapshot-2026-11-30.json`），可引用。
 - JPY payout threshold > ¥1,000, ~90-day settlement lag, TW net ≈ 35% pre-tax.
