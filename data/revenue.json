@@ -317,14 +317,32 @@
       "title": "Polar Bear Xiuxiu: Christmas Date 2",
       "status": "pending",
       "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: waiting_for_review (new set found in sweep; not previously in ledger)"
+    },
+    "49653803": {
+      "id": 49653803,
+      "title": "Polar Bear Xiuxiu New Year Countdown Red Packets",
+      "status": "pending",
+      "notes": "pack polar-bear-xiuxiu-nye-20261201-1134 (theme 12, 24 stickers, +5 procedural APNGs 08/09/14/19/23 submitted separately as dynamic product); submitted 2026-12-01 03:42Z, waiting_for_review"
+    },
+    "49653975": {
+      "id": 49653975,
+      "title": "Deadpan Capybara Quick Reply Pack",
+      "status": "pending",
+      "notes": "pack office-capybara-reply-20261201-1147 (theme 13, 16 reply stickers); submitted 2026-12-01 03:48Z, waiting_for_review"
+    },
+    "49655160": {
+      "id": 49655160,
+      "title": "Wool Felt Baby Hedgehog Daily",
+      "status": "pending",
+      "notes": "pack felt-hedgehog-cozy-20261201-1201 (theme 10, 40 stickers); submitted 2026-12-01 04:32Z, waiting_for_review; manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49655160"
     }
   },
   "line_sticker_sets_meta": {
     "channel": "line_creators_tw",
     "fx": "jpy",
     "payout_note": "LINE Pay creator payout settles in JPY; >JPY 1,000 threshold, ~90-day lag",
-    "as_of": "2026-12-01T01:25:00+00:00",
-    "catalog_note": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: 71 sets total. Distribution: 64 ready_for_sale, 3 in_review_1 (49513803, 49372819, 49342233), 1 in_review_3 (49623558), 2 waiting_for_review (49641309, 49649598), 1 editing (49336509); no waiting_for_billing. New sets added to ledger: 49623558, 49641309, 49649598. 49590108 + 49573445 promoted pending -> on_sale."
+    "as_of": "2026-12-01T05:08:00+00:00",
+    "catalog_note": "api/v2/sticker sweep 2026-12-01 ~05:08 UTC: 74 sets total; distribution per ~04:33 sweep: 64 ready_for_sale, 3 in_review_1 (49342233, 49372819, 49513803), 3 waiting_for_uploading (49623558, 49641309, 49649598), 3 waiting_for_review (49653803, 49653975, 49655160), 1 editing (49336509); no waiting_for_billing. New sets added to ledger: 49653803 (theme 12 NYE countdown), 49653975 (theme 13 capybara reply), 49655160 (Wool Felt Baby Hedgehog Daily, felt-hedgehog-cozy-20261201-1201). Theme-14 free pack: draft-save failed twice (12:12+08 and 12:38+08 full re-run, upload_rc=5, form errors empty); ~05:08 sweep confirms set NOT created server-side; no ledger entry; 12h cron will retry."
   },
   "line_earnings": {
     "last_probed_at_utc": "2026-12-01T02:13:20.026839+00:00",
