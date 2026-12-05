@@ -77,3 +77,12 @@
 - 付費廣告（LINE 成效型廣告需企業帳號 + 預算，0 銷售前不投）。
 - 多平台分發 WhatsApp/Telegram 貼圖（無收入，純社群價值，低優先）。
 - 自製周邊（實體貼紙）無 B2B 委託前先不啟動。
+
+## 五、研究補充（2026-12-05，web_fetch 驗證）
+
+> 本環境 web_search 不可用（無 API key），以下只列**當日可驗證**的官方來源與明確缺口，不混入未驗證資訊。
+
+1. **分成結構（官方確認）**：LINE Creators 官方 How-to 頁（creator.line.me/en/howto/）：「50% of the revenue will be transferred to your registered bank account (after deduction of the 30% fee charged by Apple, Google, etc.)」→ 貼圖售價 × 70% × 50% ≈ **淨 35%**，與 kill-criterion 計算用的「LINE net ≈35%」一致（NT$72 包 ≈ 淨 NT$25/組、NT$30 mini ≈ 淨 NT$10/組）。
+2. **LINE Stickers Premium（官方提及、細節未驗證）**：同一頁面註明「If your stickers participate in the LINE Stickers Premium service, sales revenue will be transferred ... based on your LINE Stickers Premium revenue share instead」→ 若貼圖被選入 Premium 活動，收入改按訂閱分成計算（非單次購買）。**缺口**：Premium 收入分成比例／申請途徑本次未取得（LINE 官方 newsroom 頁面 404/DNS 失敗）。影響：若 24-pack 被選入 Premium，單組收入結構會變——上架前（12/10 前後）在 dashboard 查一次是否有 Premium 邀約即可。
+3. **缺口清單（下次可研究時補）**：(a) LINE 商店特輯／活動申請的具體入口與時程（目前只有 runbook IP hygiene 提到的「LINE feature participation」一句，無官方流程頁可驗證）；(b) Stickers Premium 分成比例；(c) 官方「每日免費」展示位的操作入口（§二 P0.1 依據的是 11/29 note.com 指南，非官方頁）。下次 session 若 web_search 恢復，先補這三項。
+4. **NT$30k 目標的渠道對齊（數字檢核，非新研究）**：LINE NT$15k ÷ 35% 淨分成 ≈ 每月零售額 NT$43k（NT$72 包 ≈ 600 組/月 或 NT$30 mini ≈ 1,430 組/月），加上 Gumroad NT$7k、B2B NT$7k。0 銷售基線下，最現實的加速槓桿仍是 §一 的目錄寬度＋特輯位＋短影片漏斗；殺死判讀以 12/07 precheck（`--check-date 2026-12-07`）為準。

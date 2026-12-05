@@ -88,7 +88,7 @@ Ledger 現況（`data/revenue.json`，12/05 10:10）：40 組追蹤 — 17 on_sa
 - [ ] 用戶：Day-1/Day-2 clips（01–06）TikTok + Shorts 發布、總觀看 12/07 前回報（`data/clip-views.json` + kill 復評硬截止）
 - [ ] 用戶：LINE 後台完成 49558286 / 49541865 家族 billing 設置確認
 - [ ] 用戶：5 支手動 APNG（procedural backlog）
-- [ ] 產線：跨年包 12/10 上架確認（49653803 / 49658001 on_sale + NT$72/NT$30 billing 檔位）；上架後照 runbook Step 3.5 發 social push（TikTok×2＋OA 貼文＋小紅書草稿已預建）；跨年免費包 12/29（cowork，spec：`production/pack-specs/nye-2026-pack-spec.md`、`production/pack-specs/free-pack-spec.md`）
+- [ ] 產線：跨年包 12/10 上架確認（49653803 / 49658001 on_sale + NT$72/NT$30 billing 檔位；順帶查 dashboard 有無 LINE Stickers Premium 邀約 — 若被選入，收入改按 Premium 分成，見 playbook §五.2）；上架後照 runbook Step 3.5 發 social push（TikTok×2＋OA 貼文＋小紅書草稿已預建）；跨年免費包 12/29（cowork，spec：`production/pack-specs/nye-2026-pack-spec.md`、`production/pack-specs/free-pack-spec.md`）
 - [ ] 產線：表情回應短文案包（playbook §4 L2，9.4M MAU 表情回應窗口；spec：`production/pack-specs/reply-pack-spec.md`）
 - [ ] 環境：還原 `unet/flux1-dev-fp8.safetensors`（~11 GB，HF 401 gated，host 檔已 rename `.corrupt`）後回退 styles.json schnell flip
 
