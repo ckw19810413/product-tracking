@@ -60,6 +60,52 @@ Cross-list each set's pack page linking to the other (mini note says so).
 - APNG slots 08/09/14/19/23: submit `outputs/dynamic/` as a **separate
   animated-sticker product** in the dashboard (per idx-12 rotation note).
 
+## Step 3.5 — Launch-day social push (12/10, only after both sets on_sale)
+
+Gate: fire the copies below only after Step 1 confirms `49653803` + `49658001`
+are `on_sale`. Format follows `sticker-sales-playbook.md` §二 P1 (聊天情境示範,
+連結放首則留言, 每週 3–5 支節奏中插這 2 支)。
+
+### TikTok / Shorts 01 — 24-pack（NT$72）
+
+- **格式**：前 1.5s 跨年倒數對話開頭（LINE 對話視窗錄製）→ 極光小 polar bear
+  貼圖連發瞬間（APNG 動態版，slots 08/09/14 挑 2 張）→ 結尾 0.5s 角色定格 +
+  包名「跨年極光熊 24 張套組」。
+- **標題**：`跨年倒數還沒想好回什麼？這隻熊幫你說完了 🐻‍❄️ #LINE貼圖 #跨年 #極光熊`
+- **首則留言**：`完整版 24 張（含動態）LINE 貼圖商店：store.line.me/stickershop/author/6564520`
+- **hashtag 組**：`#LINE貼圖 #LINE表情貼圖 #跨年貼圖 #跨年倒數 #極光熊 #原創角色`
+
+### TikTok / Shorts 02 — 8-mini（NT$30）
+
+- **格式**：同一支素材拆短版（15s）：1 則「跨年快樂」對話 → 8 張 mini 一次
+  全彈出 → 定格 +「mini 8 張 NT$30」。
+- **標題**：`NT$30 跨年限定 mini 🎉 8 張夠用又不貴 #LINE貼圖 #跨年限定`
+- **首則留言**：同上商店連結。
+- **重發規則**：12/12 前對 Top 1 影片改標題重發一次（playbook §P1 二次推薦）。
+
+### LINE OA 貼文（P2 開號後第一篇；0 好友期先存草稿）
+
+```
+【跨年限時上線】極光小跨年套組 🐻‍❄️
+・24 張完整套組 NT$72（含 5 張動態貼圖）
+・8 張 mini 套組 NT$30
+12/10 起 LINE 貼圖商店可取得，加好友送 8 張入門包（P2 特典）。
+商店連結：store.line.me/stickershop/author/6564520
+```
+
+### 小紅書（RED）貼文草稿
+
+- 圖：極光熊主圖（1024×864 重做版）+ 3 聯情境圖 + 動態 GIF 截 3 幀。
+- 文：`跨年聊天不知道回什麼🫣 自己做了一組極光小跨年貼圖，LINE 商店上架了。
+  24 張 NT$72、mini 8 張 NT$30，裡面有 5 張是會動的動態貼圖。
+  搜尋「LINE 貼圖商店」→ 作者 6564520 就能找到。#LINE貼圖 #跨年 #原創貼圖`
+
+### 店鋪內文案（LINE 創作者後台 desc，若需補）
+
+- 24-pack：`跨年夜的極光小熊 🐻‍❄️ 倒數、祝福、撒花、撒冷，24 張情境貼圖把
+  跨年聊天一次包辦；其中 5 張動態版會在對話裡自己動起來。`
+- mini：`不想花太多、只要夠用？8 張跨年限定 mini，NT$30 拿滿新年必備表情。`
+
 ## Step 4 — Rejection recovery (only if a set gets rejected)
 
 The 12/01 original spec files were overwritten by the 12/05 felt-tabby build;
