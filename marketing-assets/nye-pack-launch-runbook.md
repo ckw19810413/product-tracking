@@ -76,7 +76,14 @@ python3 /home/wayne/workspace/forgejo/wayne/line-sticker-workflow/scripts/upload
 ```
 
 - 24-pack zip: `~/.cowork/artifacts/build/polar-bear-xiuxiu-nye-20261201-1134.zip`
+  (2,067,957 B, sha256 `797f84a2b8e8ef6a…`, verified OK 12/05 18:12)
 - Mini zip: `~/.cowork/artifacts/build/polar-bear-xiuxiu-nye-mini-20261201-1425.zip`
+  (689,111 B, sha256 `7b1d9835eeeb60f8…`, verified OK 12/05 18:12)
+- **Pre-built recovery specs** (12/05, verified): machine-local
+  `~/.cowork/artifacts/recovery-specs/<pack_id>.spec.json` — one per zip,
+  fields `{pack_id, stickers[], title_zh/en, desc_zh/en, style_category: "1",
+  character_category: "13"}`. Pass as `--spec`; only the audit manifest still
+  needs rebuilding if the pack's original was lost.
 - **Audit manifest also must exist** (hard check, rc=2 if missing). Only the
   felt-tabby manifest (`~/.cowork/artifacts/build/audit/prompt_manifest.json`)
   survives; rebuild per rejected pack from the schema above:
