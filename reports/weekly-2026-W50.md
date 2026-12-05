@@ -72,7 +72,8 @@ Ledger 現況（`data/revenue.json`，12/05 10:10）：40 組追蹤 — 17 on_sa
 ### Kill-criterion 狀態（W50 定稿必填）
 
 - 12/04 pre-check：**EARLY RE-EVAL 已觸發**（`reports/kill-precheck-2026-12-04.md`；clip views <5k 一側滿足，sales <10 一側亦滿足 0 筆）
-- 12/07 決策路徑：用戶回報 TikTok/Shorts 總觀看 → `python3 scripts/apply-clip-views.py <total> --tiktok N --shorts N` → `python3 scripts/kill-precheck.py --date 2026-12-07`（exit 0=未觸發 / 1=KILL 或 EARLY RE-EVAL / 2=INCONCLUSIVE）
+- 12/07 決策路徑：用戶回報 TikTok/Shorts 總觀看 → `python3 scripts/apply-clip-views.py <total> --tiktok N --shorts N --check-date 2026-12-07`（**必帶 `--check-date`**，否則預設沿用 12/04 在案日）→ verdict 寫回 `reports/kill-precheck-2026-12-07.md`（exit 0=未觸發 / 1=KILL 或 EARLY RE-EVAL / 2=INCONCLUSIVE）
+- 若 12/07 前用戶未回報觀看（exit 2 = INCONCLUSIVE）：**不 kill**，決策遞延至 12/27 full check；維持 clips 發布節奏，12/07 定稿時註明「INCONCLUSIVE — no user-reported views by 12/07, decision deferred to 12/27」
 - 若維持 EARLY RE-EVAL：full check 12/27；若 views ≥5k 且銷售未動：轉「內容驅動」路線（clips 07–12 + 特輯 824 流量）
 - 若 KILL：凍結產線 one-shot、保留目錄 70+ 組長尾、B2B 春節案轉純服務線
 
