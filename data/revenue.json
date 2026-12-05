@@ -1,558 +1,558 @@
 {
- "products": {
-  "ai_prompt_library": {
-   "name": "繁體 AI Prompt 庫",
-   "gumroad_url": "",
-   "lemonsqueezy_url": "",
-   "price": 49,
-   "currency": "USD",
-   "status": "pending",
-   "sales_count": 0,
-   "revenue": 0,
-   "notes": ""
-  },
-  "ai_practical_course": {
-   "name": "繁體中文 AI 實戰課程",
-   "gumroad_url": "",
-   "lemonsqueezy_url": "",
-   "price": 297,
-   "currency": "USD",
-   "status": "pending",
-   "sales_count": 0,
-   "revenue": 0,
-   "notes": ""
-  },
-  "feishu_template_marketplace": {
-   "name": "飛書模板市集",
-   "gumroad_url": "",
-   "lemonsqueezy_url": "",
-   "price": 29,
-   "currency": "USD",
-   "status": "pending",
-   "sales_count": 0,
-   "revenue": 0,
-   "notes": ""
-  },
-  "gumroad_peach_bunny_bundle": {
-   "name": "水蜜桃垂耳兔 甜心日常套組 (Gumroad)",
-   "gumroad_url": "",
-   "price": 9.5,
-   "currency": "USD",
-   "status": "pending",
-   "sales_count": 0,
-   "revenue": 0,
-   "notes": "SKU copy ready: marketing-assets/gumroad-sticker-skus.md; 80 張 PNG/APNG + 桌布; 上架日待填"
-  },
-  "gumroad_mochi_shiba_bundle": {
-   "name": "麻糬柴犬 軟萌日常套組 (Gumroad)",
-   "gumroad_url": "",
-   "price": 7.5,
-   "currency": "USD",
-   "status": "pending",
-   "sales_count": 0,
-   "revenue": 0,
-   "notes": "SKU copy ready: marketing-assets/gumroad-sticker-skus.md; 40 張 PNG/APNG + 桌布; Vol.1 審核通過後補入並送已買者"
-  },
-  "gumroad_office_moods_bundle": {
-   "name": "辦公室厭世動物 情緒貼圖大全 (Gumroad)",
-   "gumroad_url": "",
-   "price": 16.0,
-   "currency": "USD",
-   "status": "pending",
-   "sales_count": 0,
-   "revenue": 0,
-   "notes": "SKU copy ready: marketing-assets/gumroad-sticker-skus.md; 旗艦包 160 張 (水豚 V1/V2 + 青蛙 V1/V2); 水豚 Vol.2 審核中"
-  }
- },
- "weekly_revenue": [],
- "last_updated": "2026-12-05 18:10:00",
- "line_sticker_sets": {
-  "line_mochi_shiba_vol1": {
-   "name": "麻糬柴犬系列 第一彈 (set 49342233)",
-   "name_en": "Mochi Shiba Vol.1",
-   "line_set_id": "49342233",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49342233",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "in_review",
-   "submitted_at": "2026-11-21T00:00:00+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1"
-  },
-  "line_office_capybara_vol1": {
-   "name": "厭世水豚系列 第一彈 (set 49360002)",
-   "name_en": "Office Capybara Vol.1",
-   "line_set_id": "49360002",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49360002",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "on_sale",
-   "submitted_at": "2026-11-22T00:00:00+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
-  },
-  "line_grumpy_frog": {
-   "name": "微厭世青蛙的上班吐槽",
-   "name_en": "Grumpy Little Frog Office Chat",
-   "line_set_id": "49390325",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49390325",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "on_sale",
-   "submitted_at": "2026-11-23T00:36:28+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
-  },
-  "line_potato_duck": {
-   "name": "馬鈴薯小鴨的魔性日常",
-   "name_en": "Potato Duck Quirky Daily",
-   "line_set_id": "49451304",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49451304",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "on_sale",
-   "submitted_at": "2026-11-25T00:35:27+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
-  },
-  "line_calico_cat": {
-   "name": "三花糰子貓的幸福日常",
-   "name_en": "Calico Dumpling Cat Daily",
-   "line_set_id": "49464117",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49464117",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "on_sale",
-   "submitted_at": "2026-11-25T12:40:14+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
-  },
-  "line_corgi_bread": {
-   "name": "麵包柯基的呆萌日常",
-   "name_en": "Bread Loaf Corgi Daily",
-   "line_set_id": "49481794",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49481794",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "on_sale",
-   "submitted_at": "2026-11-26T00:19:56+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
-  },
-  "line_mochi_shiba_vol2": {
-   "name": "麻糬柴犬的軟萌日常 第二彈",
-   "name_en": "Mochi Shiba Soft Daily Life Vol. 2",
-   "line_set_id": "49495462",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49495462",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "on_sale",
-   "submitted_at": "2026-11-26T12:51:56+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
-  },
-  "line_office_capybara_vol2": {
-   "name": "厭世水豚的社畜日常 第二彈",
-   "name_en": "Deadpan Office Capybara Daily Vol. 2",
-   "line_set_id": "49513803",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49513803",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "in_review",
-   "submitted_at": "2026-11-27T00:43:53+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1"
-  },
-  "line_felt_tabby": {
-   "name": "羊毛氈橘貓的呆萌生活",
-   "name_en": "Wool Felt Tabby Cat Daily",
-   "line_set_id": "49526726",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49526726",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "on_sale",
-   "submitted_at": "2026-11-27T12:23:20+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
-  },
-  "line_cream_otter": {
-   "name": "奶油水獺抱貝殼的暖心日常",
-   "name_en": "Cream Otter Shell Cozy Daily",
-   "line_set_id": "49544326",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49544326",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "on_sale",
-   "submitted_at": "2026-11-28T00:23:32+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (upload rc=5 report was a false negative; set was created server-side)"
-  },
-  "line_grumpy_frog_vol2": {
-   "name": "微厭世青蛙的上班吐槽 第二彈",
-   "name_en": "Grumpy Little Frog Office Chat Vol. 2",
-   "line_set_id": "49558286",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49558286",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "on_sale",
-   "submitted_at": "2026-11-28T13:10:00+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (previously queued waiting_for_billing)"
-  },
-  "line_felt_tabby_vol2": {
-   "name": "羊毛氈橘貓的呆萌生活 第二彈",
-   "name_en": "Wool Felt Tabby Cat Daily Vol. 2",
-   "line_set_id": "49566264",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49566264",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "on_sale",
-   "submitted_at": "2026-11-28T18:22:45+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
-  },
-  "line_whale_paopao_vol4": {
-   "name": "Whale Paopao 居家恋爱 第四彈 (set 49573445)",
-   "name_en": "Whale Paopao: Cozy Home Love 4",
-   "line_set_id": "49573445",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49573445",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "on_sale",
-   "submitted_at": null,
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (promoted from waiting_for_review; earlier ledger status was stale)"
-  },
-  "line_peach_lop_bunny_vol2": {
-   "name": "水蜜桃長耳兔的甜心日常 第二彈 (set 49575847)",
-   "name_en": "Peach Lop Bunny Sweet Daily Vol. 2",
-   "line_set_id": "49575847",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49575847",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "on_sale",
-   "submitted_at": null,
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
-  },
-  "line_cream_otter_cozy": {
-   "name": "奶油水獺暖呼呼日常 (set 49372819)",
-   "name_en": "Cream Otter Cozy Daily",
-   "line_set_id": "49372819",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49372819",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "in_review",
-   "submitted_at": null,
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1"
-  },
-  "line_polar_bear_xiuxiu_vol4": {
-   "name": "北極熊休休的冬季約會 (set 49541865)",
-   "name_en": "Polar Bear Xiuxiu: Winter Love Dates",
-   "line_set_id": "49541865",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49541865",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "on_sale",
-   "submitted_at": null,
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (previously queued waiting_for_billing)"
-  },
-  "line_peach_bunny_vol3": {
-   "name": "蜜桃垂耳兔甜心日常 第三彈 (set 49590108)",
-   "name_en": "Peach Lop Bunny Sweet Daily Vol. 3",
-   "line_set_id": "49590108",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49590108",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "on_sale",
-   "submitted_at": "2026-11-29T00:00:00+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (promoted from waiting_for_review; earlier ledger status was stale)"
-  },
-  "49590108": {
-   "id": 49590108,
-   "title": "Peach Lop Bunny Sweet Daily Vol. 3",
-   "status": "on_sale",
-   "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale; duplicate key of line_peach_bunny_vol3 (set 49590108)"
-  },
-  "49573445": {
-   "id": 49573445,
-   "title": "Whale Paopao: Cozy Home Love 4",
-   "status": "on_sale",
-   "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale; duplicate key of line_whale_paopao_vol4 (set 49573445)"
-  },
-  "49623558": {
-   "id": 49623558,
-   "title": "Wool Felt Baby Penguin Daily Vol. 2",
-   "status": "on_sale",
-   "notes": "review passed; ready_for_sale confirmed by api/v2/sticker sweep 2026-12-02 01:01Z"
-  },
-  "49641309": {
-   "id": 49641309,
-   "title": "Toast Bear: Lazy Every Day",
-   "status": "pending",
-   "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: waiting_for_review (new set found in sweep; not previously in ledger)"
-  },
-  "49649598": {
-   "id": 49649598,
-   "title": "Polar Bear Xiuxiu: Christmas Date 2",
-   "status": "pending",
-   "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: waiting_for_review (new set found in sweep; not previously in ledger)"
-  },
-  "49653803": {
-   "id": 49653803,
-   "title": "Polar Bear Xiuxiu New Year Countdown Red Packets",
-   "status": "pending",
-   "notes": "pack polar-bear-xiuxiu-nye-20261201-1134 (theme 12, 24 stickers, +5 procedural APNGs 08/09/14/19/23 submitted separately as dynamic product); submitted 2026-12-01 03:42Z, waiting_for_review"
-  },
-  "49653975": {
-   "id": 49653975,
-   "title": "Deadpan Capybara Quick Reply Pack",
-   "status": "pending",
-   "notes": "pack office-capybara-reply-20261201-1147 (theme 13, 16 reply stickers); submitted 2026-12-01 03:48Z, waiting_for_review"
-  },
-  "49655160": {
-   "id": 49655160,
-   "title": "Wool Felt Baby Hedgehog Daily",
-   "status": "pending",
-   "notes": "pack felt-hedgehog-cozy-20261201-1201 (theme 10, 40 stickers); submitted 2026-12-01 04:32Z, waiting_for_review; manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49655160"
-  },
-  "49658001": {
-   "id": 49658001,
-   "title": "Polar Bear Xiuxiu NYE Mini Pack",
-   "status": "pending",
-   "notes": "pack polar-bear-xiuxiu-nye-mini-20261201-1425 (theme 14, 8 stickers, NT$30 paid mini; superseded the failed -free pack); submitted 2026-12-01 06:27Z (14:27+08); 12/02 01:01Z in_review_3; 12/02 05:26Z sweep: in_review_3 -> waiting_for_approve (content review passed; billing/payout setup pending in LINE dashboard, assign NT$30 tier); manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49658001"
-  },
-  "49671561": {
-   "id": 49671561,
-   "title": "Whale Paopao: Winter Trip Love 5",
-   "status": "pending",
-   "notes": "animated set, discovered by 12/02 09:00+08 API sweep; status waiting_for_review; 12/02 05:26Z sweep: waiting_for_review -> in_review_3; not in prior catalogs; track for review outcome"
-  },
-  "49761959": {
-   "id": 49761959,
-   "status": "in_review",
-   "title": "Mochi Shiba Soft Daily Life Vol. 3",
-   "notes": "pack mochi-shiba-daily-20261204-1338 (theme 0, 40 static stickers); submitted 2026-12-04 14:16+08 (06:16Z) via local ComfyUI :8188 (legacy container, stopped 12/05 08:4x+08 by user); Vol. 3 unique title; manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49761959"
-  },
-  "49778299": {
-   "id": 49778299,
-   "status": "in_review",
-   "title": "Deadpan Office Capybara: Blue Tie Daily",
-   "notes": "pack office-capybara-deadpan-20261205-0000 (theme 1, 40 static stickers); submitted 2026-12-05 00:19+08 (12/04 16:19Z) via local ComfyUI :8188 (first attempt 00:17 upload_rc=5, resubmit 00:19 rc=0); manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49778299"
-  },
-  "line_set_49402751": {
-   "name": "LINE sticker set 49402751 (peach-bunny-sweet)",
-   "line_set_id": "49402751",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49402751",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "pending",
-   "submitted_at": "2026-11-23T12:38:04+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "seeded 2026-12-05 from runs.jsonl (peach-bunny-sweet-20261123-1200, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
-  },
-  "line_set_49421085": {
-   "name": "LINE sticker set 49421085 (felt-penguin-chubby)",
-   "line_set_id": "49421085",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49421085",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "pending",
-   "submitted_at": "2026-11-24T00:18:27+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "seeded 2026-12-05 from runs.jsonl (felt-penguin-chubby-20261124-0000, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
-  },
-  "line_set_49433186": {
-   "name": "LINE sticker set 49433186 (sleepy-bear-toast)",
-   "line_set_id": "49433186",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49433186",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "pending",
-   "submitted_at": "2026-11-24T12:37:42+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "seeded 2026-12-05 from runs.jsonl (sleepy-bear-toast-20261124-1202, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
-  },
-  "line_set_49623558": {
-   "name": "LINE sticker set 49623558 (felt-penguin-chubby)",
-   "line_set_id": "49623558",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49623558",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "pending",
-   "submitted_at": "2026-11-30T13:38:32+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "seeded 2026-12-05 from runs.jsonl (felt-penguin-chubby-20261130-0001, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
-  },
-  "line_set_49641309": {
-   "name": "LINE sticker set 49641309 (sleepy-bear-toast)",
-   "line_set_id": "49641309",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49641309",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "pending",
-   "submitted_at": "2026-12-01T00:31:49+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "seeded 2026-12-05 from runs.jsonl (sleepy-bear-toast-20261201-0001, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
-  },
-  "line_set_49653803": {
-   "name": "LINE sticker set 49653803 (polar-bear-xiuxiu-nye)",
-   "line_set_id": "49653803",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49653803",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "pending",
-   "submitted_at": "2026-12-01T11:43:17+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-20261201-1134, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
-  },
-  "line_set_49653975": {
-   "name": "LINE sticker set 49653975 (office-capybara-reply)",
-   "line_set_id": "49653975",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49653975",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "pending",
-   "submitted_at": "2026-12-01T11:49:03+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "seeded 2026-12-05 from runs.jsonl (office-capybara-reply-20261201-1147, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
-  },
-  "line_set_49655160": {
-   "name": "LINE sticker set 49655160 (felt-hedgehog-cozy)",
-   "line_set_id": "49655160",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49655160",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "pending",
-   "submitted_at": "2026-12-01T12:32:17+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "seeded 2026-12-05 from runs.jsonl (felt-hedgehog-cozy-20261201-1201, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
-  },
-  "line_set_49658001": {
-   "name": "LINE sticker set 49658001 (polar-bear-xiuxiu-nye-mini)",
-   "line_set_id": "49658001",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49658001",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "pending",
-   "submitted_at": "2026-12-01T14:26:51+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-mini-20261201-1425, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
-  },
-  "line_set_49761959": {
-   "name": "LINE sticker set 49761959 (mochi-shiba-daily)",
-   "line_set_id": "49761959",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49761959",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "pending",
-   "submitted_at": "2026-12-04T14:16:13+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "seeded 2026-12-05 from runs.jsonl (mochi-shiba-daily-20261204-1338, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
-  },
-  "line_set_49778299": {
-   "name": "LINE sticker set 49778299 (office-capybara-deadpan)",
-   "line_set_id": "49778299",
-   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49778299",
-   "channel": "line_creators_tw",
-   "fx": "jpy",
-   "status": "pending",
-   "submitted_at": "2026-12-05T00:19:41+08:00",
-   "sales_count": 0,
-   "revenue_jpy": 0,
-   "notes": "seeded 2026-12-05 from runs.jsonl (office-capybara-deadpan-20261205-0000, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
-  }
- },
- "line_sticker_sets_meta": {
-  "channel": "line_creators_tw",
-  "fx": "jpy",
-  "payout_note": "LINE Pay creator payout settles in JPY; >JPY 1,000 threshold, ~90-day lag",
-  "as_of": "2026-12-05T09:58:00+08:00",
-  "catalog_note": "api/v2/sticker sweep 2026-12-01 ~05:08 UTC: 74 sets total; distribution per ~04:33 sweep: 64 ready_for_sale, 3 in_review_1 (49342233, 49372819, 49513803), 3 waiting_for_uploading (49623558, 49641309, 49649598), 3 waiting_for_review (49653803, 49653975, 49655160), 1 editing (49336509); no waiting_for_billing. New sets added to ledger: 49653803 (theme 12 NYE countdown), 49653975 (theme 13 capybara reply), 49655160 (Wool Felt Baby Hedgehog Daily, felt-hedgehog-cozy-20261201-1201). Theme-14 free pack: draft-save failed twice (12:12+08 and 12:38+08 full re-run, upload_rc=5, form errors empty); ~05:08 sweep confirms set NOT created server-side; no ledger entry; 12h cron will retry. Theme-14 rc=5 root cause confirmed (14:15+08 diag14.py capture): draft-save POST fired, 400 'Invalid description for language English: contains forbidden characters'; culprit = em dash (U+2014) in old -free desc_en; catalog idx 14 now polar-bear-xiuxiu-nye-mini (paid NT$30, ASCII-clean desc); 12h cron retry expected to build the mini pack; do NOT re-upload the superseded 1238 zip. Theme-14 rc=5 root cause confirmed (diag14.py 14:15+08): draft-save POST fired, server 400 'Invalid description for language English: contains forbidden characters' = em dash U+2014 in old -free desc_en; catalog idx14 now polar-bear-xiuxiu-nye-mini (paid NT$30, ASCII-clean); 12h cron retry expected to build the mini pack; do NOT re-upload the superseded 1238 zip. Theme-14 mini pack submitted: set 49658001 'Polar Bear Xiuxiu NYE Mini Pack' (8 stickers, NT$30) created 06:27Z and confirmed waiting_for_review by API sweep; theme-14 root cause (400 forbidden chars, em dash in old -free desc_en) fixed via catalog rename to -mini. Sweep total now 95 (vs 74 at 05:08Z) - distribution shift mostly ready_for_sale 64->76 and in_review_1 3->8; 49658001 pending tier assignment (NT$30) in LINE dashboard billing setup. Sweep 12/02 01:01Z (full pagination, dedup by id): total 76 sets - reconciles the '95' figure from 12/01 as a pagination/dedup artifact (true baseline 74 at 05:08Z + 49658001 + 49671561 = 76); API now returns 20 items/page (limit=100 ignored) with a pager object - sweep scripts must page until an empty items list. Distribution: ready_for_sale 65 (animation 41 / static 24), in_review_1 5, in_review_3 1 (49658001), waiting_for_approve 3, waiting_for_review 1, editing 1. No waiting_for_billing sets; 49558286 & 49541865 cleared billing and are ready_for_sale. 49372819 & 49342233 still exist (in_review_1) - the 'no longer returned' observation was a pagination-truncation artifact, not deletion. 49623558 (Wool Felt Baby Penguin Vol. 2) flipped to on_sale. NEW animated set 49671561 'Whale Paopao: Winter Trip Love 5' waiting_for_review, tracked as pending. Sweep 12/02 05:26Z (afternoon re-check, cookie-file API): total still 76; distribution ready_for_sale 65, in_review_1 5, in_review_3 1 (49671561), waiting_for_approve 4 (49641309, 49649598, 49653975, 49658001), editing 1. Deltas vs 01:01Z: 49658001 in_review_3 -> waiting_for_approve (content review passed; now in the 4-set billing/payout-setup queue; NT$30 tier assignment still user dashboard action) and 49671561 waiting_for_review -> in_review_3. No new sets since morning. API field is 'confirmationStatus' (no top-level 'status' key on v2 items). 49372819/49342233 still in_review_1. 12/05 ledger backfill: added 49761959 (Mochi Shiba Vol. 3, submitted 12/04 14:16+08) and 49778299 (Capybara Blue Tie Daily, submitted 12/05 00:19+08), both submitted_for_review via local ComfyUI :8188 before legacy container stop; 27 to 29 sets tracked. 12/05 08:48+08 idx-2 felt-tabby-cat preflight exit 3 root cause: unet/flux1-dev-fp8.safetensors is a 29-byte HF 401 placeholder; wool_felt_macro temporarily flipped to flux-schnell/8 in styles.json (commit ac4dd94); felt-tabby resubmit running via h3 :8189.",
-  "ledger_note": "12/05 ledger backfill: add 49761959 (Mochi Shiba Vol. 3, submitted 12/04 14:16+08) and 49778299 (Capybara Blue Tie Daily, submitted 12/05 00:19+08), both submitted_for_review via local ComfyUI :8188 before legacy container stop; 27->29 sets tracked. 12/05 08:48+08 idx-2 felt-tabby-cat preflight exit 3 root cause: unet/flux1-dev-fp8.safetensors is a 29-byte HF 401 placeholder -> wool_felt_macro temporarily flipped to flux-schnell/8 in styles.json (commit ac4dd94); felt-tabby resubmit in progress via h3 :8189."
- },
- "line_earnings": {
-  "last_probed_at_utc": "2026-12-01T02:13:20.026839+00:00",
-  "ingested_at_utc": "2026-12-01T02:13:38.931687+00:00",
-  "seller_token": "W92XqLPqBOQfJ2Ro",
-  "probe_status": "ok",
-  "summary": {
-   "note": "raw captured; summary field mapping pending first live payload"
-  },
-  "raw": {
-   "seller": {
-    "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/seller",
-    "state": "transient_error",
-    "http": 500,
-    "note": "endpoint hiccup this run; retry next sweep"
-   },
-   "payment_request": {
-    "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request",
-    "state": "not_available",
-    "http": 404,
-    "note": "404 = no payout data yet for this seller"
-   },
-   "revenue_share_history": {
-    "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request/revenue_share_history",
-    "state": "not_available",
-    "row_count": 0,
-    "rows": [],
-    "http": 404,
-    "note": "404/500 or dead-body = no payout data yet for this seller"
-   },
-   "requested_history": {
-    "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request/requested_history",
-    "state": "not_available",
-    "row_count": 0,
-    "rows": [],
-    "http": 404,
-    "note": "404/500 or dead-body = no payout data yet for this seller"
-   },
-   "v1_payment_request": {
-    "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/payment_request",
-    "http": 200,
-    "state": "ok",
-    "payload": {
-     "seller": {
-      "current_account": {
-       "mode": "paypal",
-       "fullname": "張凱為",
-       "paypal_email": "slashman413@gmail.com"
-      },
-      "has_failed_request": false
-     }
+  "products": {
+    "ai_prompt_library": {
+      "name": "繁體 AI Prompt 庫",
+      "gumroad_url": "",
+      "lemonsqueezy_url": "",
+      "price": 49,
+      "currency": "USD",
+      "status": "pending",
+      "sales_count": 0,
+      "revenue": 0,
+      "notes": ""
+    },
+    "ai_practical_course": {
+      "name": "繁體中文 AI 實戰課程",
+      "gumroad_url": "",
+      "lemonsqueezy_url": "",
+      "price": 297,
+      "currency": "USD",
+      "status": "pending",
+      "sales_count": 0,
+      "revenue": 0,
+      "notes": ""
+    },
+    "feishu_template_marketplace": {
+      "name": "飛書模板市集",
+      "gumroad_url": "",
+      "lemonsqueezy_url": "",
+      "price": 29,
+      "currency": "USD",
+      "status": "pending",
+      "sales_count": 0,
+      "revenue": 0,
+      "notes": ""
+    },
+    "gumroad_peach_bunny_bundle": {
+      "name": "水蜜桃垂耳兔 甜心日常套組 (Gumroad)",
+      "gumroad_url": "",
+      "price": 9.5,
+      "currency": "USD",
+      "status": "pending",
+      "sales_count": 0,
+      "revenue": 0,
+      "notes": "SKU copy ready: marketing-assets/gumroad-sticker-skus.md; 80 張 PNG/APNG + 桌布; 上架日待填"
+    },
+    "gumroad_mochi_shiba_bundle": {
+      "name": "麻糬柴犬 軟萌日常套組 (Gumroad)",
+      "gumroad_url": "",
+      "price": 7.5,
+      "currency": "USD",
+      "status": "pending",
+      "sales_count": 0,
+      "revenue": 0,
+      "notes": "SKU copy ready: marketing-assets/gumroad-sticker-skus.md; 40 張 PNG/APNG + 桌布; Vol.1 審核通過後補入並送已買者"
+    },
+    "gumroad_office_moods_bundle": {
+      "name": "辦公室厭世動物 情緒貼圖大全 (Gumroad)",
+      "gumroad_url": "",
+      "price": 16.0,
+      "currency": "USD",
+      "status": "pending",
+      "sales_count": 0,
+      "revenue": 0,
+      "notes": "SKU copy ready: marketing-assets/gumroad-sticker-skus.md; 旗艦包 160 張 (水豚 V1/V2 + 青蛙 V1/V2); 水豚 Vol.2 審核中"
     }
-   }
+  },
+  "weekly_revenue": [],
+  "last_updated": "2026-12-05 10:10:50",
+  "line_sticker_sets": {
+    "line_mochi_shiba_vol1": {
+      "name": "麻糬柴犬系列 第一彈 (set 49342233)",
+      "name_en": "Mochi Shiba Vol.1",
+      "line_set_id": "49342233",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49342233",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "in_review",
+      "submitted_at": "2026-11-21T00:00:00+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1"
+    },
+    "line_office_capybara_vol1": {
+      "name": "厭世水豚系列 第一彈 (set 49360002)",
+      "name_en": "Office Capybara Vol.1",
+      "line_set_id": "49360002",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49360002",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "on_sale",
+      "submitted_at": "2026-11-22T00:00:00+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+    },
+    "line_grumpy_frog": {
+      "name": "微厭世青蛙的上班吐槽",
+      "name_en": "Grumpy Little Frog Office Chat",
+      "line_set_id": "49390325",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49390325",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "on_sale",
+      "submitted_at": "2026-11-23T00:36:28+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+    },
+    "line_potato_duck": {
+      "name": "馬鈴薯小鴨的魔性日常",
+      "name_en": "Potato Duck Quirky Daily",
+      "line_set_id": "49451304",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49451304",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "on_sale",
+      "submitted_at": "2026-11-25T00:35:27+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+    },
+    "line_calico_cat": {
+      "name": "三花糰子貓的幸福日常",
+      "name_en": "Calico Dumpling Cat Daily",
+      "line_set_id": "49464117",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49464117",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "on_sale",
+      "submitted_at": "2026-11-25T12:40:14+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+    },
+    "line_corgi_bread": {
+      "name": "麵包柯基的呆萌日常",
+      "name_en": "Bread Loaf Corgi Daily",
+      "line_set_id": "49481794",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49481794",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "on_sale",
+      "submitted_at": "2026-11-26T00:19:56+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+    },
+    "line_mochi_shiba_vol2": {
+      "name": "麻糬柴犬的軟萌日常 第二彈",
+      "name_en": "Mochi Shiba Soft Daily Life Vol. 2",
+      "line_set_id": "49495462",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49495462",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "on_sale",
+      "submitted_at": "2026-11-26T12:51:56+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+    },
+    "line_office_capybara_vol2": {
+      "name": "厭世水豚的社畜日常 第二彈",
+      "name_en": "Deadpan Office Capybara Daily Vol. 2",
+      "line_set_id": "49513803",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49513803",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "in_review",
+      "submitted_at": "2026-11-27T00:43:53+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1"
+    },
+    "line_felt_tabby": {
+      "name": "羊毛氈橘貓的呆萌生活",
+      "name_en": "Wool Felt Tabby Cat Daily",
+      "line_set_id": "49526726",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49526726",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "on_sale",
+      "submitted_at": "2026-11-27T12:23:20+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+    },
+    "line_cream_otter": {
+      "name": "奶油水獺抱貝殼的暖心日常",
+      "name_en": "Cream Otter Shell Cozy Daily",
+      "line_set_id": "49544326",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49544326",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "on_sale",
+      "submitted_at": "2026-11-28T00:23:32+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (upload rc=5 report was a false negative; set was created server-side)"
+    },
+    "line_grumpy_frog_vol2": {
+      "name": "微厭世青蛙的上班吐槽 第二彈",
+      "name_en": "Grumpy Little Frog Office Chat Vol. 2",
+      "line_set_id": "49558286",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49558286",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "on_sale",
+      "submitted_at": "2026-11-28T13:10:00+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (previously queued waiting_for_billing)"
+    },
+    "line_felt_tabby_vol2": {
+      "name": "羊毛氈橘貓的呆萌生活 第二彈",
+      "name_en": "Wool Felt Tabby Cat Daily Vol. 2",
+      "line_set_id": "49566264",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49566264",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "on_sale",
+      "submitted_at": "2026-11-28T18:22:45+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+    },
+    "line_whale_paopao_vol4": {
+      "name": "Whale Paopao 居家恋爱 第四彈 (set 49573445)",
+      "name_en": "Whale Paopao: Cozy Home Love 4",
+      "line_set_id": "49573445",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49573445",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "on_sale",
+      "submitted_at": null,
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (promoted from waiting_for_review; earlier ledger status was stale)"
+    },
+    "line_peach_lop_bunny_vol2": {
+      "name": "水蜜桃長耳兔的甜心日常 第二彈 (set 49575847)",
+      "name_en": "Peach Lop Bunny Sweet Daily Vol. 2",
+      "line_set_id": "49575847",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49575847",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "on_sale",
+      "submitted_at": null,
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+    },
+    "line_cream_otter_cozy": {
+      "name": "奶油水獺暖呼呼日常 (set 49372819)",
+      "name_en": "Cream Otter Cozy Daily",
+      "line_set_id": "49372819",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49372819",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "in_review",
+      "submitted_at": null,
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1"
+    },
+    "line_polar_bear_xiuxiu_vol4": {
+      "name": "北極熊休休的冬季約會 (set 49541865)",
+      "name_en": "Polar Bear Xiuxiu: Winter Love Dates",
+      "line_set_id": "49541865",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49541865",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "on_sale",
+      "submitted_at": null,
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (previously queued waiting_for_billing)"
+    },
+    "line_peach_bunny_vol3": {
+      "name": "蜜桃垂耳兔甜心日常 第三彈 (set 49590108)",
+      "name_en": "Peach Lop Bunny Sweet Daily Vol. 3",
+      "line_set_id": "49590108",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49590108",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "on_sale",
+      "submitted_at": "2026-11-29T00:00:00+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (promoted from waiting_for_review; earlier ledger status was stale)"
+    },
+    "49590108": {
+      "id": 49590108,
+      "title": "Peach Lop Bunny Sweet Daily Vol. 3",
+      "status": "on_sale",
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale; duplicate key of line_peach_bunny_vol3 (set 49590108)"
+    },
+    "49573445": {
+      "id": 49573445,
+      "title": "Whale Paopao: Cozy Home Love 4",
+      "status": "on_sale",
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale; duplicate key of line_whale_paopao_vol4 (set 49573445)"
+    },
+    "49623558": {
+      "id": 49623558,
+      "title": "Wool Felt Baby Penguin Daily Vol. 2",
+      "status": "on_sale",
+      "notes": "review passed; ready_for_sale confirmed by api/v2/sticker sweep 2026-12-02 01:01Z"
+    },
+    "49641309": {
+      "id": 49641309,
+      "title": "Toast Bear: Lazy Every Day",
+      "status": "pending",
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: waiting_for_review (new set found in sweep; not previously in ledger)"
+    },
+    "49649598": {
+      "id": 49649598,
+      "title": "Polar Bear Xiuxiu: Christmas Date 2",
+      "status": "pending",
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: waiting_for_review (new set found in sweep; not previously in ledger)"
+    },
+    "49653803": {
+      "id": 49653803,
+      "title": "Polar Bear Xiuxiu New Year Countdown Red Packets",
+      "status": "pending",
+      "notes": "pack polar-bear-xiuxiu-nye-20261201-1134 (theme 12, 24 stickers, +5 procedural APNGs 08/09/14/19/23 submitted separately as dynamic product); submitted 2026-12-01 03:42Z, waiting_for_review"
+    },
+    "49653975": {
+      "id": 49653975,
+      "title": "Deadpan Capybara Quick Reply Pack",
+      "status": "pending",
+      "notes": "pack office-capybara-reply-20261201-1147 (theme 13, 16 reply stickers); submitted 2026-12-01 03:48Z, waiting_for_review"
+    },
+    "49655160": {
+      "id": 49655160,
+      "title": "Wool Felt Baby Hedgehog Daily",
+      "status": "pending",
+      "notes": "pack felt-hedgehog-cozy-20261201-1201 (theme 10, 40 stickers); submitted 2026-12-01 04:32Z, waiting_for_review; manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49655160"
+    },
+    "49658001": {
+      "id": 49658001,
+      "title": "Polar Bear Xiuxiu NYE Mini Pack",
+      "status": "pending",
+      "notes": "pack polar-bear-xiuxiu-nye-mini-20261201-1425 (theme 14, 8 stickers, NT$30 paid mini; superseded the failed -free pack); submitted 2026-12-01 06:27Z (14:27+08); 12/02 01:01Z in_review_3; 12/02 05:26Z sweep: in_review_3 -> waiting_for_approve (content review passed; billing/payout setup pending in LINE dashboard, assign NT$30 tier); manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49658001"
+    },
+    "49671561": {
+      "id": 49671561,
+      "title": "Whale Paopao: Winter Trip Love 5",
+      "status": "pending",
+      "notes": "animated set, discovered by 12/02 09:00+08 API sweep; status waiting_for_review; 12/02 05:26Z sweep: waiting_for_review -> in_review_3; not in prior catalogs; track for review outcome"
+    },
+    "49761959": {
+      "id": 49761959,
+      "status": "in_review",
+      "title": "Mochi Shiba Soft Daily Life Vol. 3",
+      "notes": "pack mochi-shiba-daily-20261204-1338 (theme 0, 40 static stickers); submitted 2026-12-04 14:16+08 (06:16Z) via local ComfyUI :8188 (legacy container, stopped 12/05 08:4x+08 by user); Vol. 3 unique title; manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49761959"
+    },
+    "49778299": {
+      "id": 49778299,
+      "status": "in_review",
+      "title": "Deadpan Office Capybara: Blue Tie Daily",
+      "notes": "pack office-capybara-deadpan-20261205-0000 (theme 1, 40 static stickers); submitted 2026-12-05 00:19+08 (12/04 16:19Z) via local ComfyUI :8188 (first attempt 00:17 upload_rc=5, resubmit 00:19 rc=0); manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49778299"
+    },
+    "line_set_49402751": {
+      "name": "LINE sticker set 49402751 (peach-bunny-sweet)",
+      "line_set_id": "49402751",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49402751",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "pending",
+      "submitted_at": "2026-11-23T12:38:04+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "seeded 2026-12-05 from runs.jsonl (peach-bunny-sweet-20261123-1200, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+    },
+    "line_set_49421085": {
+      "name": "LINE sticker set 49421085 (felt-penguin-chubby)",
+      "line_set_id": "49421085",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49421085",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "pending",
+      "submitted_at": "2026-11-24T00:18:27+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "seeded 2026-12-05 from runs.jsonl (felt-penguin-chubby-20261124-0000, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+    },
+    "line_set_49433186": {
+      "name": "LINE sticker set 49433186 (sleepy-bear-toast)",
+      "line_set_id": "49433186",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49433186",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "pending",
+      "submitted_at": "2026-11-24T12:37:42+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "seeded 2026-12-05 from runs.jsonl (sleepy-bear-toast-20261124-1202, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+    },
+    "line_set_49623558": {
+      "name": "LINE sticker set 49623558 (felt-penguin-chubby)",
+      "line_set_id": "49623558",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49623558",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "pending",
+      "submitted_at": "2026-11-30T13:38:32+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "seeded 2026-12-05 from runs.jsonl (felt-penguin-chubby-20261130-0001, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+    },
+    "line_set_49641309": {
+      "name": "LINE sticker set 49641309 (sleepy-bear-toast)",
+      "line_set_id": "49641309",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49641309",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "pending",
+      "submitted_at": "2026-12-01T00:31:49+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "seeded 2026-12-05 from runs.jsonl (sleepy-bear-toast-20261201-0001, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+    },
+    "line_set_49653803": {
+      "name": "LINE sticker set 49653803 (polar-bear-xiuxiu-nye)",
+      "line_set_id": "49653803",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49653803",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "pending",
+      "submitted_at": "2026-12-01T11:43:17+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-20261201-1134, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+    },
+    "line_set_49653975": {
+      "name": "LINE sticker set 49653975 (office-capybara-reply)",
+      "line_set_id": "49653975",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49653975",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "pending",
+      "submitted_at": "2026-12-01T11:49:03+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "seeded 2026-12-05 from runs.jsonl (office-capybara-reply-20261201-1147, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+    },
+    "line_set_49655160": {
+      "name": "LINE sticker set 49655160 (felt-hedgehog-cozy)",
+      "line_set_id": "49655160",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49655160",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "pending",
+      "submitted_at": "2026-12-01T12:32:17+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "seeded 2026-12-05 from runs.jsonl (felt-hedgehog-cozy-20261201-1201, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+    },
+    "line_set_49658001": {
+      "name": "LINE sticker set 49658001 (polar-bear-xiuxiu-nye-mini)",
+      "line_set_id": "49658001",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49658001",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "pending",
+      "submitted_at": "2026-12-01T14:26:51+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-mini-20261201-1425, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+    },
+    "line_set_49761959": {
+      "name": "LINE sticker set 49761959 (mochi-shiba-daily)",
+      "line_set_id": "49761959",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49761959",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "pending",
+      "submitted_at": "2026-12-04T14:16:13+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "seeded 2026-12-05 from runs.jsonl (mochi-shiba-daily-20261204-1338, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+    },
+    "line_set_49778299": {
+      "name": "LINE sticker set 49778299 (office-capybara-deadpan)",
+      "line_set_id": "49778299",
+      "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49778299",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "status": "pending",
+      "submitted_at": "2026-12-05T00:19:41+08:00",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "seeded 2026-12-05 from runs.jsonl (office-capybara-deadpan-20261205-0000, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+    }
+  },
+  "line_sticker_sets_meta": {
+    "channel": "line_creators_tw",
+    "fx": "jpy",
+    "payout_note": "LINE Pay creator payout settles in JPY; >JPY 1,000 threshold, ~90-day lag",
+    "as_of": "2026-12-05T09:58:00+08:00",
+    "catalog_note": "api/v2/sticker sweep 2026-12-01 ~05:08 UTC: 74 sets total; distribution per ~04:33 sweep: 64 ready_for_sale, 3 in_review_1 (49342233, 49372819, 49513803), 3 waiting_for_uploading (49623558, 49641309, 49649598), 3 waiting_for_review (49653803, 49653975, 49655160), 1 editing (49336509); no waiting_for_billing. New sets added to ledger: 49653803 (theme 12 NYE countdown), 49653975 (theme 13 capybara reply), 49655160 (Wool Felt Baby Hedgehog Daily, felt-hedgehog-cozy-20261201-1201). Theme-14 free pack: draft-save failed twice (12:12+08 and 12:38+08 full re-run, upload_rc=5, form errors empty); ~05:08 sweep confirms set NOT created server-side; no ledger entry; 12h cron will retry. Theme-14 rc=5 root cause confirmed (14:15+08 diag14.py capture): draft-save POST fired, 400 'Invalid description for language English: contains forbidden characters'; culprit = em dash (U+2014) in old -free desc_en; catalog idx 14 now polar-bear-xiuxiu-nye-mini (paid NT$30, ASCII-clean desc); 12h cron retry expected to build the mini pack; do NOT re-upload the superseded 1238 zip. Theme-14 rc=5 root cause confirmed (diag14.py 14:15+08): draft-save POST fired, server 400 'Invalid description for language English: contains forbidden characters' = em dash U+2014 in old -free desc_en; catalog idx14 now polar-bear-xiuxiu-nye-mini (paid NT$30, ASCII-clean); 12h cron retry expected to build the mini pack; do NOT re-upload the superseded 1238 zip. Theme-14 mini pack submitted: set 49658001 'Polar Bear Xiuxiu NYE Mini Pack' (8 stickers, NT$30) created 06:27Z and confirmed waiting_for_review by API sweep; theme-14 root cause (400 forbidden chars, em dash in old -free desc_en) fixed via catalog rename to -mini. Sweep total now 95 (vs 74 at 05:08Z) - distribution shift mostly ready_for_sale 64->76 and in_review_1 3->8; 49658001 pending tier assignment (NT$30) in LINE dashboard billing setup. Sweep 12/02 01:01Z (full pagination, dedup by id): total 76 sets - reconciles the '95' figure from 12/01 as a pagination/dedup artifact (true baseline 74 at 05:08Z + 49658001 + 49671561 = 76); API now returns 20 items/page (limit=100 ignored) with a pager object - sweep scripts must page until an empty items list. Distribution: ready_for_sale 65 (animation 41 / static 24), in_review_1 5, in_review_3 1 (49658001), waiting_for_approve 3, waiting_for_review 1, editing 1. No waiting_for_billing sets; 49558286 & 49541865 cleared billing and are ready_for_sale. 49372819 & 49342233 still exist (in_review_1) - the 'no longer returned' observation was a pagination-truncation artifact, not deletion. 49623558 (Wool Felt Baby Penguin Vol. 2) flipped to on_sale. NEW animated set 49671561 'Whale Paopao: Winter Trip Love 5' waiting_for_review, tracked as pending. Sweep 12/02 05:26Z (afternoon re-check, cookie-file API): total still 76; distribution ready_for_sale 65, in_review_1 5, in_review_3 1 (49671561), waiting_for_approve 4 (49641309, 49649598, 49653975, 49658001), editing 1. Deltas vs 01:01Z: 49658001 in_review_3 -> waiting_for_approve (content review passed; now in the 4-set billing/payout-setup queue; NT$30 tier assignment still user dashboard action) and 49671561 waiting_for_review -> in_review_3. No new sets since morning. API field is 'confirmationStatus' (no top-level 'status' key on v2 items). 49372819/49342233 still in_review_1. 12/05 ledger backfill: added 49761959 (Mochi Shiba Vol. 3, submitted 12/04 14:16+08) and 49778299 (Capybara Blue Tie Daily, submitted 12/05 00:19+08), both submitted_for_review via local ComfyUI :8188 before legacy container stop; 27 to 29 sets tracked. 12/05 08:48+08 idx-2 felt-tabby-cat preflight exit 3 root cause: unet/flux1-dev-fp8.safetensors is a 29-byte HF 401 placeholder; wool_felt_macro temporarily flipped to flux-schnell/8 in styles.json (commit ac4dd94); felt-tabby resubmit running via h3 :8189.",
+    "ledger_note": "12/05 ledger backfill: add 49761959 (Mochi Shiba Vol. 3, submitted 12/04 14:16+08) and 49778299 (Capybara Blue Tie Daily, submitted 12/05 00:19+08), both submitted_for_review via local ComfyUI :8188 before legacy container stop; 27->29 sets tracked. 12/05 08:48+08 idx-2 felt-tabby-cat preflight exit 3 root cause: unet/flux1-dev-fp8.safetensors is a 29-byte HF 401 placeholder -> wool_felt_macro temporarily flipped to flux-schnell/8 in styles.json (commit ac4dd94); felt-tabby resubmit in progress via h3 :8189."
+  },
+  "line_earnings": {
+    "last_probed_at_utc": "2026-12-01T02:13:20.026839+00:00",
+    "ingested_at_utc": "2026-12-01T02:13:38.931687+00:00",
+    "seller_token": "W92XqLPqBOQfJ2Ro",
+    "probe_status": "ok",
+    "summary": {
+      "note": "raw captured; summary field mapping pending first live payload"
+    },
+    "raw": {
+      "seller": {
+        "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/seller",
+        "state": "transient_error",
+        "http": 500,
+        "note": "endpoint hiccup this run; retry next sweep"
+      },
+      "payment_request": {
+        "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request",
+        "state": "not_available",
+        "http": 404,
+        "note": "404 = no payout data yet for this seller"
+      },
+      "revenue_share_history": {
+        "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request/revenue_share_history",
+        "state": "not_available",
+        "row_count": 0,
+        "rows": [],
+        "http": 404,
+        "note": "404/500 or dead-body = no payout data yet for this seller"
+      },
+      "requested_history": {
+        "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request/requested_history",
+        "state": "not_available",
+        "row_count": 0,
+        "rows": [],
+        "http": 404,
+        "note": "404/500 or dead-body = no payout data yet for this seller"
+      },
+      "v1_payment_request": {
+        "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/payment_request",
+        "http": 200,
+        "state": "ok",
+        "payload": {
+          "seller": {
+            "current_account": {
+              "mode": "paypal",
+              "fullname": "張凱為",
+              "paypal_email": "slashman413@gmail.com"
+            },
+            "has_failed_request": false
+          }
+        }
+      }
+    }
   }
- }
 }
