@@ -1,49 +1,10 @@
 {
-  "probed_at_utc": "2026-12-05T04:57:48.272116+00:00",
+  "probed_at_utc": "2026-12-06T01:09:47.341122+00:00",
   "seller_token": "W92XqLPqBOQfJ2Ro",
-  "cookie_file_mtime_utc": "2026-12-04T05:33:57.209015+00:00",
-  "cookie_count": 20,
-  "status": "session_dead",
+  "cookie_file_mtime_utc": "2026-12-05T14:52:32.300942+00:00",
+  "cookie_count": 19,
+  "status": "ok",
   "endpoints": {
-    "seller": {
-      "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/seller",
-      "state": "transient_error",
-      "http": 500,
-      "note": "endpoint error on a dead session; re-login required"
-    },
-    "payment_request": {
-      "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request",
-      "state": "not_available",
-      "http": 404,
-      "note": "404 = no payout data yet for this seller"
-    },
-    "revenue_share_history": {
-      "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request/revenue_share_history",
-      "state": "not_available",
-      "row_count": 0,
-      "rows": [],
-      "http": 404,
-      "note": "404/500 or dead-body = no payout data yet for this seller"
-    },
-    "requested_history": {
-      "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request/requested_history",
-      "state": "not_available",
-      "row_count": 0,
-      "rows": [],
-      "http": 404,
-      "note": "404/500 or dead-body = no payout data yet for this seller"
-    },
-    "v1_payment_request": {
-      "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/payment_request",
-      "http": 200,
-      "state": "session_dead"
-    }
-  },
-  "cookie_age_hours": 23.4,
-  "session_alive": false,
-  "error": "liveness check failed — re-login at http://localhost:6868/line-login.html",
-  "previous_ok_probed_at_utc": "2026-12-02T01:01:51.556400+00:00",
-  "previous_endpoints": {
     "seller": {
       "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/seller",
       "state": "transient_error",
@@ -78,14 +39,16 @@
       "state": "ok",
       "payload": {
         "seller": {
+          "has_failed_request": false,
           "current_account": {
             "fullname": "張凱為",
             "paypal_email": "slashman413@gmail.com",
             "mode": "paypal"
-          },
-          "has_failed_request": false
+          }
         }
       }
     }
-  }
+  },
+  "cookie_age_hours": 10.29,
+  "session_alive": true
 }
