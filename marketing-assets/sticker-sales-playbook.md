@@ -2,7 +2,7 @@
 
 > 目標：90 天內把 LINE 商店月收入做到 NT$15k（月 3 萬目標的 50% 分項）。本檔回答「消費者怎麼找到並買下貼圖」，與 [`b2b-prospect-list.md`](./b2b-prospect-list.md)（B2B 渠道）互補。
 > 研究來源：LINE Creators 官方文件／help2.line.me、note.com 日本 LINE 貼圖作者完整指南（2025-11-04）、kakameme 2026 創作者指南、TikTok #lineスタンプ宣伝です 社群樣式、linemarketing.org LINE OA 優惠券教學。
-> 現狀基線：68 組在架、62 組銷售中、特輯參與中；0 銷售、0 LINE OA 好友。
+> 現狀基線：83 組在架、74 組銷售中（12/06 API sweep）；0 銷售、0 LINE OA 好友。
 
 ## 一、核心結論（研究彙整）
 
@@ -56,7 +56,7 @@
 | 時間 | 節點 | 動作 |
 |---|---|---|
 | 12 月 | 聖誕／跨年 | 「跨年倒数」主題包 12/10 前上架；跨年限定免費包 12/29 |
-| 1 月 | 春節（2027/2/5 前後） | 春節主題包 1 月中上架（比節日早 4 週）；B2B 春節貼圖委託檔同步發（6–8 週提前量） |
+| 1 月 | 春節（2027/02/06，乙未羊年） | 春節主題包 1 月中上架（比節日早 4 週）；B2B 春節貼圖委託檔同步發（6–8 週提前量） |
 | 2 月 | 情人節 | 限定包 + 免費包 |
 
 ## 三、KPI 與 kill 條件（對齊 plan §8）
@@ -78,11 +78,29 @@
 - 多平台分發 WhatsApp/Telegram 貼圖（無收入，純社群價值，低優先）。
 - 自製周邊（實體貼紙）無 B2B 委託前先不啟動。
 
-## 五、研究補充（2026-12-05，web_fetch 驗證）
+## 五、研究補充（2026-12-05 驗證；12/05 晚間以 agent-reach Exa web channel 補全）
 
-> 本環境 web_search 不可用（無 API key），以下只列**當日可驗證**的官方來源與明確缺口，不混入未驗證資訊。
+> 本環境 web_search 不可用（無 API key），以下只列**當日可驗證**的官方來源與明確缺口，不混入未驗證資訊。標〔補〕者為 12/05 agent-reach（Exa）補驗項目。
 
-1. **分成結構（官方確認）**：LINE Creators 官方 How-to 頁（creator.line.me/en/howto/）：「50% of the revenue will be transferred to your registered bank account (after deduction of the 30% fee charged by Apple, Google, etc.)」→ 貼圖售價 × 70% × 50% ≈ **淨 35%**，與 kill-criterion 計算用的「LINE net ≈35%」一致（NT$72 包 ≈ 淨 NT$25/組、NT$30 mini ≈ 淨 NT$10/組）。
-2. **LINE Stickers Premium（官方提及、細節未驗證）**：同一頁面註明「If your stickers participate in the LINE Stickers Premium service, sales revenue will be transferred ... based on your LINE Stickers Premium revenue share instead」→ 若貼圖被選入 Premium 活動，收入改按訂閱分成計算（非單次購買）。**缺口**：Premium 收入分成比例／申請途徑本次未取得（LINE 官方 newsroom 頁面 404/DNS 失敗）。影響：若 24-pack 被選入 Premium，單組收入結構會變——上架前（12/10 前後）在 dashboard 查一次是否有 Premium 邀約即可。
-3. **缺口清單（下次可研究時補）**：(a) LINE 商店特輯／活動申請的具體入口與時程（目前只有 runbook IP hygiene 提到的「LINE feature participation」一句，無官方流程頁可驗證）；(b) Stickers Premium 分成比例；(c) 官方「每日免費」展示位的操作入口（§二 P0.1 依據的是 11/29 note.com 指南，非官方頁）。下次 session 若 web_search 恢復，先補這三項。
-4. **NT$30k 目標的渠道對齊（數字檢核，非新研究）**：LINE NT$15k ÷ 35% 淨分成 ≈ 每月零售額 NT$43k（NT$72 包 ≈ 600 組/月 或 NT$30 mini ≈ 1,430 組/月），加上 Gumroad NT$7k、B2B NT$7k。0 銷售基線下，最現實的加速槓桿仍是 §一 的目錄寬度＋特輯位＋短影片漏斗；殺死判讀以 12/07 precheck（`--check-date 2026-12-07`）為準。
+1. **分成結構（官方確認）**：LINE Creators 官方 How-to 頁（creator.line.me/en/howto/）：「50% of the revenue will be transferred to your registered bank account (after deduction of the 30% fee charged by Apple, Google, etc.)」→ 貼圖售價 × 70% × 50% ≈ **淨 35%**，與 kill-criterion 計算用的「LINE net ≈35%」一致（NT$72 包 ≈ 淨 NT$25/組、NT$30 mini ≈ 淨 NT$10/組）。〔補〕官方註記：2019-06-26 前的 Stamps Maker 舊包分成為 0 元（legacy 註記，不影響現行包）。
+2. **LINE Stickers Premium（〔補〕已驗證＝opt-in 訂閱制，非邀約制）**：
+   - 形式：平費制訂閱（flat-rate subscription）；**opt-in 入口在 Product Details 畫面**（官方 help contentId=20013132；creator.line.me/ja/terms §9）。**不是邀約制** → W50 checklist 的「查 dashboard 有無邀約」應改為「查 Product Details 有無 Premium opt-in」。
+   - 收入公式（2026-07-01 起的銷售）：訂閱用戶數 × ¥12（稅前）× 發送率（**per-send，非固定百分比**）。
+   - 單次購買收入**並行保留**（individual per-sale revenue continues in parallel）；即 Premium 是加項而非替代。
+   - 影響：24-pack 上線前（12/10 前後）到 Product Details 確認 Premium opt-in 即可，不需等邀約；APNG 支援名額是獨立項目。
+3. **缺口清單（12/05 補驗後狀態）**：
+   - **(a) 已閉合〔補〕**：LINE 商店特輯／活動入口＝Web CM 編輯畫面 > 販売情報 > 活動 checkbox > 提交；**限新包**；活動公告索引 `note.com/line_cm/m/m28ce6e1ac45c`。⚠️ **居住要件：参加居住国＝日本のみ**——使用者在 TW，資格未驗證；**未確認資格前不提交**，先在 dashboard 看該 checkbox 是否對本帳號開放。
+   - **(b) 已閉合〔補〕**：Premium 分成見 §五.2 per-send 公式；舊包 0 元註記見 §五.1。
+   - **(c) 仍未閉合**：官方「每日免費」展示位的操作入口（§二 P0.1 依據的是 11/29 note.com 指南，非官方頁）。
+4. **特輯活動日曆（〔補〕note.com/line_cm＋官方 help，12/05 驗證）**：
+
+   | 活動 | 申請期限 | 條件 | 特輯／上架窗口 |
+   |---|---|---|---|
+   | 一年中可用的特輯（1年を通して使える特集） | 12/02–2027/02/02 | ¥190+ | 2027/01/13–02/28 |
+   | あけおめスタンプ2027 第4弾 | 12/06–12/22 23:59 JST | ¥250+、8–40 slots、8+ 年末年始圖樣 | 12/29 上架、2027/03/31 10:59 自動下架 |
+
+   - 第4弾 **セレクション（特輯精選）不合格**：セレクション 僅限 12/26 前上架者，第4弾 12/29 上架已逾期；custom/message/emoji 類截止 12/22。
+   - **春節包雙吃**：CNY 2027 = 2027/02/06（乙未羊年），在 12/22 截止前，春節主題包可投「あけおめ第4弾」換 12/29 上架位（比春節早 5 週）；目標 ¥250+ 且 ≥8 張春節圖樣。P4 排程已修正為 02/06。
+   - 以上活動均有「居住国＝日本」要件；使用者 TW-based，**提交前先確認資格**。
+   - 〔補〕urajo（LINE 官方 2022-01 note）商店搜尋 8 規則：搜尋讀取**標題＋描述（描述上限 160 字＝免費 SEO 欄位）**；主圖決定購買；上架時点对齊特輯開始日；已售出的包建議用聊天視窗截圖作素材。
+5. **NT$30k 目標的渠道對齊（數字檢核，非新研究）**：LINE NT$15k ÷ 35% 淨分成 ≈ 每月零售額 NT$43k（NT$72 包 ≈ 600 組/月 或 NT$30 mini ≈ 1,430 組/月），加上 Gumroad NT$7k、B2B NT$7k。0 銷售基線下，最現實的加速槓桿仍是 §一 的目錄寬度＋特輯位＋短影片漏斗；殺死判讀以 12/07 precheck（`--check-date 2026-12-07`）為準。
