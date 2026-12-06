@@ -36,6 +36,19 @@
 | B2B 委案 | 0（春節案管道：MroBoss 主目標、12CM / DogCat Star / Digital Origin / Sky Digital 備援；kit 送件就緒，5 發待用戶執行） |
 | 目標 Mix（30k 月收） | LINE ~NT$15k + Gumroad ~NT$7k + B2B ~NT$7k（M3 = 春節檔 12/29 週） |
 
+### B2B 追發紀錄（12/06 schedule-a0d4b6a5）
+
+| 日期 | prospect | channel | status | 備註 |
+|------|----------|---------|--------|------|
+| 12/06 | MroBoss 寵物好事（#4，主目標） | LINE OA / 官網表單 | no_reply | 首發尚未由用戶送出（W50「5 發待用戶執行」）；追訊文案 + 12/12 硬期限行已備於 `b2b-chase-1206.md`，同 case 回覆、不新開 |
+| 12/06 | 12CM 睿鼎數位（#5） | Email / LINE 表單 | no_reply | 同上；12/09 後春節案即關窗 |
+| 12/06 | 汪喵星球 DogCat Star（#3） | LINE OA 客服 / IG DM | no_reply | 春節抽獎活動配會員限定貼圖角度 |
+| 12/06 | 美勢科技 Digital Origin（#1） | Email（business@digitalorigin.tw／表單） | no_reply | 代營運加購 pitch |
+| 12/06 | Sky Digital（#2，同 #1 文案） | Email 官網表單 | no_reply | 代營運加購 pitch |
+
+> 判定：5 家皆無回覆（`data/revenue.json` 無 `b2b_commissions` 條目；週報／chat 無回覆紀錄）。因首發 5 封截至 W50 仍未由用戶實際發出，12/06 動作＝把「原文 + 一列期限行」併為一次發出（MroBoss 第一）；若某家已先發過，則僅回貼同一 thread 的期限行。12/12 仍無回覆 → 標記 `no_reply_cny_closed`、改排 2 月「開工包」檔期（SOP §4）。
+> IP 衛生：本輪文案已將在架數由 68/62 更新為 **83 組在架／74 組銷售中**（12/06 sweep），持續不引用銷量。
+
 ---
 
 ### 本週產線執行紀錄（W50 期間）
