@@ -65,7 +65,7 @@
     }
   },
   "weekly_revenue": [],
-  "last_updated": "2026-12-05 10:10:50",
+  "last_updated": "2026-12-07",
   "line_sticker_sets": {
     "line_mochi_shiba_vol1": {
       "name": "麻糬柴犬系列 第一彈 (set 49342233)",
@@ -74,11 +74,11 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49342233",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "in_review",
+      "status": "on_sale",
       "submitted_at": "2026-11-21T00:00:00+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1"
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1 [2026-12-07 sweep] duplicate key synced upward to twin 49342233 status on_sale"
     },
     "line_office_capybara_vol1": {
       "name": "厭世水豚系列 第一彈 (set 49360002)",
@@ -260,7 +260,7 @@
       "submitted_at": null,
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1"
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1 [2026-12-07 sweep] live status rejected (set 49372819); kept in_review per forward-only rule"
     },
     "line_polar_bear_xiuxiu_vol4": {
       "name": "北極熊休休的冬季約會 (set 49541865)",
@@ -384,11 +384,11 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49402751",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "pending",
+      "status": "on_sale",
       "submitted_at": "2026-11-23T12:38:04+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (peach-bunny-sweet-20261123-1200, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (peach-bunny-sweet-20261123-1200, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49402751 status on_sale"
     },
     "line_set_49421085": {
       "name": "LINE sticker set 49421085 (felt-penguin-chubby)",
@@ -396,11 +396,11 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49421085",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "pending",
+      "status": "on_sale",
       "submitted_at": "2026-11-24T00:18:27+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (felt-penguin-chubby-20261124-0000, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (felt-penguin-chubby-20261124-0000, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49421085 status on_sale"
     },
     "line_set_49433186": {
       "name": "LINE sticker set 49433186 (sleepy-bear-toast)",
@@ -408,11 +408,11 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49433186",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "pending",
+      "status": "on_sale",
       "submitted_at": "2026-11-24T12:37:42+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (sleepy-bear-toast-20261124-1202, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (sleepy-bear-toast-20261124-1202, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49433186 status on_sale"
     },
     "line_set_49623558": {
       "name": "LINE sticker set 49623558 (felt-penguin-chubby)",
@@ -420,11 +420,11 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49623558",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "pending",
+      "status": "on_sale",
       "submitted_at": "2026-11-30T13:38:32+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (felt-penguin-chubby-20261130-0001, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (felt-penguin-chubby-20261130-0001, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49623558 status on_sale"
     },
     "line_set_49641309": {
       "name": "LINE sticker set 49641309 (sleepy-bear-toast)",
@@ -432,11 +432,11 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49641309",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "pending",
+      "status": "on_sale",
       "submitted_at": "2026-12-01T00:31:49+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (sleepy-bear-toast-20261201-0001, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (sleepy-bear-toast-20261201-0001, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49641309 status on_sale"
     },
     "line_set_49653803": {
       "name": "LINE sticker set 49653803 (polar-bear-xiuxiu-nye)",
@@ -456,11 +456,11 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49653975",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "pending",
+      "status": "on_sale",
       "submitted_at": "2026-12-01T11:49:03+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (office-capybara-reply-20261201-1147, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (office-capybara-reply-20261201-1147, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49653975 status on_sale"
     },
     "line_set_49655160": {
       "name": "LINE sticker set 49655160 (felt-hedgehog-cozy)",
@@ -480,11 +480,11 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49658001",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "pending",
+      "status": "on_sale",
       "submitted_at": "2026-12-01T14:26:51+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-mini-20261201-1425, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-mini-20261201-1425, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49658001 status on_sale"
     },
     "line_set_49761959": {
       "name": "LINE sticker set 49761959 (mochi-shiba-daily)",
@@ -492,11 +492,11 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49761959",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "pending",
+      "status": "on_sale",
       "submitted_at": "2026-12-04T14:16:13+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (mochi-shiba-daily-20261204-1338, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (mochi-shiba-daily-20261204-1338, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49761959 status on_sale"
     },
     "line_set_49778299": {
       "name": "LINE sticker set 49778299 (office-capybara-deadpan)",
@@ -504,17 +504,18 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49778299",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "pending",
+      "status": "on_sale",
       "submitted_at": "2026-12-05T00:19:41+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (office-capybara-deadpan-20261205-0000, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (office-capybara-deadpan-20261205-0000, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49778299 status on_sale"
     },
     "49809008": {
       "status": "pending",
       "title": "Whale Paopao: Xmas Gift Love 7",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552395Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552395Z",
+      "notes": "[2026-12-07 sweep] live status rejected; kept pending per forward-only rule; resubmit with fixes or archive"
     },
     "49776363": {
       "status": "on_sale",
@@ -523,16 +524,18 @@
       "seeded_at_utc": "2026-12-06T01:38:45.552419Z"
     },
     "49741725": {
-      "status": "pending",
+      "status": "on_sale",
       "title": "Whale Paopao: Stay-Home Date Love 6",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552424Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552424Z",
+      "notes": "[2026-12-07 sweep] live ready_for_sale; promoted pending -> on_sale"
     },
     "49732038": {
-      "status": "pending",
+      "status": "on_sale",
       "title": "Polar Bear Xiuxiu: Sweet Kitchen Love 3",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552426Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552426Z",
+      "notes": "[2026-12-07 sweep] live ready_for_sale; promoted pending -> on_sale"
     },
     "49575847": {
       "status": "on_sale",
@@ -670,7 +673,8 @@
       "status": "pending",
       "title": "Deadpan Office Capybara Daily",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552479Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552479Z",
+      "notes": "[2026-12-07 sweep] live status editing (back to editing)"
     },
     "49328760": {
       "status": "on_sale",
@@ -925,11 +929,12 @@
       "seeded_at_utc": "2026-12-06T01:38:45.552548Z"
     },
     "49808623": {
-      "status": "in_review",
+      "status": "on_sale",
       "title": "Wool Felt Tabby Cat Daily 40",
       "source": "line-api-sweep-2026-12-06",
       "note": "API confirmationStatus=in_review_3",
-      "seeded_at_utc": "2026-12-06T01:45:04.752535+00:00"
+      "seeded_at_utc": "2026-12-06T01:45:04.752535+00:00",
+      "notes": "[2026-12-07 sweep] live ready_for_sale; promoted in_review -> on_sale"
     }
   },
   "line_sticker_sets_meta": {
