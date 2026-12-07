@@ -20,6 +20,6 @@
 ## Next actions
 
 - [ ] 重審渠道：提高 B2B 權重（b2b-cny-proposal.md 12/12 硬期限不變），clip 產線改投 12CM 企業贊助方向
-- [ ] LINE 數據缺口：session ok → 重登 http://localhost:6868/line-login.html 後跑 probe + ingest
+- [ ] LINE 數據缺口：session 存活（cookie age 34.3h）；缺口在 v2 `revenue_share_history`/`requested_history` 404 與 `seller` transient 500 → 12/08 sweep 重試 v2/seller，無需重登
 
 Built by @slashman413 · [Kofi](https://ko-fi.com/ytstories0413)
