@@ -65,7 +65,7 @@
     }
   },
   "weekly_revenue": [],
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "line_sticker_sets": {
     "line_mochi_shiba_vol1": {
       "name": "麻糬柴犬系列 第一彈 (set 49342233)",
@@ -935,6 +935,14 @@
       "note": "API confirmationStatus=in_review_3",
       "seeded_at_utc": "2026-12-06T01:45:04.752535+00:00",
       "notes": "[2026-12-07 sweep] live ready_for_sale; promoted in_review -> on_sale"
+    },
+    "49873323": {
+      "status": "pending",
+      "title": "Polar Bear Xiuxiu: Countdown Date Love 5",
+      "source": "line-api-sweep-2026-12-08",
+      "note": "API confirmationStatus=waiting_for_review",
+      "seeded_at_utc": "2026-12-08T01:24:10.743482+00:00",
+      "notes": "[2026-12-08 sweep] live waiting_for_review; new set first seen, recorded as pending"
     }
   },
   "line_sticker_sets_meta": {
