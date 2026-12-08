@@ -3,7 +3,7 @@
 > 用途：首發 5 封（[b2b-outreach-queue.md](./b2b-outreach-queue.md) #1–5）發出後若未回覆，12/06 排程觸發時**同一 case / 同一 thread 回貼一輪**，不新開 case。
 > 發送規則：每家的追訊 = 該家原訊息（queue #1–5 或 [b2b-cny-proposal.md](./b2b-cny-proposal.md) §3.1–3.4 對應版）**不動**，在下方「追加行」選一句貼在訊息最上方或最下方。LINE OA 客服直接回同一對話窗；Email 用回覆同一 thread（Re: 原主旨）。
 > 時效依據：LINE 審核 1–3 週 → **12/12 開案硬期限；12/09 是任何春節案還能趕 1/26 上架的最後開案日**（proposal §2 時程表）。
-> IP 衛生同前：只用「83 組在架、74 組銷售中、LINE 特輯參與」（12/06 sweep 現值），不引用銷量。
+> IP 衛生同前：只用「84 組在架、77 組銷售中、LINE 特輯參與」（12/08 sweep 現值），不引用銷量。
 > 發送後：任何回覆 → proposal §4 回覆 SOP（`data/revenue.json` 加 `b2b_commissions`、週報 B2B 段記錄）。**12/12 仍未回覆 → 該家春節案關窗**，改排 2 月「開工包」檔期，週報記 `no_reply_cny_closed`。
 
 ---

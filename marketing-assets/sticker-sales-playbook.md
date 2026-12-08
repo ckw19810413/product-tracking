@@ -2,7 +2,7 @@
 
 > 目標：90 天內把 LINE 商店月收入做到 NT$15k（月 3 萬目標的 50% 分項）。本檔回答「消費者怎麼找到並買下貼圖」，與 [`b2b-prospect-list.md`](./b2b-prospect-list.md)（B2B 渠道）互補。
 > 研究來源：LINE Creators 官方文件／help2.line.me、note.com 日本 LINE 貼圖作者完整指南（2025-11-04）、kakameme 2026 創作者指南、TikTok #lineスタンプ宣伝です 社群樣式、linemarketing.org LINE OA 優惠券教學。
-> 現狀基線：83 組在架、74 組銷售中（12/06 API sweep）；0 銷售、0 LINE OA 好友。
+> 現狀基線：84 組在架、77 組銷售中（12/08 API sweep）；0 銷售、0 LINE OA 好友。
 
 ## 一、核心結論（研究彙整）
 
