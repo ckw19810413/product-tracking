@@ -65,7 +65,7 @@
     }
   },
   "weekly_revenue": [],
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "line_sticker_sets": {
     "line_mochi_shiba_vol1": {
       "name": "麻糬柴犬系列 第一彈 (set 49342233)",
@@ -937,12 +937,20 @@
       "notes": "[2026-12-07 sweep] live ready_for_sale; promoted in_review -> on_sale"
     },
     "49873323": {
-      "status": "pending",
+      "status": "in_review",
       "title": "Polar Bear Xiuxiu: Countdown Date Love 5",
       "source": "line-api-sweep-2026-12-08",
-      "note": "API confirmationStatus=waiting_for_review",
+      "note": "API confirmationStatus=waiting_for_approve",
       "seeded_at_utc": "2026-12-08T01:24:10.743482+00:00",
-      "notes": "[2026-12-08 sweep] live waiting_for_review; new set first seen, recorded as pending"
+      "notes": "[2026-12-08 sweep] live waiting_for_review; new set first seen, recorded as pending [2026-12-09 sweep] live waiting_for_approve (progressed from waiting_for_review); promoted pending->in_review (forward-only; NOT ready_for_sale, so no on_sale)"
+    },
+    "49909105": {
+      "status": "pending",
+      "title": "Cream Otter Shell Hugs Daily",
+      "source": "line-api-sweep-2026-12-09",
+      "note": "API confirmationStatus=waiting_for_review",
+      "seeded_at_utc": "2026-12-09T01:22:14.308480+00:00",
+      "notes": "[2026-12-09 sweep] live waiting_for_review; new set first seen (85 total live), recorded as pending"
     }
   },
   "line_sticker_sets_meta": {
