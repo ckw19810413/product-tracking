@@ -65,7 +65,7 @@
     }
   },
   "weekly_revenue": [],
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "line_sticker_sets": {
     "line_mochi_shiba_vol1": {
       "name": "麻糬柴犬系列 第一彈 (set 49342233)",
@@ -674,7 +674,7 @@
       "title": "Deadpan Office Capybara Daily",
       "source": "line-api-sweep-2026-12-06",
       "seeded_at_utc": "2026-12-06T01:38:45.552479Z",
-      "notes": "[2026-12-07 sweep] live status editing (back to editing)"
+      "notes": "[2026-12-07 sweep] live status editing (back to editing) [2026-12-10 sweep] live editing (no forward move); kept pending"
     },
     "49328760": {
       "status": "on_sale",
@@ -937,20 +937,36 @@
       "notes": "[2026-12-07 sweep] live ready_for_sale; promoted in_review -> on_sale"
     },
     "49873323": {
-      "status": "in_review",
+      "status": "on_sale",
       "title": "Polar Bear Xiuxiu: Countdown Date Love 5",
       "source": "line-api-sweep-2026-12-08",
-      "note": "API confirmationStatus=waiting_for_approve",
+      "note": "API confirmationStatus=ready_for_sale",
       "seeded_at_utc": "2026-12-08T01:24:10.743482+00:00",
-      "notes": "[2026-12-08 sweep] live waiting_for_review; new set first seen, recorded as pending [2026-12-09 sweep] live waiting_for_approve (progressed from waiting_for_review); promoted pending->in_review (forward-only; NOT ready_for_sale, so no on_sale)"
+      "notes": "[2026-12-08 sweep] live waiting_for_review; new set first seen, recorded as pending [2026-12-09 sweep] live waiting_for_approve (progressed from waiting_for_review); promoted pending->in_review (forward-only; NOT ready_for_sale, so no on_sale) [2026-12-10 sweep] live ready_for_sale -> promoted in_review->on_sale (API confirmationStatus=ready_for_sale)"
     },
     "49909105": {
-      "status": "pending",
+      "status": "in_review",
       "title": "Cream Otter Shell Hugs Daily",
       "source": "line-api-sweep-2026-12-09",
-      "note": "API confirmationStatus=waiting_for_review",
+      "note": "API confirmationStatus=in_review_1",
       "seeded_at_utc": "2026-12-09T01:22:14.308480+00:00",
-      "notes": "[2026-12-09 sweep] live waiting_for_review; new set first seen (85 total live), recorded as pending"
+      "notes": "[2026-12-09 sweep] live waiting_for_review; new set first seen (85 total live), recorded as pending [2026-12-10 sweep] live in_review_1 -> promoted pending->in_review (forward-only)"
+    },
+    "49941035": {
+      "status": "pending",
+      "title": "Whale Paopao: Clingy Love Days 8",
+      "source": "line-api-sweep-2026-12-10",
+      "note": "API confirmationStatus=waiting_for_review",
+      "seeded_at_utc": "2026-12-10T01:01:00+00:00",
+      "notes": "[2026-12-10 sweep] live waiting_for_review; new set first seen (86 total live), recorded as pending"
+    },
+    "49372819": {
+      "status": "in_review",
+      "title": "Cream Otter Cozy Daily",
+      "source": "line-api-sweep-2026-12-10",
+      "note": "API confirmationStatus=rejected",
+      "seeded_at_utc": null,
+      "notes": "[2026-12-10 sweep] live rejected; kept in_review per forward-only rule; raw key added to mirror slug line_cream_otter_cozy"
     }
   },
   "line_sticker_sets_meta": {
