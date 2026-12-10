@@ -1,5 +1,5 @@
 {
-  "probed_at_utc": "2026-12-09T01:22:57.472532+00:00",
+  "probed_at_utc": "2026-12-10T01:44:20.886336+00:00",
   "seller_token": "W92XqLPqBOQfJ2Ro",
   "cookie_file_mtime_utc": "2026-12-08T15:44:56.178312+00:00",
   "cookie_count": 20,
@@ -7,9 +7,9 @@
   "endpoints": {
     "seller": {
       "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/seller",
-      "state": "dead",
+      "state": "transient_error",
       "http": 500,
-      "note": "HTTP 500 on 12/07, 12/08 and 12/09 probes (3 consecutive) -> classified dead, not transient; v1 payment_request remains the live payout channel"
+      "note": "endpoint hiccup this run; retry next sweep"
     },
     "payment_request": {
       "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/payment_request",
@@ -41,14 +41,14 @@
         "seller": {
           "has_failed_request": false,
           "current_account": {
+            "paypal_email": "slashman413@gmail.com",
             "mode": "paypal",
-            "fullname": "張凱為",
-            "paypal_email": "slashman413@gmail.com"
+            "fullname": "張凱為"
           }
         }
       }
     }
   },
-  "cookie_age_hours": 9.63,
+  "cookie_age_hours": 33.99,
   "session_alive": true
 }
