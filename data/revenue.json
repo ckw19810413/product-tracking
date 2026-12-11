@@ -65,7 +65,7 @@
     }
   },
   "weekly_revenue": [],
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "line_sticker_sets": {
     "line_mochi_shiba_vol1": {
       "name": "麻糬柴犬系列 第一彈 (set 49342233)",
@@ -515,7 +515,7 @@
       "title": "Whale Paopao: Xmas Gift Love 7",
       "source": "line-api-sweep-2026-12-06",
       "seeded_at_utc": "2026-12-06T01:38:45.552395Z",
-      "notes": "[2026-12-07 sweep] live status rejected; kept pending per forward-only rule; resubmit with fixes or archive"
+      "notes": "[2026-12-07 sweep] live status rejected; kept pending per forward-only rule; resubmit with fixes or archive [2026-12-11 sweep] live waiting_for_review (resubmitted; was rejected 12/10); kept pending (pre-review tier)"
     },
     "49776363": {
       "status": "on_sale",
@@ -966,7 +966,15 @@
       "source": "line-api-sweep-2026-12-10",
       "note": "API confirmationStatus=rejected",
       "seeded_at_utc": null,
-      "notes": "[2026-12-10 sweep] live rejected; kept in_review per forward-only rule; raw key added to mirror slug line_cream_otter_cozy"
+      "notes": "[2026-12-10 sweep] live rejected; kept in_review per forward-only rule; raw key added to mirror slug line_cream_otter_cozy [2026-12-11 sweep] live in_review_1 (resubmitted after 12/10 rejection); kept in_review per forward-only"
+    },
+    "49973653": {
+      "status": "pending",
+      "title": "Grumpy Frog Year-End Party",
+      "source": "line-api-sweep-2026-12-11",
+      "note": "API confirmationStatus=waiting_for_review",
+      "seeded_at_utc": "2026-12-11T01:00:00+00:00",
+      "notes": "[2026-12-11 sweep] live waiting_for_review; new set first seen (87 total live), recorded as pending"
     }
   },
   "line_sticker_sets_meta": {
