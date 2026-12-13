@@ -65,7 +65,7 @@
     }
   },
   "weekly_revenue": [],
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-13",
   "line_sticker_sets": {
     "line_mochi_shiba_vol1": {
       "name": "麻糬柴犬系列 第一彈 (set 49342233)",
@@ -511,11 +511,11 @@
       "notes": "seeded 2026-12-05 from runs.jsonl (office-capybara-deadpan-20261205-0000, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49778299 status on_sale"
     },
     "49809008": {
-      "status": "pending",
+      "status": "on_sale",
       "title": "Whale Paopao: Xmas Gift Love 7",
       "source": "line-api-sweep-2026-12-06",
       "seeded_at_utc": "2026-12-06T01:38:45.552395Z",
-      "notes": "[2026-12-07 sweep] live status rejected; kept pending per forward-only rule; resubmit with fixes or archive [2026-12-11 sweep] live waiting_for_review (resubmitted; was rejected 12/10); kept pending (pre-review tier)"
+      "notes": "[2026-12-07 sweep] live status rejected; kept pending per forward-only rule; resubmit with fixes or archive [2026-12-11 sweep] live waiting_for_review (resubmitted; was rejected 12/10); kept pending (pre-review tier) [2026-12-12 sweep] resubmitted 12/11, now ready_for_sale!"
     },
     "49776363": {
       "status": "on_sale",
@@ -953,12 +953,12 @@
       "notes": "[2026-12-09 sweep] live waiting_for_review; new set first seen (85 total live), recorded as pending [2026-12-10 sweep] live in_review_1 -> promoted pending->in_review (forward-only)"
     },
     "49941035": {
-      "status": "pending",
+      "status": "on_sale",
       "title": "Whale Paopao: Clingy Love Days 8",
       "source": "line-api-sweep-2026-12-10",
       "note": "API confirmationStatus=waiting_for_review",
       "seeded_at_utc": "2026-12-10T01:01:00+00:00",
-      "notes": "[2026-12-10 sweep] live waiting_for_review; new set first seen (86 total live), recorded as pending"
+      "notes": "[2026-12-10 sweep] live waiting_for_review; new set first seen (86 total live), recorded as pending [2026-12-12 sweep] ready_for_sale! Whale Paopao Clingy Love Days 8 live."
     },
     "49372819": {
       "status": "in_review",
@@ -966,15 +966,23 @@
       "source": "line-api-sweep-2026-12-10",
       "note": "API confirmationStatus=rejected",
       "seeded_at_utc": null,
-      "notes": "[2026-12-10 sweep] live rejected; kept in_review per forward-only rule; raw key added to mirror slug line_cream_otter_cozy [2026-12-11 sweep] live in_review_1 (resubmitted after 12/10 rejection); kept in_review per forward-only"
+      "notes": "[2026-12-10 sweep] live rejected; kept in_review per forward-only rule; raw key added to mirror slug line_cream_otter_cozy [2026-12-11 sweep] live in_review_1 (resubmitted after 12/10 rejection); kept in_review per forward-only [2026-12-12 sweep] resubmitted after 12/10 rejection, now in_review_1"
     },
     "49973653": {
-      "status": "pending",
+      "status": "on_sale",
       "title": "Grumpy Frog Year-End Party",
       "source": "line-api-sweep-2026-12-11",
       "note": "API confirmationStatus=waiting_for_review",
       "seeded_at_utc": "2026-12-11T01:00:00+00:00",
-      "notes": "[2026-12-11 sweep] live waiting_for_review; new set first seen (87 total live), recorded as pending"
+      "notes": "[2026-12-11 sweep] live waiting_for_review; new set first seen (87 total live), recorded as pending [2026-12-12 sweep] ready_for_sale! Grumpy Frog Year-End Party live."
+    },
+    "50009930": {
+      "status": "on_sale",
+      "title": "Red Pandas Lili & Momo: Love Days",
+      "source": "line-api-sweep-2026-12-13",
+      "note": "API confirmationStatus=ready_for_sale",
+      "seeded_at_utc": "2026-12-13T01:00:00+00:00",
+      "notes": "[2026-12-13 sweep] new vs ledger; was waiting_for_review on 12/12, now ready_for_sale (on_sale)"
     }
   },
   "line_sticker_sets_meta": {
