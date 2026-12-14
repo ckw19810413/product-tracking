@@ -1,44 +1,102 @@
-# 週報 W51（2026-12-08 – 12/14）— 12/13 部分報告
+# 每週數位商品收入報告
 
-> 部分報告（12/13 生成，週中）。完整週報 12/14 補齊。本週重點：B2B CNY closeout。
-
-### LINE 貼圖線（12/13 快照）
-
-- 12/13 paged sweep：88 組共計 / 82 ready_for_sale / 5 in_review_1 / 1 editing；ledger 116 entries（+50009930 Red Pandas Lili & Momo: Love Days on_sale，12/12 漏補，12/13 以現況補記）。
-- 12/13 earnings probe exit 0：cookie 105.44h（12/08 re-login 起），v2/seller 500 持續（第 6 日）；最後一筆 live 銷售 11/30 ¥723 ≈ NT$149.46，無新數據。
-- NYE 發射門：49658001 NYE Mini Pack on_sale ✅；49653803 仍 in_review_1 → 照 HOLD 規則，**12/15 硬停**；重恢復需 live cookie + 重建 prompt manifest。
-- Cookie 已 105h+，建議 re-login（`http://localhost:6868/line-login.html`）。
-
-### B2B 通道
-
-- **12/13 01:00Z CNY closeout：`no_reply_cny_closed`（5/5 全無回覆）**
-- 掃描依據：`data/revenue.json` 無 `b2b_commissions` 鍵；W50 B2B 段「0 成案」；12/06–12/13 週報無任何回覆記錄。
-
-| date | prospect | channel | status | 備註 |
-|------|----------|---------|--------|------|
-| 12/13 | Digital Origin（#1 美勢科技） | email | no_reply_cny_closed | 12/06 chase 後無回覆；12/09 最後開案日已過 |
-| 12/13 | Sky Digital（#2） | email | no_reply_cny_closed | 同上 |
-| 12/13 | DogCat Star（#3 汪喵星球） | email | no_reply_cny_closed | 同上（春節抽獎角度未吸引） |
-| 12/13 | MroBoss（#4 寵物好事，主目標） | email | no_reply_cny_closed | 主目標仍無回覆；12/19 定稿 milestone 作廢 |
-| 12/13 | 12CM 睿鼎數位（#5） | email | no_reply_cny_closed | clip→12CM 企業贊助方向亦無回覆 |
-
-- **處置（依 `b2b-cny-proposal.md` §4 + `b2b-chase-1206.md` SOP）：**
-  1. 開工包 slot 重排至 **2027/02 post-CNY**（乙未 CNY = 2027/02/06）；reminder 設於 2027/02/15 09:00+08。
-  2. Spec 已起草：[kaigong-pack-spec.md](../production/pack-specs/kaigong-pack-spec.md)（24 張含 6 APNG、NT$72、產出 2027/01/10–15、提交 01/16、上架 02/08–15；B2B 雙用模板）。
-  3. IP 衛生：B2B 文件在架數字仍為「84 組在架、77 組銷售中」（12/08 marker）→ live 12/13 = 88 共計 / **82** ready_for_sale；**僅在重發前刷新**，且不得引用銷售數字。
-- Kill-criterion 全檢 12/27（Day-28）不變；clip 觀看仍 0（無用戶回報自 11/29 起）。
+## 2026-W51 (2026-12-14 - 2026-12-20)
+**報告日期:** 2026-12-14
+**資料來源:** Gumroad API (slashmaster6 / Kai Wei Chang)
 
 ---
 
-### KPI 對照（週目標 NT$30,000/月）— 承 W50
+### 財務摘要
 
-| 通道 | 月目標 | 實測 | 達成率 | 備註 |
-|------|------|------|------|------|
-| LINE 貼圖 | NT$15,000 | NT$149.46（MTD ¥723，11/30） | 0.5% | net 35% 後 ≈ NT$52 |
-| Gumroad | NT$7,000 | NT$0 | 0% | 3 貼圖 SKU 未註冊 |
-| B2B | NT$7,000 | NT$0 | 0% | CNY 5/5 no_reply_cny_closed，重排 2027/02 |
-| **合計** | **NT$30,000** | **≈ NT$149** | **0.5%** | 主要缺口：B2B 成案 + LINE 流量 |
+| 指標 | 數值 |
+|------|------|
+| 歷史總收入 | **$0.00** |
+| 累計客戶 | 0 |
+| 歷史總銷售 | 0 筆 |
+| 已上架產品 | 20 個 |
+| 草稿產品 | 1 個 |
 
 ---
 
-Built by @slashman413 · [Kofi](https://ko-fi.com/ytstories0413)
+### 各產品收入
+
+| 產品 | 價格 | 銷售量 | 收入 | 狀態 |
+|------|------|--------|------|------|
+| KDP AI Publishing Pipeline | $99 | 0 | $0.00 | ⚠️ 待檢查 |
+| Faceless YouTube Automation Kit | $79 | 0 | $0.00 | ⚠️ 待檢查 |
+| TapPay 整合範例包 — Next.js / Express / Laravel 完整後端 + 18 種支付前端模組 | $49 | 0 | $0.00 | ⚠️ 待檢查 |
+| 台股公開資料掃描報告 — 每日盤後條件篩選結果整理 | NT$399 a month | 0 | $0.00 | ⚠️ 待檢查 |
+| Cowork Pro | $19 a month | 0 | $0.00 | ⚠️ 待檢查 |
+| B2B AI Implementation — $1,250 Kickoff Deposit (50% of $2,500 Sprint) | $1,250 | 0 | $0.00 | ⚠️ 待檢查 |
+| B2B AI Workflow Builder Implementation — $2,500 Fixed-Scope Sprint | $2,500 | 0 | $0.00 | ⚠️ 待檢查 |
+| LINE 對話生成器 Pro 授權 · LINE Chat Generator Pro | NT$39 | 0 | $0.00 | ✅ 可購買 |
+| The One-Person Studio | $12 | 0 | $0.00 | ✅ 可購買 |
+| AI Workflow Builder — Free Sample Workflow | $0+ | 0 | $0.00 | ✅ 可購買 |
+| AI Prompt Library — Free Sample (12 Real Prompts) | $0+ | 0 | $0.00 | ✅ 可購買 |
+| Slashman Tools Everything Bundle — 12 Products + All Future Releases | $199 | 0 | $0.00 | ✅ 可購買 |
+| AI Workflow Builder — Turn Prompts into Validated Multi-Agent Workflows | $99 | 0 | $0.00 | ✅ 可購買 |
+| ETF Dashboard — Track Taiwan High-Yield & Global ETFs | $29 | 0 | $0.00 | ✅ 可購買 |
+| Ship With AI: The 4-Hour Course to Automate Real Work (No Code) | $39 | 0 | $0.00 | ✅ 可購買 |
+| AI Practical Course in Traditional Chinese — 4 Modules, 17 Lessons (Zero to Advanced) | $69 | 0 | $0.00 | ✅ 可購買 |
+| AI Prompt Library — 95+ Battle-Tested Prompts, Copy-Paste Ready | $39 | 0 | $0.00 | ✅ 可購買 |
+| DGX Spark (GB10) Dual-Model LLM Deployment Kit: Run Two Models on One Box Without OOM | $79 | 0 | $0.00 | ✅ 可購買 |
+| SAAS Starter Kit | $99.99 | 0 | $0.00 | ✅ 可購買 |
+| Automation - 2 People Chat News | $19 | 0 | $0.00 | ✅ 可購買 |
+
+---
+
+### 草稿/未完成產品
+
+
+| 產品 | 價格 | 狀態 |
+|------|------|------|
+| AI Developer Stack Bundle: Orchestrate, Ship & Host | $79 | ❌ 草稿 |
+
+
+---
+
+### 瓶頸分析
+
+**🟠 瓶頸 1: 20 個已上架產品零銷售**
+- 涉及產品: KDP AI Publishing Pipeline, Faceless YouTube Automation Kit, TapPay 整合範例包 — Next.js / Express / Laravel 完整後端 + 18 種支付前端模組, 台股公開資料掃描報告 — 每日盤後條件篩選結果整理, Cowork Pro, B2B AI Implementation — $1,250 Kickoff Deposit (50% of $2,500 Sprint), B2B AI Workflow Builder Implementation — $2,500 Fixed-Scope Sprint, LINE 對話生成器 Pro 授權 · LINE Chat Generator Pro, The One-Person Studio, AI Workflow Builder — Free Sample Workflow, AI Prompt Library — Free Sample (12 Real Prompts), Slashman Tools Everything Bundle — 12 Products + All Future Releases, AI Workflow Builder — Turn Prompts into Validated Multi-Agent Workflows, ETF Dashboard — Track Taiwan High-Yield & Global ETFs, Ship With AI: The 4-Hour Course to Automate Real Work (No Code), AI Practical Course in Traditional Chinese — 4 Modules, 17 Lessons (Zero to Advanced), AI Prompt Library — 95+ Battle-Tested Prompts, Copy-Paste Ready, DGX Spark (GB10) Dual-Model LLM Deployment Kit: Run Two Models on One Box Without OOM, SAAS Starter Kit, Automation - 2 People Chat News
+- 建議: 優化現有商品頁導購連結與轉換漏斗追蹤
+
+**🟡 瓶頸 2: 7 個已上架產品缺少封面圖**
+- 涉及產品: KDP AI Publishing Pipeline, Faceless YouTube Automation Kit, TapPay 整合範例包 — Next.js / Express / Laravel 完整後端 + 18 種支付前端模組, 台股公開資料掃描報告 — 每日盤後條件篩選結果整理, Cowork Pro, B2B AI Implementation — $1,250 Kickoff Deposit (50% of $2,500 Sprint), B2B AI Workflow Builder Implementation — $2,500 Fixed-Scope Sprint
+- 建議: 補齊產品封面圖
+
+**🔴 瓶頸 3: 2 個已上架產品缺少實際內容檔或 Rich Content**
+- 涉及產品: B2B AI Implementation — $1,250 Kickoff Deposit (50% of $2,500 Sprint), B2B AI Workflow Builder Implementation — $2,500 Fixed-Scope Sprint
+- 建議: 上傳產品內容檔案或設定 Rich Content，否則無法交付
+
+**🟡 瓶頸 4: 2 個已上架產品缺少標籤 (tags)**
+- 涉及產品: B2B AI Implementation — $1,250 Kickoff Deposit (50% of $2,500 Sprint), B2B AI Workflow Builder Implementation — $2,500 Fixed-Scope Sprint
+- 建議: 為缺少標籤的產品補上相關標籤
+
+**🟡 瓶頸 5: 1 個產品仍為草稿狀態**
+- 涉及產品: AI Developer Stack Bundle: Orchestrate, Ship & Host
+- 建議: 評估是否完成草稿產品上架或清理
+
+### 關鍵洞察
+
+⚠️ 歷史總收入為 $0 — 產品已上架且具備交付內容，需聚焦導購轉換
+
+### Gumroad 產品健康度（API 實測）
+- 內容交付 (files / rich_content)：18/20 個已上架產品具備檔案或 Rich Content 交付
+- 產品封面 (covers)：13/20 個已上架產品已設定封面圖
+- 產品標籤 (tags)：18/20 個已上架產品已設定標籤
+
+---
+
+### 下週行動項目
+
+- [ ] 優化現有商品頁導購連結與轉換漏斗追蹤（20 個已上架產品零銷售）
+- [ ] 補齊產品封面圖（7 個已上架產品缺少封面圖）
+- [ ] 上傳產品內容檔案或設定 Rich Content，否則無法交付（2 個已上架產品缺少實際內容檔或 Rich Content）
+- [ ] 為缺少標籤的產品補上相關標籤（2 個已上架產品缺少標籤 (tags)）
+- [ ] 評估是否完成草稿產品上架或清理（1 個產品仍為草稿狀態）
+
+---
+
+*資料來源: Gumroad REST API v2 (自動抓取)*
+*生成時間: 2026-12-14 10:00 CST*

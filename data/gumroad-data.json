@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "week": "2026-W50",
+  "date": "2026-12-14",
+  "week": "2026-W51",
   "account": {
     "name": "Kai Wei Chang",
     "display_name": "Kai Wei Chang",
@@ -12,6 +12,66 @@
   "sales_count": 0,
   "total_revenue_cents": 0,
   "products": [
+    {
+      "name": "KDP AI Publishing Pipeline",
+      "price": "$99",
+      "sales_count": 0,
+      "sales_usd_cents": 0.0,
+      "short_url": "https://slashmaster6.gumroad.com/l/qavddz",
+      "has_cover": false,
+      "has_file": true,
+      "files_count": 1,
+      "has_rich_content": true,
+      "tags_count": 10
+    },
+    {
+      "name": "Faceless YouTube Automation Kit",
+      "price": "$79",
+      "sales_count": 0,
+      "sales_usd_cents": 0.0,
+      "short_url": "https://slashmaster6.gumroad.com/l/ijnepe",
+      "has_cover": false,
+      "has_file": true,
+      "files_count": 1,
+      "has_rich_content": true,
+      "tags_count": 7
+    },
+    {
+      "name": "TapPay 整合範例包 — Next.js / Express / Laravel 完整後端 + 18 種支付前端模組",
+      "price": "$49",
+      "sales_count": 0,
+      "sales_usd_cents": 0.0,
+      "short_url": "https://slashmaster6.gumroad.com/l/tsggkw",
+      "has_cover": false,
+      "has_file": true,
+      "files_count": 1,
+      "has_rich_content": true,
+      "tags_count": 8
+    },
+    {
+      "name": "台股公開資料掃描報告 — 每日盤後條件篩選結果整理",
+      "price": "NT$399 a month",
+      "sales_count": 0,
+      "sales_usd_cents": 0.0,
+      "short_url": "https://slashmaster6.gumroad.com/l/hpikpr",
+      "has_cover": false,
+      "has_file": true,
+      "files_count": 1,
+      "has_rich_content": false,
+      "tags_count": 5
+    },
+    {
+      "name": "Cowork Pro",
+      "price": "$19 a month",
+      "sales_count": 0,
+      "sales_usd_cents": 0.0,
+      "short_url": "https://slashmaster6.gumroad.com/l/cqruyc",
+      "has_cover": false,
+      "has_file": true,
+      "files_count": 1,
+      "has_rich_content": false,
+      "tags_count": 5
+    },
     {
       "name": "B2B AI Implementation — $1,250 Kickoff Deposit (50% of $2,500 Sprint)",
       "price": "$1,250",
@@ -109,18 +169,6 @@
       "tags_count": 20
     },
     {
-      "name": "AI Developer Stack Bundle: Orchestrate, Ship & Host",
-      "price": "$79",
-      "sales_count": 0,
-      "sales_usd_cents": 0.0,
-      "short_url": "https://slashmaster6.gumroad.com/l/ai-dev-stack",
-      "has_cover": true,
-      "has_file": true,
-      "files_count": 1,
-      "has_rich_content": false,
-      "tags_count": 20
-    },
-    {
       "name": "ETF Dashboard — Track Taiwan High-Yield & Global ETFs",
       "price": "$29",
       "sales_count": 0,
@@ -130,18 +178,6 @@
       "has_file": true,
       "files_count": 1,
       "has_rich_content": false,
-      "tags_count": 20
-    },
-    {
-      "name": "Cowork Pro",
-      "price": "$59",
-      "sales_count": 0,
-      "sales_usd_cents": 0.0,
-      "short_url": "https://slashmaster6.gumroad.com/l/cowork-pro",
-      "has_cover": true,
-      "has_file": true,
-      "files_count": 1,
-      "has_rich_content": true,
       "tags_count": 20
     },
     {
