@@ -19,6 +19,14 @@
       "total": 0,
       "source": "agent-recorded: reports/weekly-2026-W50.md logged 0 clip views since Day-1 (11/29); no user-reported TikTok/Shorts totals submitted as of 12/05",
       "note": "Value is agent-recorded, NOT user-confirmed. If user reports >=5,000 cumulative views, overwrite this entry and re-run scripts/kill-precheck.py --date 2026-12-04 to re-issue the verdict."
+    },
+    {
+      "date": "2026-12-15",
+      "tiktok_total": 0,
+      "shorts_total": 0,
+      "total": 0,
+      "source": "agent-recorded",
+      "note": "No new clip-view report from user on 12/15. TikTok/Shorts views remain unreported; cumulative still 0. LINE: no NEW sticker sets since 12/13 sweep; 49513803 (Capybara Vol.2) rejected by LINE, 50130331 (Lamb Miemie: Year of the Goat) newly submitted and in review. LINE revenue API still has no revenue figures (v1 returns account info only, v2 payment endpoints 404/500)."
     }
   ]
 }

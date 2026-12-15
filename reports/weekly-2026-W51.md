@@ -1,8 +1,20 @@
 # 每週數位商品收入報告
 
 ## 2026-W51 (2026-12-14 - 2026-12-20)
-**報告日期:** 2026-12-14
-**資料來源:** Gumroad API (slashmaster6 / Kai Wei Chang)
+**報告日期:** 2026-12-14（12/15 更新）
+**資料來源:** Gumroad API (slashmaster6 / Kai Wei Chang) + LINE 创作者 API
+
+---
+
+### 12/15 更新（LINE 創作者 API 重連）
+
+- **12/15 LINE 貼圖 API 已恢復連線**：cookie 於 12/14 10:49 重新登入（cookie file mtime 12/14 10:49），本次 sweep 89 組全部回傳成功（exit 0）。
+- **新上架 1 組**：`50130331` *Lamb Miemie: Year of the Goat*（待審，waiting_for_review）— 已入帳。
+- **被駁回 1 組**：`49513803` Deadpan Office Capybara Daily Vol. 2（厭世水豚社畜日常 第二彈）→ in_review_1 → **rejected**。建議檢查 24 格是否踩 LINE 審查紅線（商標/肖像/敏感主題），修後重傳。
+- **LINE 收入 API 無法取得數字**：本次 probe 確認 `v1 payment_request` 回 200 但只回傳賣家帳號設定（paypal, has_failed_request=false），**沒有收入欄位**；`v2 payment_request / revenue_share_history / requested_history` 全為 404/500。→ **LINE 端 API 無法取得收入數字，`line_sales_total` = NT$149.46 維持帳冊累計值（最後一次已知成交 2025-10-23）**。
+- **LINE 在架：82 / 89 組可銷售**；in_review_1：49909105、49655160、49653803、49372819；待審：50130331；editing：49336509。
+
+> ⚠️ 重點：LINE 收入目前只能靠 ledger 累計 NT$149.46（11/24–12/06 期間），API 端沒有即時收入來源。若要真正掌握 LINE 收入，需登入 LINE Creator 後台的「收入」頁面截圖/匯出，或等 LINE 開放 v2 收入 API。
 
 ---
 

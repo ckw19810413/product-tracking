@@ -65,7 +65,7 @@
     }
   },
   "weekly_revenue": [],
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "line_sticker_sets": {
     "line_mochi_shiba_vol1": {
       "name": "麻糬柴犬系列 第一彈 (set 49342233)",
@@ -165,11 +165,19 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49513803",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "in_review",
+      "status": "rejected",
       "submitted_at": "2026-11-27T00:43:53+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1"
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1 | 2026-12-15 sweep: LINE status in_review_1 -> rejected (kept prior status in_history) | 2026-12-15 sweep: status changed rejected -> rejected",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": "in_review",
+          "to": "rejected",
+          "source": "line-api-sweep"
+        }
+      ]
     },
     "line_felt_tabby": {
       "name": "羊毛氈橘貓的呆萌生活",
@@ -574,10 +582,19 @@
       "seeded_at_utc": "2026-12-06T01:38:45.552451Z"
     },
     "49513803": {
-      "status": "in_review",
+      "status": "rejected",
       "title": "Deadpan Office Capybara Daily Vol. 2",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552452Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552452Z",
+      "notes": "2026-12-15 sweep: LINE status in_review_1 -> rejected (kept prior status in_history) | 2026-12-15 sweep: status changed rejected -> rejected",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "from": "in_review",
+          "to": "rejected",
+          "source": "line-api-sweep"
+        }
+      ]
     },
     "49510772": {
       "status": "on_sale",
@@ -983,6 +1000,30 @@
       "note": "API confirmationStatus=ready_for_sale",
       "seeded_at_utc": "2026-12-13T01:00:00+00:00",
       "notes": "[2026-12-13 sweep] new vs ledger; was waiting_for_review on 12/12, now ready_for_sale (on_sale)"
+    },
+    "50130331": {
+      "id": 50130331,
+      "title": "Lamb Miemie: Year of the Goat",
+      "status": "waiting_for_review",
+      "line_set_id": "50130331",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "submitted_at": "2026-12-15T01:58:49Z",
+      "notes": "api/v2/sticker sweep 2026-12-15 ~01:59 UTC: NEW set vs 12/13 ledger, status waiting_for_review"
+    },
+    "line_lamb_miemie_year_of_the_goat": {
+      "id": 50130331,
+      "title": "Lamb Miemie: Year of the Goat",
+      "status": "waiting_for_review",
+      "line_set_id": "50130331",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "submitted_at": "2026-12-15T01:58:49Z",
+      "notes": "api/v2/sticker sweep 2026-12-15 ~01:59 UTC: NEW set vs 12/13 ledger, status waiting_for_review"
     }
   },
   "line_sticker_sets_meta": {
@@ -994,12 +1035,12 @@
     "ledger_note": "12/05 ledger backfill: add 49761959 (Mochi Shiba Vol. 3, submitted 12/04 14:16+08) and 49778299 (Capybara Blue Tie Daily, submitted 12/05 00:19+08), both submitted_for_review via local ComfyUI :8188 before legacy container stop; 27->29 sets tracked. 12/05 08:48+08 idx-2 felt-tabby-cat preflight exit 3 root cause: unet/flux1-dev-fp8.safetensors is a 29-byte HF 401 placeholder -> wool_felt_macro temporarily flipped to flux-schnell/8 in styles.json (commit ac4dd94); felt-tabby resubmit in progress via h3 :8189."
   },
   "line_earnings": {
-    "last_probed_at_utc": "2026-12-01T02:13:20.026839+00:00",
+    "last_probed_at_utc": "2026-12-15T01:40:00Z",
     "ingested_at_utc": "2026-12-01T02:13:38.931687+00:00",
     "seller_token": "W92XqLPqBOQfJ2Ro",
-    "probe_status": "ok",
+    "probe_status": "live",
     "summary": {
-      "note": "raw captured; summary field mapping pending first live payload"
+      "note": "No LINE revenue figure retrievable via API (v1 returns account config only; v2 endpoints 404/500). Cumulative LINE revenue = line_sales_total in ledger."
     },
     "raw": {
       "seller": {
@@ -1045,6 +1086,7 @@
           }
         }
       }
-    }
+    },
+    "probe_note": "12/15: v1 payment_request HTTP 200 but returns seller account config only (no revenue data). v2 endpoints still 404/500. No new revenue figures obtainable via API."
   }
 }
