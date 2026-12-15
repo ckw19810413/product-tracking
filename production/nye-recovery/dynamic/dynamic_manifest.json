@@ -1,0 +1,203 @@
+{
+  "pack_id": "polar-bear-xiuxiu-nye-20261201-1134",
+  "ai_generated": true,
+  "backend_requested": "procedural",
+  "backend_used": "procedural",
+  "fallback_reason": "",
+  "h3": null,
+  "voice": {
+    "backend": "qwen3_tts",
+    "jobs": 0,
+    "ok": 0,
+    "enabled": false
+  },
+  "items": [
+    {
+      "id": "08",
+      "index": 8,
+      "backend": "procedural",
+      "seed": 730008,
+      "plate": "/tmp/nye-recovery-build/dynamic/plates/08.png",
+      "video": "/tmp/nye-recovery-build/dynamic/video/08.mp4",
+      "motion_prompt": "throws confetti upward, little excited hop, seamless loop",
+      "render_s": 1.3,
+      "video_probe": {
+        "duration_s": 3.0,
+        "video": {
+          "codec_name": "h264",
+          "width": 512,
+          "height": 512,
+          "nb_frames": "48"
+        },
+        "audio": null
+      },
+      "apng": "/tmp/nye-recovery-build/dynamic/apng/08.png",
+      "apng_build": {
+        "frames": 12,
+        "frame_ms": 160,
+        "loops": 2,
+        "bytes": 302574
+      },
+      "apng_check": {
+        "ok": true,
+        "errors": [],
+        "width": 320,
+        "height": 270,
+        "frames": 12,
+        "loops": 2,
+        "frame_total_ms": 1920,
+        "bytes": 302574
+      }
+    },
+    {
+      "id": "09",
+      "index": 9,
+      "backend": "procedural",
+      "seed": 730009,
+      "plate": "/tmp/nye-recovery-build/dynamic/plates/09.png",
+      "video": "/tmp/nye-recovery-build/dynamic/video/09.mp4",
+      "motion_prompt": "waves a happy New Year greeting with stubby paw, gentle bob, seamless loop",
+      "render_s": 1.2,
+      "video_probe": {
+        "duration_s": 3.0,
+        "video": {
+          "codec_name": "h264",
+          "width": 512,
+          "height": 512,
+          "nb_frames": "48"
+        },
+        "audio": null
+      },
+      "apng": "/tmp/nye-recovery-build/dynamic/apng/09.png",
+      "apng_build": {
+        "frames": 12,
+        "frame_ms": 160,
+        "loops": 2,
+        "bytes": 293903
+      },
+      "apng_check": {
+        "ok": true,
+        "errors": [],
+        "width": 320,
+        "height": 270,
+        "frames": 12,
+        "loops": 2,
+        "frame_total_ms": 1920,
+        "bytes": 293903
+      }
+    },
+    {
+      "id": "14",
+      "index": 14,
+      "backend": "procedural",
+      "seed": 730014,
+      "plate": "/tmp/nye-recovery-build/dynamic/plates/14.png",
+      "video": "/tmp/nye-recovery-build/dynamic/video/14.mp4",
+      "motion_prompt": "opens a red envelope, peeks inside, small joyful bounce, seamless loop",
+      "render_s": 1.1,
+      "video_probe": {
+        "duration_s": 3.0,
+        "video": {
+          "codec_name": "h264",
+          "width": 512,
+          "height": 512,
+          "nb_frames": "48"
+        },
+        "audio": null
+      },
+      "apng": "/tmp/nye-recovery-build/dynamic/apng/14.png",
+      "apng_build": {
+        "frames": 12,
+        "frame_ms": 160,
+        "loops": 2,
+        "bytes": 282238
+      },
+      "apng_check": {
+        "ok": true,
+        "errors": [],
+        "width": 320,
+        "height": 270,
+        "frames": 12,
+        "loops": 2,
+        "frame_total_ms": 1920,
+        "bytes": 282238
+      }
+    },
+    {
+      "id": "19",
+      "index": 19,
+      "backend": "procedural",
+      "seed": 730019,
+      "plate": "/tmp/nye-recovery-build/dynamic/plates/19.png",
+      "video": "/tmp/nye-recovery-build/dynamic/video/19.mp4",
+      "motion_prompt": "nervous little shake, paws clutching scarf, subtle jitter loop",
+      "render_s": 1.0,
+      "video_probe": {
+        "duration_s": 3.0,
+        "video": {
+          "codec_name": "h264",
+          "width": 512,
+          "height": 512,
+          "nb_frames": "48"
+        },
+        "audio": null
+      },
+      "apng": "/tmp/nye-recovery-build/dynamic/apng/19.png",
+      "apng_build": {
+        "frames": 12,
+        "frame_ms": 160,
+        "loops": 2,
+        "bytes": 286961
+      },
+      "apng_check": {
+        "ok": true,
+        "errors": [],
+        "width": 320,
+        "height": 270,
+        "frames": 12,
+        "loops": 2,
+        "frame_total_ms": 1920,
+        "bytes": 286961
+      }
+    },
+    {
+      "id": "23",
+      "index": 23,
+      "backend": "procedural",
+      "seed": 730023,
+      "plate": "/tmp/nye-recovery-build/dynamic/plates/23.png",
+      "video": "/tmp/nye-recovery-build/dynamic/video/23.mp4",
+      "motion_prompt": "fireworks burst behind the bear, soft glow pulse, seamless loop",
+      "render_s": 1.5,
+      "video_probe": {
+        "duration_s": 3.0,
+        "video": {
+          "codec_name": "h264",
+          "width": 512,
+          "height": 512,
+          "nb_frames": "48"
+        },
+        "audio": null
+      },
+      "apng": "/tmp/nye-recovery-build/dynamic/apng/23.png",
+      "apng_build": {
+        "frames": 12,
+        "frame_ms": 160,
+        "loops": 2,
+        "bytes": 190521
+      },
+      "apng_check": {
+        "ok": true,
+        "errors": [],
+        "width": 320,
+        "height": 270,
+        "frames": 12,
+        "loops": 2,
+        "frame_total_ms": 1920,
+        "bytes": 190521
+      }
+    }
+  ],
+  "all_apng_ok": true,
+  "generated_at": "2026-12-15T04:13:47Z"
+}
