@@ -1024,6 +1024,17 @@
       "revenue_jpy": 0,
       "submitted_at": "2026-12-15T01:58:49Z",
       "notes": "api/v2/sticker sweep 2026-12-15 ~01:59 UTC: NEW set vs 12/13 ledger, status waiting_for_review"
+    },
+    "50171823": {
+      "id": 50171823,
+      "title": "Peach Lop Bunny Cozy Winter",
+      "status": "waiting_for_review",
+      "line_set_id": "50171823",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "notes": "api/v2/sticker sweep 2026-12-16 ~01:36 UTC: NEW set vs 12/15 ledger, status waiting_for_review"
     }
   },
   "line_sticker_sets_meta": {
