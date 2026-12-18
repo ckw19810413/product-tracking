@@ -65,7 +65,7 @@
     }
   },
   "weekly_revenue": [],
-  "last_updated": "2026-12-17T01:02:00Z",
+  "last_updated": "2026-12-18T01:05:00Z",
   "line_sticker_sets": {
     "line_mochi_shiba_vol1": {
       "name": "麻糬柴犬系列 第一彈 (set 49342233)",
@@ -1004,14 +1004,14 @@
     "50130331": {
       "id": 50130331,
       "title": "Lamb Miemie: Year of the Goat",
-      "status": "waiting_for_approve",
+      "status": "on_sale",
       "line_set_id": "50130331",
       "channel": "line_creators_tw",
       "fx": "jpy",
       "sales_count": 0,
       "revenue_jpy": 0,
       "submitted_at": "2026-12-15T01:58:49Z",
-      "notes": "api/v2/sticker sweep 2026-12-15 ~01:59 UTC: NEW set vs 12/13 ledger, status waiting_for_review | 12/17 sweep: waiting_for_review -> waiting_for_approve (content review passed; billing/payout queue). CNY D-decision relevant."
+      "notes": "api/v2/sticker sweep 2026-12-15 ~01:59 UTC: NEW set vs 12/13 ledger, status waiting_for_review | 12/17 sweep: waiting_for_review -> waiting_for_approve (content review passed; billing/payout queue). CNY D-decision relevant. | 12/18 sweep: ready_for_sale -> ON SALE (CNY Lamb Miemie set live)"
     },
     "line_lamb_miemie_year_of_the_goat": {
       "id": 50130331,
@@ -1039,22 +1039,70 @@
     "50216037": {
       "id": 50216037,
       "title": "Whale Paopao: Goat Year Costume",
-      "status": "waiting_for_review",
+      "status": "waiting_for_approve",
       "line_set_id": "50216037",
       "channel": "line_creators_tw",
       "fx": "jpy",
       "sales_count": 0,
       "revenue_jpy": 0,
       "sticker_type": "animation",
-      "notes": "api/v2/sticker sweep 2026-12-17 ~01:02 UTC: NEW set vs 12/16 ledger, status waiting_for_review. Animated CNY-themed set ('Goat Year Costume' = Yi-Wei sheep/goat year, CNY 2027). CNY-relevant: watch for promotion alongside 50130331 (Lamb Miemie Year of the Goat, waiting_for_approve)."
+      "notes": "api/v2/sticker sweep 2026-12-17 ~01:02 UTC: NEW set vs 12/16 ledger, status waiting_for_review. Animated CNY-themed set ('Goat Year Costume' = Yi-Wei sheep/goat year, CNY 2027). CNY-relevant: watch for promotion alongside 50130331 (Lamb Miemie Year of the Goat, waiting_for_approve). | 12/18 sweep: waiting_for_review -> waiting_for_approve (content review passed; billing/payout queue)"
+    },
+    "50237345": {
+      "id": 50237345,
+      "title": "Meh Sheep & Mini Chick: Stock Life",
+      "status": "waiting_for_review",
+      "line_set_id": "50237345",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "sticker_type": "static",
+      "notes": "api/v2/sticker sweep 2026-12-18 ~01:05 UTC: NEW set vs 12/17 ledger, status waiting_for_review; CNY-themed (Meh Sheep)"
+    },
+    "50248854": {
+      "id": 50248854,
+      "title": "Felt Penguin Over-the-Top Reactions",
+      "status": "waiting_for_review",
+      "line_set_id": "50248854",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "sticker_type": "static",
+      "notes": "api/v2/sticker sweep 2026-12-18 ~01:05 UTC: NEW set vs 12/17 ledger, status waiting_for_review"
+    },
+    "50250092": {
+      "id": 50250092,
+      "title": "Orange Cat Niannian: Goat Year",
+      "status": "waiting_for_review",
+      "line_set_id": "50250092",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "sticker_type": "animation",
+      "notes": "api/v2/sticker sweep 2026-12-18 ~01:05 UTC: NEW set vs 12/17 ledger, status waiting_for_review; CNY-themed (Goat Year)"
+    },
+    "50260387": {
+      "id": 50260387,
+      "title": "Toast Bear Brunch Big Reactions",
+      "status": "waiting_for_review",
+      "line_set_id": "50260387",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "sticker_type": "static",
+      "notes": "api/v2/sticker sweep 2026-12-18 ~01:05 UTC: NEW set vs 12/17 ledger, status waiting_for_review"
     }
   },
   "line_sticker_sets_meta": {
     "channel": "line_creators_tw",
     "fx": "jpy",
     "payout_note": "LINE Pay creator payout settles in JPY; >JPY 1,000 threshold, ~90-day lag",
-    "as_of": "2026-12-17T09:00:00+08:00",
-    "catalog_note": "api/v2/sticker sweep 2026-12-17 ~01:02 UTC: 91 sets total; 83 ready_for_sale, 4 in_review_1 (49372819, 49653803, 49909105, 49655160), 1 waiting_for_review (50216037, NEW Whale Paopao Goat Year, animation), 1 waiting_for_approve (50130331), 1 rejected (49513803), 1 editing (49336509). Deltas vs 12/16: +50216037 NEW; 50171823 -> on_sale; 50130331 -> waiting_for_approve; 49653803 in_review_1 x4 consecutive sweeps (NYE hard-stop active, D5 pending, upload held).",
+    "as_of": "2026-12-18T09:00:00+08:00",
+    "catalog_note": "api/v2/sticker sweep 2026-12-18 ~01:05 UTC: 95 sets total. 84 ready_for_sale; 4 in_review_1 (49372819, 49653803, 49655160, 49909105); 4 waiting_for_review (50237345 Meh Sheep & Mini Chick, 50248854 Felt Penguin Reactions, 50250092 Orange Cat Niannian Goat Year anim, 50260387 Toast Bear Brunch); 1 waiting_for_approve (50216037 Whale Paopao Goat Year anim); 1 rejected (49513803); 1 editing (49336509). Deltas vs 12/17: +4 NEW; 50130331 Lamb Miemie Year of the Goat -> ON SALE (CNY set live); 50216037 -> waiting_for_approve; 49653803 in_review_1 x5 consecutive sweeps (NYE hard-stop active, D5 pending, upload held).",
     "ledger_note": "12/05 ledger backfill: add 49761959 (Mochi Shiba Vol. 3, submitted 12/04 14:16+08) and 49778299 (Capybara Blue Tie Daily, submitted 12/05 00:19+08), both submitted_for_review via local ComfyUI :8188 before legacy container stop; 27->29 sets tracked. 12/05 08:48+08 idx-2 felt-tabby-cat preflight exit 3 root cause: unet/flux1-dev-fp8.safetensors is a 29-byte HF 401 placeholder -> wool_felt_macro temporarily flipped to flux-schnell/8 in styles.json (commit ac4dd94); felt-tabby resubmit in progress via h3 :8189."
   },
   "line_earnings": {
