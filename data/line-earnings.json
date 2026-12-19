@@ -1,8 +1,8 @@
 {
-  "probed_at_utc": "2026-12-18T01:30:12.424937+00:00",
+  "probed_at_utc": "2026-12-19T01:04:51.896033+00:00",
   "seller_token": "W92XqLPqBOQfJ2Ro",
-  "cookie_file_mtime_utc": "2026-12-17T13:26:31.453375+00:00",
-  "cookie_count": 19,
+  "cookie_file_mtime_utc": "2026-12-18T16:28:56.226341+00:00",
+  "cookie_count": 20,
   "status": "ok",
   "endpoints": {
     "seller": {
@@ -40,15 +40,15 @@
       "payload": {
         "seller": {
           "current_account": {
-            "paypal_email": "slashman413@gmail.com",
+            "mode": "paypal",
             "fullname": "張凱為",
-            "mode": "paypal"
+            "paypal_email": "slashman413@gmail.com"
           },
           "has_failed_request": false
         }
       }
     }
   },
-  "cookie_age_hours": 12.06,
+  "cookie_age_hours": 8.6,
   "session_alive": true
 }
