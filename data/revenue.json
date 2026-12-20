@@ -65,7 +65,7 @@
     }
   },
   "weekly_revenue": [],
-  "last_updated": "2026-12-19T01:00:00Z",
+  "last_updated": "2026-12-20T01:00:00Z",
   "line_sticker_sets": {
     "line_mochi_shiba_vol1": {
       "name": "麻糬柴犬系列 第一彈 (set 49342233)",
@@ -74,11 +74,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49342233",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-21T00:00:00+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1 [2026-12-07 sweep] duplicate key synced upward to twin 49342233 status on_sale"
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1 [2026-12-07 sweep] duplicate key synced upward to twin 49342233 status on_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_office_capybara_vol1": {
       "name": "厭世水豚系列 第一彈 (set 49360002)",
@@ -87,11 +88,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49360002",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-22T00:00:00+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_grumpy_frog": {
       "name": "微厭世青蛙的上班吐槽",
@@ -100,11 +102,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49390325",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-23T00:36:28+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_potato_duck": {
       "name": "馬鈴薯小鴨的魔性日常",
@@ -113,11 +116,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49451304",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-25T00:35:27+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_calico_cat": {
       "name": "三花糰子貓的幸福日常",
@@ -126,11 +130,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49464117",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-25T12:40:14+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_corgi_bread": {
       "name": "麵包柯基的呆萌日常",
@@ -139,11 +144,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49481794",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-26T00:19:56+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_mochi_shiba_vol2": {
       "name": "麻糬柴犬的軟萌日常 第二彈",
@@ -152,11 +158,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49495462",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-26T12:51:56+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_office_capybara_vol2": {
       "name": "厭世水豚的社畜日常 第二彈",
@@ -177,7 +184,8 @@
           "to": "rejected",
           "source": "line-api-sweep"
         }
-      ]
+      ],
+      "sticker_type": "static"
     },
     "line_felt_tabby": {
       "name": "羊毛氈橘貓的呆萌生活",
@@ -186,11 +194,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49526726",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-27T12:23:20+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_cream_otter": {
       "name": "奶油水獺抱貝殼的暖心日常",
@@ -199,11 +208,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49544326",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-28T00:23:32+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (upload rc=5 report was a false negative; set was created server-side)"
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (upload rc=5 report was a false negative; set was created server-side); 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_grumpy_frog_vol2": {
       "name": "微厭世青蛙的上班吐槽 第二彈",
@@ -212,11 +222,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49558286",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-28T13:10:00+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (previously queued waiting_for_billing)"
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (previously queued waiting_for_billing); 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_felt_tabby_vol2": {
       "name": "羊毛氈橘貓的呆萌生活 第二彈",
@@ -225,11 +236,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49566264",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-28T18:22:45+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_whale_paopao_vol4": {
       "name": "Whale Paopao 居家恋爱 第四彈 (set 49573445)",
@@ -238,11 +250,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49573445",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": null,
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (promoted from waiting_for_review; earlier ledger status was stale)"
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (promoted from waiting_for_review; earlier ledger status was stale); 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "line_peach_lop_bunny_vol2": {
       "name": "水蜜桃長耳兔的甜心日常 第二彈 (set 49575847)",
@@ -251,11 +264,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49575847",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": null,
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale"
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): ready_for_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_cream_otter_cozy": {
       "name": "奶油水獺暖呼呼日常 (set 49372819)",
@@ -264,11 +278,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49372819",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "in_review",
+      "status": "in_review_1",
       "submitted_at": null,
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1 [2026-12-07 sweep] live status rejected (set 49372819); kept in_review per forward-only rule"
+      "notes": "api/v2/sticker sweep 2026-11-29 ~06:38 UTC (cookie file daily reminder): in_review_1 [2026-12-07 sweep] live status rejected (set 49372819); kept in_review per forward-only rule; 2026-12-20: in_review -> in_review_1",
+      "sticker_type": "static"
     },
     "line_polar_bear_xiuxiu_vol4": {
       "name": "北極熊休休的冬季約會 (set 49541865)",
@@ -277,11 +292,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49541865",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": null,
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (previously queued waiting_for_billing)"
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (previously queued waiting_for_billing); 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "line_peach_bunny_vol3": {
       "name": "蜜桃垂耳兔甜心日常 第三彈 (set 49590108)",
@@ -290,101 +306,115 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49590108",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-29T00:00:00+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (promoted from waiting_for_review; earlier ledger status was stale)"
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale (promoted from waiting_for_review; earlier ledger status was stale); 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49590108": {
       "id": 49590108,
       "title": "Peach Lop Bunny Sweet Daily Vol. 3",
-      "status": "on_sale",
-      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale; duplicate key of line_peach_bunny_vol3 (set 49590108)"
+      "status": "ready_for_sale",
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale; duplicate key of line_peach_bunny_vol3 (set 49590108); 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49573445": {
       "id": 49573445,
       "title": "Whale Paopao: Cozy Home Love 4",
-      "status": "on_sale",
-      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale; duplicate key of line_whale_paopao_vol4 (set 49573445)"
+      "status": "ready_for_sale",
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: ready_for_sale; duplicate key of line_whale_paopao_vol4 (set 49573445); 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "49623558": {
       "id": 49623558,
       "title": "Wool Felt Baby Penguin Daily Vol. 2",
-      "status": "on_sale",
-      "notes": "review passed; ready_for_sale confirmed by api/v2/sticker sweep 2026-12-02 01:01Z"
+      "status": "ready_for_sale",
+      "notes": "review passed; ready_for_sale confirmed by api/v2/sticker sweep 2026-12-02 01:01Z; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49641309": {
       "id": 49641309,
       "title": "Toast Bear: Lazy Every Day",
-      "status": "on_sale",
-      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: waiting_for_review (new set found in sweep; not previously in ledger)",
+      "status": "ready_for_sale",
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: waiting_for_review (new set found in sweep; not previously in ledger); 2026-12-20: on_sale -> ready_for_sale",
       "last_promoted_utc": "2026-12-06T01:38:45.552439Z",
-      "source": "line-api-sweep-2026-12-06"
+      "source": "line-api-sweep-2026-12-06",
+      "sticker_type": "static"
     },
     "49649598": {
       "id": 49649598,
       "title": "Polar Bear Xiuxiu: Christmas Date 2",
-      "status": "on_sale",
-      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: waiting_for_review (new set found in sweep; not previously in ledger)",
+      "status": "ready_for_sale",
+      "notes": "api/v2/sticker sweep 2026-12-01 ~01:25 UTC: waiting_for_review (new set found in sweep; not previously in ledger); 2026-12-20: on_sale -> ready_for_sale",
       "last_promoted_utc": "2026-12-06T01:38:45.552438Z",
-      "source": "line-api-sweep-2026-12-06"
+      "source": "line-api-sweep-2026-12-06",
+      "sticker_type": "animation"
     },
     "49653803": {
       "id": 49653803,
-      "title": "Polar Bear Xiuxiu New Year Countdown Red Packets",
+      "title": "Polar Bear Xiuxiu New Year Countdown Red",
       "status": "in_review_1",
-      "notes": "pack polar-bear-xiuxiu-nye-20261201-1134 (theme 12, 24 stickers, +5 procedural APNGs 08/09/14/19/23 submitted separately as dynamic product); submitted 2026-12-01 03:42Z, waiting_for_review | sweep 12/19: in_review -> in_review_1",
+      "notes": "pack polar-bear-xiuxiu-nye-20261201-1134 (theme 12, 24 stickers, +5 procedural APNGs 08/09/14/19/23 submitted separately as dynamic product); submitted 2026-12-01 03:42Z, waiting_for_review | sweep 12/19: in_review -> in_review_1; 12/20: in_review_1 x7 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set); sweep 12/20",
       "last_promoted_utc": "2026-12-06T01:38:45.552436Z",
-      "source": "line-api-sweep-2026-12-06"
+      "source": "line-api-sweep-2026-12-06",
+      "sticker_type": "static",
+      "last_swept": "2026-12-20"
     },
     "49653975": {
       "id": 49653975,
       "title": "Deadpan Capybara Quick Reply Pack",
-      "status": "on_sale",
-      "notes": "pack office-capybara-reply-20261201-1147 (theme 13, 16 reply stickers); submitted 2026-12-01 03:48Z, waiting_for_review",
+      "status": "ready_for_sale",
+      "notes": "pack office-capybara-reply-20261201-1147 (theme 13, 16 reply stickers); submitted 2026-12-01 03:48Z, waiting_for_review; 2026-12-20: on_sale -> ready_for_sale",
       "last_promoted_utc": "2026-12-06T01:38:45.552434Z",
-      "source": "line-api-sweep-2026-12-06"
+      "source": "line-api-sweep-2026-12-06",
+      "sticker_type": "static"
     },
     "49655160": {
       "id": 49655160,
       "title": "Wool Felt Baby Hedgehog Daily",
-      "status": "in_review",
-      "notes": "pack felt-hedgehog-cozy-20261201-1201 (theme 10, 40 stickers); submitted 2026-12-01 04:32Z, waiting_for_review; manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49655160",
+      "status": "in_review_1",
+      "notes": "pack felt-hedgehog-cozy-20261201-1201 (theme 10, 40 stickers); submitted 2026-12-01 04:32Z, waiting_for_review; manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49655160; 2026-12-20: in_review -> in_review_1",
       "last_promoted_utc": "2026-12-06T01:38:45.552432Z",
-      "source": "line-api-sweep-2026-12-06"
+      "source": "line-api-sweep-2026-12-06",
+      "sticker_type": "static"
     },
     "49658001": {
       "id": 49658001,
       "title": "Polar Bear Xiuxiu NYE Mini Pack",
-      "status": "on_sale",
-      "notes": "pack polar-bear-xiuxiu-nye-mini-20261201-1425 (theme 14, 8 stickers, NT$30 paid mini; superseded the failed -free pack); submitted 2026-12-01 06:27Z (14:27+08); 12/02 01:01Z in_review_3; 12/02 05:26Z sweep: in_review_3 -> waiting_for_approve (content review passed; billing/payout setup pending in LINE dashboard, assign NT$30 tier); manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49658001",
+      "status": "ready_for_sale",
+      "notes": "pack polar-bear-xiuxiu-nye-mini-20261201-1425 (theme 14, 8 stickers, NT$30 paid mini; superseded the failed -free pack); submitted 2026-12-01 06:27Z (14:27+08); 12/02 01:01Z in_review_3; 12/02 05:26Z sweep: in_review_3 -> waiting_for_approve (content review passed; billing/payout setup pending in LINE dashboard, assign NT$30 tier); manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49658001; 2026-12-20: on_sale -> ready_for_sale",
       "last_promoted_utc": "2026-12-06T01:38:45.552430Z",
-      "source": "line-api-sweep-2026-12-06"
+      "source": "line-api-sweep-2026-12-06",
+      "sticker_type": "static"
     },
     "49671561": {
       "id": 49671561,
       "title": "Whale Paopao: Winter Trip Love 5",
-      "status": "on_sale",
-      "notes": "animated set, discovered by 12/02 09:00+08 API sweep; status waiting_for_review; 12/02 05:26Z sweep: waiting_for_review -> in_review_3; not in prior catalogs; track for review outcome",
+      "status": "ready_for_sale",
+      "notes": "animated set, discovered by 12/02 09:00+08 API sweep; status waiting_for_review; 12/02 05:26Z sweep: waiting_for_review -> in_review_3; not in prior catalogs; track for review outcome; 2026-12-20: on_sale -> ready_for_sale",
       "last_promoted_utc": "2026-12-06T01:38:45.552428Z",
-      "source": "line-api-sweep-2026-12-06"
+      "source": "line-api-sweep-2026-12-06",
+      "sticker_type": "animation"
     },
     "49761959": {
       "id": 49761959,
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Mochi Shiba Soft Daily Life Vol. 3",
-      "notes": "pack mochi-shiba-daily-20261204-1338 (theme 0, 40 static stickers); submitted 2026-12-04 14:16+08 (06:16Z) via local ComfyUI :8188 (legacy container, stopped 12/05 08:4x+08 by user); Vol. 3 unique title; manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49761959",
+      "notes": "pack mochi-shiba-daily-20261204-1338 (theme 0, 40 static stickers); submitted 2026-12-04 14:16+08 (06:16Z) via local ComfyUI :8188 (legacy container, stopped 12/05 08:4x+08 by user); Vol. 3 unique title; manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49761959; 2026-12-20: on_sale -> ready_for_sale",
       "last_promoted_utc": "2026-12-06T01:38:45.552422Z",
-      "source": "line-api-sweep-2026-12-06"
+      "source": "line-api-sweep-2026-12-06",
+      "sticker_type": "static"
     },
     "49778299": {
       "id": 49778299,
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Deadpan Office Capybara: Blue Tie Daily",
-      "notes": "pack office-capybara-deadpan-20261205-0000 (theme 1, 40 static stickers); submitted 2026-12-05 00:19+08 (12/04 16:19Z) via local ComfyUI :8188 (first attempt 00:17 upload_rc=5, resubmit 00:19 rc=0); manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49778299",
+      "notes": "pack office-capybara-deadpan-20261205-0000 (theme 1, 40 static stickers); submitted 2026-12-05 00:19+08 (12/04 16:19Z) via local ComfyUI :8188 (first attempt 00:17 upload_rc=5, resubmit 00:19 rc=0); manage https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49778299; 2026-12-20: on_sale -> ready_for_sale",
       "last_promoted_utc": "2026-12-06T01:38:45.552415Z",
-      "source": "line-api-sweep-2026-12-06"
+      "source": "line-api-sweep-2026-12-06",
+      "sticker_type": "static"
     },
     "line_set_49402751": {
       "name": "LINE sticker set 49402751 (peach-bunny-sweet)",
@@ -392,11 +422,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49402751",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-23T12:38:04+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (peach-bunny-sweet-20261123-1200, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49402751 status on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (peach-bunny-sweet-20261123-1200, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49402751 status on_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_set_49421085": {
       "name": "LINE sticker set 49421085 (felt-penguin-chubby)",
@@ -404,11 +435,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49421085",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-24T00:18:27+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (felt-penguin-chubby-20261124-0000, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49421085 status on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (felt-penguin-chubby-20261124-0000, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49421085 status on_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_set_49433186": {
       "name": "LINE sticker set 49433186 (sleepy-bear-toast)",
@@ -416,11 +448,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49433186",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-24T12:37:42+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (sleepy-bear-toast-20261124-1202, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49433186 status on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (sleepy-bear-toast-20261124-1202, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49433186 status on_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_set_49623558": {
       "name": "LINE sticker set 49623558 (felt-penguin-chubby)",
@@ -428,11 +461,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49623558",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-11-30T13:38:32+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (felt-penguin-chubby-20261130-0001, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49623558 status on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (felt-penguin-chubby-20261130-0001, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49623558 status on_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_set_49641309": {
       "name": "LINE sticker set 49641309 (sleepy-bear-toast)",
@@ -440,11 +474,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49641309",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-12-01T00:31:49+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (sleepy-bear-toast-20261201-0001, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49641309 status on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (sleepy-bear-toast-20261201-0001, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49641309 status on_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_set_49653803": {
       "name": "LINE sticker set 49653803 (polar-bear-xiuxiu-nye)",
@@ -452,11 +487,13 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49653803",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "pending",
+      "status": "in_review_1",
       "submitted_at": "2026-12-01T11:43:17+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-20261201-1134, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-20261201-1134, submitted_for_review); status pending a live sweep to confirm in_review/on_sale; 2026-12-20: pending -> in_review_1; 12/20: in_review_1 x7 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set); sweep 12/20",
+      "sticker_type": "static",
+      "last_swept": "2026-12-20"
     },
     "line_set_49653975": {
       "name": "LINE sticker set 49653975 (office-capybara-reply)",
@@ -464,11 +501,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49653975",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-12-01T11:49:03+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (office-capybara-reply-20261201-1147, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49653975 status on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (office-capybara-reply-20261201-1147, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49653975 status on_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_set_49655160": {
       "name": "LINE sticker set 49655160 (felt-hedgehog-cozy)",
@@ -476,11 +514,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49655160",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "pending",
+      "status": "in_review_1",
       "submitted_at": "2026-12-01T12:32:17+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (felt-hedgehog-cozy-20261201-1201, submitted_for_review); status pending a live sweep to confirm in_review/on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (felt-hedgehog-cozy-20261201-1201, submitted_for_review); status pending a live sweep to confirm in_review/on_sale; 2026-12-20: pending -> in_review_1",
+      "sticker_type": "static"
     },
     "line_set_49658001": {
       "name": "LINE sticker set 49658001 (polar-bear-xiuxiu-nye-mini)",
@@ -488,11 +527,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49658001",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-12-01T14:26:51+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-mini-20261201-1425, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49658001 status on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-mini-20261201-1425, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49658001 status on_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_set_49761959": {
       "name": "LINE sticker set 49761959 (mochi-shiba-daily)",
@@ -500,11 +540,12 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49761959",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-12-04T14:16:13+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (mochi-shiba-daily-20261204-1338, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49761959 status on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (mochi-shiba-daily-20261204-1338, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49761959 status on_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "line_set_49778299": {
       "name": "LINE sticker set 49778299 (office-capybara-deadpan)",
@@ -512,74 +553,102 @@
       "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/49778299",
       "channel": "line_creators_tw",
       "fx": "jpy",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "submitted_at": "2026-12-05T00:19:41+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (office-capybara-deadpan-20261205-0000, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49778299 status on_sale"
+      "notes": "seeded 2026-12-05 from runs.jsonl (office-capybara-deadpan-20261205-0000, submitted_for_review); status pending a live sweep to confirm in_review/on_sale [2026-12-07 sweep] duplicate key synced upward to twin 49778299 status on_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49809008": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Whale Paopao: Xmas Gift Love 7",
       "source": "line-api-sweep-2026-12-06",
       "seeded_at_utc": "2026-12-06T01:38:45.552395Z",
-      "notes": "[2026-12-07 sweep] live status rejected; kept pending per forward-only rule; resubmit with fixes or archive [2026-12-11 sweep] live waiting_for_review (resubmitted; was rejected 12/10); kept pending (pre-review tier) [2026-12-12 sweep] resubmitted 12/11, now ready_for_sale!"
+      "notes": "[2026-12-07 sweep] live status rejected; kept pending per forward-only rule; resubmit with fixes or archive [2026-12-11 sweep] live waiting_for_review (resubmitted; was rejected 12/10); kept pending (pre-review tier) [2026-12-12 sweep] resubmitted 12/11, now ready_for_sale!; 2026-12-20: on_sale -> ready_for_sale",
+      "line_set_id": 49809008,
+      "sticker_type": "animation"
     },
     "49776363": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Polar Bear Xiuxiu: Onsen Date Love 4",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552419Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552419Z",
+      "line_set_id": 49776363,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "49741725": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Whale Paopao: Stay-Home Date Love 6",
       "source": "line-api-sweep-2026-12-06",
       "seeded_at_utc": "2026-12-06T01:38:45.552424Z",
-      "notes": "[2026-12-07 sweep] live ready_for_sale; promoted pending -> on_sale"
+      "notes": "[2026-12-07 sweep] live ready_for_sale; promoted pending -> on_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "line_set_id": 49741725,
+      "sticker_type": "animation"
     },
     "49732038": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Polar Bear Xiuxiu: Sweet Kitchen Love 3",
       "source": "line-api-sweep-2026-12-06",
       "seeded_at_utc": "2026-12-06T01:38:45.552426Z",
-      "notes": "[2026-12-07 sweep] live ready_for_sale; promoted pending -> on_sale"
+      "notes": "[2026-12-07 sweep] live ready_for_sale; promoted pending -> on_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "line_set_id": 49732038,
+      "sticker_type": "animation"
     },
     "49575847": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Peach Lop Bunny Sweet Daily Vol. 2",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552442Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552442Z",
+      "line_set_id": 49575847,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49566264": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Wool Felt Tabby Cat Daily Vol. 2",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552444Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552444Z",
+      "line_set_id": 49566264,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49558286": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Grumpy Little Frog Office Chat Vol. 2",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552446Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552446Z",
+      "line_set_id": 49558286,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49544326": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Cream Otter Shell Cozy Daily",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552447Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552447Z",
+      "line_set_id": 49544326,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49541865": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Polar Bear Xiuxiu: Winter Love Dates",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552449Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552449Z",
+      "line_set_id": 49541865,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "49526726": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Wool Felt Tabby Cat Daily",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552451Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552451Z",
+      "line_set_id": 49526726,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49513803": {
       "status": "rejected",
@@ -594,447 +663,639 @@
           "to": "rejected",
           "source": "line-api-sweep"
         }
-      ]
+      ],
+      "line_set_id": 49513803,
+      "sticker_type": "static"
     },
     "49510772": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Whale Paopao: Love Daily 3 Sweet Dates",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552454Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552454Z",
+      "line_set_id": 49510772,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "49495462": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Mochi Shiba Soft Daily Life Vol. 2",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552456Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552456Z",
+      "line_set_id": 49495462,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49481794": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Bread Loaf Corgi Daily",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552458Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552458Z",
+      "line_set_id": 49481794,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49479292": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Snowball Mochi: Shimaenaga Daily",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552459Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552459Z",
+      "line_set_id": 49479292,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49464117": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Calico Dumpling Cat Daily",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552462Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552462Z",
+      "line_set_id": 49464117,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49451321": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Polar Bear Xiuxiu: Happy New Year",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552464Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552464Z",
+      "line_set_id": 49451321,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "49451304": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Potato Duck Quirky Daily",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552465Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552465Z",
+      "line_set_id": 49451304,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49433186": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Toast Bear Lazy Daily Life",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552467Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552467Z",
+      "line_set_id": 49433186,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49421085": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Wool Felt Baby Penguin Daily",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552468Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552468Z",
+      "line_set_id": 49421085,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49418123": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Paopao Whale: Clingy Love 2 Winter Hugs",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552470Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552470Z",
+      "line_set_id": 49418123,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "49402751": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Peach Lop Bunny Sweet Daily",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552471Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552471Z",
+      "line_set_id": 49402751,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49390325": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Grumpy Little Frog Office Chat",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552473Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552473Z",
+      "line_set_id": 49390325,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49360002": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Deadpan Office Capybara Daily",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552475Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552475Z",
+      "line_set_id": 49360002,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49357658": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Bibi the Tiny Chick: Still Trying 40",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552476Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552476Z",
+      "line_set_id": 49357658,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49342233": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Mochi Shiba Soft Daily Life",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552478Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552478Z",
+      "line_set_id": 49342233,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49336509": {
       "status": "editing",
       "title": "Deadpan Office Capybara Daily",
       "source": "line-api-sweep-2026-12-06",
       "seeded_at_utc": "2026-12-06T01:38:45.552479Z",
-      "notes": "[2026-12-07 sweep] live status editing (back to editing) [2026-12-10 sweep] live editing (no forward move); kept pending | sweep 12/19: pending -> editing"
+      "notes": "[2026-12-07 sweep] live status editing (back to editing) [2026-12-10 sweep] live editing (no forward move); kept pending | sweep 12/19: pending -> editing",
+      "line_set_id": 49336509,
+      "sticker_type": "static"
     },
     "49328760": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Changchang the Deadpan Dachshund 40",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552481Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552481Z",
+      "line_set_id": 49328760,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49311200": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Fluffy Bichon QiuQiu: Love Daily",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552483Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552483Z",
+      "line_set_id": 49311200,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "49243632": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Whale Baobao: Cute Love & Comfort",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552484Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552484Z",
+      "line_set_id": 49243632,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "49157720": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "ChiuChiu Snow Fairy: Fluffy Hugs",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552486Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552486Z",
+      "line_set_id": 49157720,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "49144278": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Nuannuan Sea Otter: Healing Pats",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552487Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552487Z",
+      "line_set_id": 49144278,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48780691": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Polar Bear Shoushou: Healing Pats & Hugs",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552489Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552489Z",
+      "line_set_id": 48780691,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48644014": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Axolotl Zhaibao: Shopping Spree",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552490Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552490Z",
+      "line_set_id": 48644014,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48644008": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Axolotl Zhaibao: Gamer Mode, Animated",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552492Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552492Z",
+      "line_set_id": 48644008,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48621145": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Seagull Ashu: Fry Thief Memes",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552494Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552494Z",
+      "line_set_id": 48621145,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48617027": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Mole Rat Zhouzhou: Chat Killer Replies",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552495Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552495Z",
+      "line_set_id": 48617027,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48594056": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Angry Pufferfish Pupu: Rage Mode",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552497Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552497Z",
+      "line_set_id": 48594056,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48590420": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Derpy Pigeon Gugu: Unhinged Replies",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552498Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552498Z",
+      "line_set_id": 48590420,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48565929": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Smug Alpaca Peipei: Savage Faces",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552500Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552500Z",
+      "line_set_id": 48565929,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48561922": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Chihuahua: Screaming & Meltdown Memes",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552502Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552502Z",
+      "line_set_id": 48561922,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48544121": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Savage Shiba: Dramatic Face Memes",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552504Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552504Z",
+      "line_set_id": 48544121,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48464663": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Raccoon Lulu: Binge-Watch & Fan Life",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552506Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552506Z",
+      "line_set_id": 48464663,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48461604": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Watercolor Hippo Pangpang: Weather",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552507Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552507Z",
+      "line_set_id": 48461604,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48439349": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Pixel Squirrel Cuncun: Payday & Broke",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552509Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552509Z",
+      "line_set_id": 48439349,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48436188": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Clay Bunny Kunkun: Good Night",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552510Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552510Z",
+      "line_set_id": 48436188,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48413538": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Fox Chengcheng: Thanks, Sorry, Please",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552512Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552512Z",
+      "line_set_id": 48413538,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48410574": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Watercolor Frog Guabao: Diet Tomorrow",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552514Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552514Z",
+      "line_set_id": 48410574,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48387878": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Clay Panda Gungun: Happy Birthday",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552516Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552516Z",
+      "line_set_id": 48387878,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48384931": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Sloth Lanlan: Lazy Weekend, Animated",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552517Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552517Z",
+      "line_set_id": 48384931,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48362877": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Duckling Gaga: Cheer You On, Animated",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552519Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552519Z",
+      "line_set_id": 48362877,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48359732": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Retro Red Panda Tangtang: Halloween",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552520Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552520Z",
+      "line_set_id": 48359732,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48340844": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Watercolor Hedgehog Lili: Stay Warm",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552522Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552522Z",
+      "line_set_id": 48340844,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48334265": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Retro Corgi Duanduan: Let's Hang Out",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552523Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552523Z",
+      "line_set_id": 48334265,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48325313": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Pixel Budgie Jiubi: Lazy Replies",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552525Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552525Z",
+      "line_set_id": 48325313,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48322598": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Crayon Tabby Kitten Miaoji, Animated",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552526Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552526Z",
+      "line_set_id": 48322598,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48321093": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Clay Piglet Dudu: Foodie, Animated",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552528Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552528Z",
+      "line_set_id": 48321093,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48317034": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Owl Gugu: Exam Week Survival, Animated",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552530Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552530Z",
+      "line_set_id": 48317034,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48313163": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Reindeer Dingdang: Christmas, Animated",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552531Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552531Z",
+      "line_set_id": 48313163,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48309813": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Koala Koko: Pat Pat Comfort, Animated",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552533Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552533Z",
+      "line_set_id": 48309813,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48307153": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Clingy Otter Lala: Love Talk, Animated",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552534Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552534Z",
+      "line_set_id": 48307153,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48304970": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Shiba Fufu: Family Greetings, Animated",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552536Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552536Z",
+      "line_set_id": 48304970,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48303994": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Office Penguin Bobo: Work Replies",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552537Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552537Z",
+      "line_set_id": 48303994,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48296608": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Hamster Tuantuan: Big Reactions, Moving",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552539Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552539Z",
+      "line_set_id": 48296608,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "48293949": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Capybara Youyou: Calm & Chill, Animated",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552540Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552540Z",
+      "line_set_id": 48293949,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "48263238": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Fluffy Lamb Mianmian: Happy New Year",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552542Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552542Z",
+      "line_set_id": 48263238,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "48220724": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Mochi Seal Pulu: Lazy Lie-Flat Replies",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552545Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552545Z",
+      "line_set_id": 48220724,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "48220660": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Taro Cat Yuyuan: Clingy Love for Couples",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552546Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552546Z",
+      "line_set_id": 48220660,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "46821811": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Mochi Bunny: Cute Everyday Replies",
       "source": "line-api-sweep-2026-12-06",
-      "seeded_at_utc": "2026-12-06T01:38:45.552548Z"
+      "seeded_at_utc": "2026-12-06T01:38:45.552548Z",
+      "line_set_id": 46821811,
+      "notes": "; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "49808623": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Wool Felt Tabby Cat Daily 40",
       "source": "line-api-sweep-2026-12-06",
       "note": "API confirmationStatus=in_review_3",
       "seeded_at_utc": "2026-12-06T01:45:04.752535+00:00",
-      "notes": "[2026-12-07 sweep] live ready_for_sale; promoted in_review -> on_sale"
+      "notes": "[2026-12-07 sweep] live ready_for_sale; promoted in_review -> on_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "line_set_id": 49808623,
+      "sticker_type": "static"
     },
     "49873323": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Polar Bear Xiuxiu: Countdown Date Love 5",
       "source": "line-api-sweep-2026-12-08",
       "note": "API confirmationStatus=ready_for_sale",
       "seeded_at_utc": "2026-12-08T01:24:10.743482+00:00",
-      "notes": "[2026-12-08 sweep] live waiting_for_review; new set first seen, recorded as pending [2026-12-09 sweep] live waiting_for_approve (progressed from waiting_for_review); promoted pending->in_review (forward-only; NOT ready_for_sale, so no on_sale) [2026-12-10 sweep] live ready_for_sale -> promoted in_review->on_sale (API confirmationStatus=ready_for_sale)"
+      "notes": "[2026-12-08 sweep] live waiting_for_review; new set first seen, recorded as pending [2026-12-09 sweep] live waiting_for_approve (progressed from waiting_for_review); promoted pending->in_review (forward-only; NOT ready_for_sale, so no on_sale) [2026-12-10 sweep] live ready_for_sale -> promoted in_review->on_sale (API confirmationStatus=ready_for_sale); 2026-12-20: on_sale -> ready_for_sale",
+      "line_set_id": 49873323,
+      "sticker_type": "animation"
     },
     "49909105": {
-      "status": "in_review",
+      "status": "in_review_1",
       "title": "Cream Otter Shell Hugs Daily",
       "source": "line-api-sweep-2026-12-09",
       "note": "API confirmationStatus=in_review_1",
       "seeded_at_utc": "2026-12-09T01:22:14.308480+00:00",
-      "notes": "[2026-12-09 sweep] live waiting_for_review; new set first seen (85 total live), recorded as pending [2026-12-10 sweep] live in_review_1 -> promoted pending->in_review (forward-only)"
+      "notes": "[2026-12-09 sweep] live waiting_for_review; new set first seen (85 total live), recorded as pending [2026-12-10 sweep] live in_review_1 -> promoted pending->in_review (forward-only); 2026-12-20: in_review -> in_review_1",
+      "line_set_id": 49909105,
+      "sticker_type": "static"
     },
     "49941035": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Whale Paopao: Clingy Love Days 8",
       "source": "line-api-sweep-2026-12-10",
       "note": "API confirmationStatus=waiting_for_review",
       "seeded_at_utc": "2026-12-10T01:01:00+00:00",
-      "notes": "[2026-12-10 sweep] live waiting_for_review; new set first seen (86 total live), recorded as pending [2026-12-12 sweep] ready_for_sale! Whale Paopao Clingy Love Days 8 live."
+      "notes": "[2026-12-10 sweep] live waiting_for_review; new set first seen (86 total live), recorded as pending [2026-12-12 sweep] ready_for_sale! Whale Paopao Clingy Love Days 8 live.; 2026-12-20: on_sale -> ready_for_sale",
+      "line_set_id": 49941035,
+      "sticker_type": "animation"
     },
     "49372819": {
-      "status": "in_review",
+      "status": "in_review_1",
       "title": "Cream Otter Cozy Daily",
       "source": "line-api-sweep-2026-12-10",
       "note": "API confirmationStatus=rejected",
       "seeded_at_utc": null,
-      "notes": "[2026-12-10 sweep] live rejected; kept in_review per forward-only rule; raw key added to mirror slug line_cream_otter_cozy [2026-12-11 sweep] live in_review_1 (resubmitted after 12/10 rejection); kept in_review per forward-only [2026-12-12 sweep] resubmitted after 12/10 rejection, now in_review_1"
+      "notes": "[2026-12-10 sweep] live rejected; kept in_review per forward-only rule; raw key added to mirror slug line_cream_otter_cozy [2026-12-11 sweep] live in_review_1 (resubmitted after 12/10 rejection); kept in_review per forward-only [2026-12-12 sweep] resubmitted after 12/10 rejection, now in_review_1; 2026-12-20: in_review -> in_review_1",
+      "line_set_id": 49372819,
+      "sticker_type": "static"
     },
     "49973653": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Grumpy Frog Year-End Party",
       "source": "line-api-sweep-2026-12-11",
       "note": "API confirmationStatus=waiting_for_review",
       "seeded_at_utc": "2026-12-11T01:00:00+00:00",
-      "notes": "[2026-12-11 sweep] live waiting_for_review; new set first seen (87 total live), recorded as pending [2026-12-12 sweep] ready_for_sale! Grumpy Frog Year-End Party live."
+      "notes": "[2026-12-11 sweep] live waiting_for_review; new set first seen (87 total live), recorded as pending [2026-12-12 sweep] ready_for_sale! Grumpy Frog Year-End Party live.; 2026-12-20: on_sale -> ready_for_sale",
+      "line_set_id": 49973653,
+      "sticker_type": "static"
     },
     "50009930": {
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "title": "Red Pandas Lili & Momo: Love Days",
       "source": "line-api-sweep-2026-12-13",
       "note": "API confirmationStatus=ready_for_sale",
       "seeded_at_utc": "2026-12-13T01:00:00+00:00",
-      "notes": "[2026-12-13 sweep] new vs ledger; was waiting_for_review on 12/12, now ready_for_sale (on_sale)"
+      "notes": "[2026-12-13 sweep] new vs ledger; was waiting_for_review on 12/12, now ready_for_sale (on_sale); 2026-12-20: on_sale -> ready_for_sale",
+      "line_set_id": 50009930,
+      "sticker_type": "animation"
     },
     "50130331": {
       "id": 50130331,
       "title": "Lamb Miemie: Year of the Goat",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "line_set_id": "50130331",
       "channel": "line_creators_tw",
       "fx": "jpy",
       "sales_count": 0,
       "revenue_jpy": 0,
       "submitted_at": "2026-12-15T01:58:49Z",
-      "notes": "api/v2/sticker sweep 2026-12-15 ~01:59 UTC: NEW set vs 12/13 ledger, status waiting_for_review | 12/17 sweep: waiting_for_review -> waiting_for_approve (content review passed; billing/payout queue). CNY D-decision relevant. | 12/18 sweep: ready_for_sale -> ON SALE (CNY Lamb Miemie set live)"
+      "notes": "api/v2/sticker sweep 2026-12-15 ~01:59 UTC: NEW set vs 12/13 ledger, status waiting_for_review | 12/17 sweep: waiting_for_review -> waiting_for_approve (content review passed; billing/payout queue). CNY D-decision relevant. | 12/18 sweep: ready_for_sale -> ON SALE (CNY Lamb Miemie set live); 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "line_lamb_miemie_year_of_the_goat": {
       "id": 50130331,
       "title": "Lamb Miemie: Year of the Goat",
-      "status": "waiting_for_review",
+      "status": "ready_for_sale",
       "line_set_id": "50130331",
       "channel": "line_creators_tw",
       "fx": "jpy",
       "sales_count": 0,
       "revenue_jpy": 0,
       "submitted_at": "2026-12-15T01:58:49Z",
-      "notes": "api/v2/sticker sweep 2026-12-15 ~01:59 UTC: NEW set vs 12/13 ledger, status waiting_for_review"
+      "notes": "api/v2/sticker sweep 2026-12-15 ~01:59 UTC: NEW set vs 12/13 ledger, status waiting_for_review; 2026-12-20: waiting_for_review -> ready_for_sale",
+      "sticker_type": "animation"
     },
     "50171823": {
       "id": 50171823,
       "title": "Peach Lop Bunny Cozy Winter",
-      "status": "on_sale",
+      "status": "ready_for_sale",
       "line_set_id": "50171823",
       "channel": "line_creators_tw",
       "fx": "jpy",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "api/v2/sticker sweep 2026-12-16 ~01:36 UTC: NEW set vs 12/15 ledger, status waiting_for_review | 12/17 01:02Z sweep: ready_for_sale -> on_sale"
+      "notes": "api/v2/sticker sweep 2026-12-16 ~01:36 UTC: NEW set vs 12/15 ledger, status waiting_for_review | 12/17 01:02Z sweep: ready_for_sale -> on_sale; 2026-12-20: on_sale -> ready_for_sale",
+      "sticker_type": "static"
     },
     "50216037": {
       "id": 50216037,
@@ -1051,14 +1312,14 @@
     "50237345": {
       "id": 50237345,
       "title": "Meh Sheep & Mini Chick: Stock Life",
-      "status": "waiting_for_approve",
+      "status": "ready_for_sale",
       "line_set_id": "50237345",
       "channel": "line_creators_tw",
       "fx": "jpy",
       "sales_count": 0,
       "revenue_jpy": 0,
       "sticker_type": "static",
-      "notes": "api/v2/sticker sweep 2026-12-18 ~01:05 UTC: NEW set vs 12/17 ledger, status waiting_for_review; CNY-themed (Meh Sheep) | sweep 12/19: waiting_for_review -> waiting_for_approve"
+      "notes": "api/v2/sticker sweep 2026-12-18 ~01:05 UTC: NEW set vs 12/17 ledger, status waiting_for_review; CNY-themed (Meh Sheep) | sweep 12/19: waiting_for_review -> waiting_for_approve; 2026-12-20: waiting_for_approve -> ready_for_sale"
     },
     "50248854": {
       "id": 50248854,
@@ -1075,14 +1336,14 @@
     "50250092": {
       "id": 50250092,
       "title": "Orange Cat Niannian: Goat Year",
-      "status": "in_review_3",
+      "status": "ready_for_sale",
       "line_set_id": "50250092",
       "channel": "line_creators_tw",
       "fx": "jpy",
       "sales_count": 0,
       "revenue_jpy": 0,
       "sticker_type": "animation",
-      "notes": "api/v2/sticker sweep 2026-12-18 ~01:05 UTC: NEW set vs 12/17 ledger, status waiting_for_review; CNY-themed (Goat Year) | sweep 12/19: waiting_for_review -> in_review_3"
+      "notes": "api/v2/sticker sweep 2026-12-18 ~01:05 UTC: NEW set vs 12/17 ledger, status waiting_for_review; CNY-themed (Goat Year) | sweep 12/19: waiting_for_review -> in_review_3; 2026-12-20: in_review_3 -> ready_for_sale"
     },
     "50260387": {
       "id": 50260387,
@@ -1099,34 +1360,34 @@
     "50311295": {
       "id": 50311295,
       "title": "Red Pandas Lili & Momo: Goat Year",
-      "status": "waiting_for_review",
+      "status": "waiting_for_approve",
       "line_set_id": "50311295",
       "channel": "line_creators_tw",
       "fx": "jpy",
       "sales_count": 0,
       "revenue_jpy": 0,
       "sticker_type": "animation",
-      "notes": "api/v2/sticker sweep 2026-12-19 ~01:00 UTC: NEW set, status waiting_for_review"
+      "notes": "api/v2/sticker sweep 2026-12-19 ~01:00 UTC: NEW set, status waiting_for_review; 2026-12-20: waiting_for_review -> waiting_for_approve"
     },
     "50282058": {
       "id": 50282058,
       "title": "Meh Sheep & Chick: Animated Stock Life",
-      "status": "in_review_3",
+      "status": "ready_for_sale",
       "line_set_id": "50282058",
       "channel": "line_creators_tw",
       "fx": "jpy",
       "sales_count": 0,
       "revenue_jpy": 0,
       "sticker_type": "animation",
-      "notes": "api/v2/sticker sweep 2026-12-19 ~01:00 UTC: NEW set, status in_review_3"
+      "notes": "api/v2/sticker sweep 2026-12-19 ~01:00 UTC: NEW set, status in_review_3; 2026-12-20: in_review_3 -> ready_for_sale"
     }
   },
   "line_sticker_sets_meta": {
     "channel": "line_creators_tw",
     "fx": "jpy",
     "payout_note": "LINE Pay creator payout settles in JPY; >JPY 1,000 threshold, ~90-day lag",
-    "as_of": "2026-12-19T09:00:00+08:00",
-    "catalog_note": "api/v2/sticker sweep 2026-12-19 ~01:00 UTC: 97 sets total. 87 ready_for_sale; 4 in_review_1 (49372819, 49653803, 49655160, 49909105); 2 in_review_3 (50250092 Orange Cat Niannian Goat Year anim, 50282058 Meh Sheep & Chick Animated); 1 waiting_for_review (50311295 Red Pandas Lili & Momo: Goat Year); 1 waiting_for_approve (50237345 Meh Sheep & Mini Chick); 1 rejected (49513803); 1 editing (49336509). Deltas vs 12/18: +2 NEW (50311295, 50282058); 50216037 Whale Paopao + 50248854 Felt Penguin + 50260387 Toast Bear Brunch -> ready_for_sale; 50237345 -> waiting_for_approve; 50250092 -> in_review_3. 49653803 still in_review_1 x6 sweeps, NYE recovery upload held pending D5.",
+    "as_of": "2026-12-20T09:00:00+08:00",
+    "catalog_note": "catalog as of 2026-12-20: total 97 / ready_for_sale 90 / in_review_1 4 / in_review_3 0 / waiting_for_review 0 / waiting_for_approve 1 / rejected 1 / editing 1",
     "ledger_note": "12/05 ledger backfill: add 49761959 (Mochi Shiba Vol. 3, submitted 12/04 14:16+08) and 49778299 (Capybara Blue Tie Daily, submitted 12/05 00:19+08), both submitted_for_review via local ComfyUI :8188 before legacy container stop; 27->29 sets tracked. 12/05 08:48+08 idx-2 felt-tabby-cat preflight exit 3 root cause: unet/flux1-dev-fp8.safetensors is a 29-byte HF 401 placeholder -> wool_felt_macro temporarily flipped to flux-schnell/8 in styles.json (commit ac4dd94); felt-tabby resubmit in progress via h3 :8189."
   },
   "line_earnings": {
