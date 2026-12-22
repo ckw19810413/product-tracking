@@ -356,11 +356,11 @@
       "id": 49653803,
       "title": "Polar Bear Xiuxiu New Year Countdown Red",
       "status": "in_review_1",
-      "notes": "pack polar-bear-xiuxiu-nye-20261201-1134 (theme 12, 24 stickers, +5 procedural APNGs 08/09/14/19/23 submitted separately as dynamic product); submitted 2026-12-01 03:42Z, waiting_for_review | sweep 12/19: in_review -> in_review_1; 12/20: in_review_1 x8 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set); sweep 12/21",
+      "notes": "pack polar-bear-xiuxiu-nye-20261201-1134 (theme 12, 24 stickers, +5 procedural APNGs 08/09/14/19/23 submitted separately as dynamic product); submitted 2026-12-01 03:42Z, waiting_for_review | sweep 12/19: in_review -> in_review_1; 12/20: in_review_1 x8 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set); 12/21: in_review_1 x9 consecutive sweeps; 12/22: in_review_1 x10 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set)",
       "last_promoted_utc": "2026-12-06T01:38:45.552436Z",
       "source": "line-api-sweep-2026-12-06",
       "sticker_type": "static",
-      "last_swept": "2026-12-21"
+      "last_swept": "2026-12-22"
     },
     "49653975": {
       "id": 49653975,
@@ -491,9 +491,9 @@
       "submitted_at": "2026-12-01T11:43:17+08:00",
       "sales_count": 0,
       "revenue_jpy": 0,
-      "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-20261201-1134, submitted_for_review); status pending a live sweep to confirm in_review/on_sale; 2026-12-20: pending -> in_review_1; 12/20: in_review_1 x8 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set); sweep 12/21",
+      "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-20261201-1134, submitted_for_review); status pending a live sweep to confirm in_review/on_sale; 2026-12-20: pending -> in_review_1; 12/20: in_review_1 x8 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set); 12/21: in_review_1 x9 consecutive sweeps; 12/22: in_review_1 x10 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set)",
       "sticker_type": "static",
-      "last_swept": "2026-12-21"
+      "last_swept": "2026-12-22"
     },
     "line_set_49653975": {
       "name": "LINE sticker set 49653975 (office-capybara-reply)",
@@ -1380,16 +1380,29 @@
       "revenue_jpy": 0,
       "sticker_type": "animation",
       "notes": "api/v2/sticker sweep 2026-12-19 ~01:00 UTC: NEW set, status in_review_3; 2026-12-20: in_review_3 -> ready_for_sale"
+    },
+    "50451306": {
+      "id": 50451306,
+      "title": "Shiba Wangfu: Lucky Goat Year",
+      "status": "waiting_for_review",
+      "line_set_id": "50451306",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "sticker_type": "animation",
+      "notes": "api/v2/sticker sweep 2026-12-22 ~01:00 UTC: NEW set, status waiting_for_review (tier 2)",
+      "last_swept": "2026-12-22"
     }
   },
   "line_sticker_sets_meta": {
     "channel": "line_creators_tw",
     "fx": "jpy",
     "payout_note": "LINE Pay creator payout settles in JPY; >JPY 1,000 threshold, ~90-day lag",
-    "as_of": "2026-12-21T09:00:00+08:00",
-    "catalog_note": "total 97 / ready_for_sale 91 / in_review_1 4 / in_review_3 0 / waiting_for_review 0 / waiting_for_approve 0 / rejected 1 / editing 1",
+    "as_of": "2026-12-22T09:00:00+08:00",
+    "catalog_note": "total 98 / ready_for_sale 91 / in_review_1 4 / in_review_3 0 / waiting_for_review 1 / waiting_for_approve 0 / rejected 1 / editing 1",
     "ledger_note": "12/05 ledger backfill: add 49761959 (Mochi Shiba Vol. 3, submitted 12/04 14:16+08) and 49778299 (Capybara Blue Tie Daily, submitted 12/05 00:19+08), both submitted_for_review via local ComfyUI :8188 before legacy container stop; 27->29 sets tracked. 12/05 08:48+08 idx-2 felt-tabby-cat preflight exit 3 root cause: unet/flux1-dev-fp8.safetensors is a 29-byte HF 401 placeholder -> wool_felt_macro temporarily flipped to flux-schnell/8 in styles.json (commit ac4dd94); felt-tabby resubmit in progress via h3 :8189.",
-    "last_updated": "2026-12-21T01:00:00Z"
+    "last_updated": "2026-12-22T01:00:00Z"
   },
   "line_earnings": {
     "last_probed_at_utc": "2026-12-15T01:40:00Z",
