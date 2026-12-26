@@ -2,6 +2,8 @@
 
 > 目標：90 天內收 1 筆 B2B 委託（NT$7k+/月 目標）。配合 [`b2b-sticker-commission-pitch.md`](./b2b-sticker-commission-pitch.md) 使用。
 > 研究來源：LINE Biz-Solutions（12CM Taiwan 官網）公開案例、LINE 企業贊助貼圖銷售文（Sales kit 2026）、河豚迷因工作室公開聯名案例（2026-08-12）。
+>
+> **⚠ 歷史文件（12/26 標記）**：本頁數值與敘述為 11/29–12/22 快照（例：「98 組在架、91 組銷售中」為 12/22 sweep 現值；campaign 824 敘述已撤銷，見下方劃線行）。**勿直接複製本頁數值或特輯敘述到新訊息** — 現行權威文件為 [`b2b-kaigong-restart-queue.md`](./b2b-kaigong-restart-queue.md)（發送 kit＋IP 衛生 102/95）與 [`b2b-prospect-list-2027-01.md`](./b2b-prospect-list-2027-01.md)（1 月新名單）。
 
 ## 核心發現：市場分 3 個渠道
 
@@ -37,7 +39,7 @@
 ## 季節性打點（特輯＋贊助貼圖的窗口）
 - Q4 尾：萬聖節 / 感恩節 / 聖誕（Philips 節慶案先例）
 - Q1：春節（最大窗口）、情人節
-- 我們已在「Love Days Sticker」特輯（campaign 824）——下一季提案可掛春節
+- ~~我們已在「Love Days Sticker」特輯（campaign 824）——下一季提案可掛春節~~（12/26 撤銷：824 已關閉且我們未曾加入；現況為 CNY 2027 包 participating 羊年賀歲特輯 campaign 841，上架窗 01/26–02/10）
 - 提案節奏：提前 6–8 週送審（LINE 審核 1–3 週），故春節案 12 月中旬前發出
 
 ## 本輪待辦（人審後執行）
