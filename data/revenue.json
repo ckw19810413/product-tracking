@@ -1605,5 +1605,24 @@
   "probed_at": "2026-12-26T10:37+08:00",
   "evidence": "revenue_share_history＝404 row_count 0（此 seller 無 payout rows）；revenue_share_page＝僅期間總額（sale_period/revenue_share_jpy/withholding/threshold，無 per-product rows）；emoji/theme detail 端點皆 404（round 65/66）。",
   "implication": "各產品線（貼圖/emoji/theme）銷售拆分無法經 API 量測；僅能監控總額與各線 status。任何 per-line 收入陳述皆屬推測，文書不得引用。"
+ },
+ "cny_2027_submission_assets": {
+  "verified": "2026-12-26 round 69 (unzip -t) + round 111 (sha256)",
+  "path": "~/.cowork/artifacts/build-cny-2027/",
+  "statics": {
+   "file": "polar-bear-xiuxiu-cny-2027.zip",
+   "bytes": 2134959,
+   "sha256_prefix": "83354e457e8c3409"
+  },
+  "dynamic": {
+   "file": "polar-bear-xiuxiu-cny-2027-dynamic.zip",
+   "bytes": 3113536,
+   "sha256_prefix": "da3431a52c2fe640"
+  },
+  "dynamic_bak_twin": {
+   "file": "polar-bear-xiuxiu-cny-2027-dynamic.PROCEDURAL-BAK.zip",
+   "identical_to_dynamic": true
+  },
+  "use": "12/31 submit-day baseline: re-hash and compare; any change = investigate before submit"
  }
 }
