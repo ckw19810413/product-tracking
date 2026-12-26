@@ -13,7 +13,7 @@
 | 01/10–15 | kaigong 包產出（12h rotation；若 B2B 開案則企業版） | session | `production/pack-specs/kaigong-pack-spec.md` |
 | 01/16 | kaigong 提交 LINE（審查 1–3 週）；草稿建立時明示 `--campaign <id>` 或明示 opt-out（853 適配評估見 spec §6） | session | spec §1/§6；rc-5 標題規則見 `~/.cowork/artifacts/build-cny-2027/DRAFT_UPLOAD.md` |
 | 01/26 | CNY 上架窗開（campaign 841 listing 01/26–02/10）；live 檢查＋store 連結驗證 | session | campaign 841；sweep |
-| 01/28 起 | 每週一 10:00 週報自動產出；B2B／LINE 段手動 append | 自動＋session | `scripts/weekly-revenue-track.py`（guard 已加）；queue SOP |
+| 每週一 10:00 | 週報自動產出（2027/01 Mondays＝04/11/18/25）；B2B／LINE 段自首 send 後的第一份週報起手動 append（預期 ≥01/11） | 自動＋session | `scripts/weekly-revenue-track.py`（guard 已加）；queue SOP |
 | 02/06 | CNY 乙未；開工季開始 | — | — |
 | 02/08–15 | kaigong 上架窗 | session | spec §1 |
 | 02/15 09:00 | kaigong slot reminder：查 b2b_commissions 開案與否；有案走企業版、無案自有目錄上架 | 自動觸發＋session | `schedule-3b53955c-…`；spec §5 |
