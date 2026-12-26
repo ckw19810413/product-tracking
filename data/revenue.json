@@ -1572,6 +1572,6 @@
     "type": "static"
    }
   ],
-  "note": "12/26 round 64 新發現之收入面：CNY 羊年 emoji 已上架（早於貼圖 CNY 包 12/31 submit）。per-set 銷售無法經 API 量測（與貼圖同缺口）；revenue_share_history 總額可能含 emoji 銷售、拆分未知。status 變動於 sweep session 手動檢查（sweep prompt 未含 emoji 步驟，不冒然修改）。"
+  "note": "12/26 round 64 新發現之收入面：CNY 羊年 emoji 已上架（早於貼圖 CNY 包 12/31 submit）。per-set 銷售無法經 API 量測（與貼圖同缺口）；revenue_share_history 總額可能含 emoji 銷售、拆分未知。status 變動於 sweep session 手動檢查（sweep prompt 未含 emoji 步驟，不貿然修改）。"
  }
 }
