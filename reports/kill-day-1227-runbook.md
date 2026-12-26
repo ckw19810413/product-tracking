@@ -5,7 +5,7 @@
 ## 1. Sweep 執行（照 schedule prompt 步驟 1–9）
 
 - cookie：`~/.priv/line_creators_cookies.json`；401/403/空/登入 HTML → 報過期＋請用戶 `http://localhost:6868/line-login.html` 重登。**永不**在 playwright 開 creator.line.me 登入頁。
-- API：`/my/W92XqLPqBOQfJ2Ro/api/v2/sticker?page=N&limit=20`，剝 `)]}',\n` JSONP 前綴；輸出 override 走 argv（勿寫 repo）。
+- API：`/my/W92XqLPqBOQfJ2Ro/api/v2/sticker?page=N`，剝 `)]}',\n` JSONP 前綴；輸出 override 走 argv（勿寫 repo）。頁大小：script 慣例 limit=20（多輪 sweep 實證穩定）；schedule prompt 寫 limit=100 — 兩者皆有效（pagination 以翻到 empty items 為準），以 script 為準。
 - status 變動 → flip `data/revenue.json` 對應 entry ＋ commit/push；rejected → log。
 - probe：`scripts/line-earnings-probe.py` exit 0 → diff vs 前日、commit+push `data/line-earnings.json`；exit 2 → 報 operational error；exit 3 → 報 cookie 過期請重登。
 
