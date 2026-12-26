@@ -1485,18 +1485,18 @@
   "channel": "line_creators_tw",
   "fx": "jpy",
   "payout_note": "LINE Pay creator payout settles in JPY; >JPY 1,000 threshold, ~90-day lag",
-  "as_of": "2026-12-26T09:08:00+08:00",
-  "catalog_note": "total 104 / ready_for_sale 95 / in_review_1 4 / in_review_3 0 / waiting_for_review 2 / waiting_for_approve 0 / rejected 1 / editing 2",
+  "as_of": "2026-12-26T09:56:00+08:00",
+  "catalog_note": "total 107 / ready_for_sale 95 / in_review_1 4 / in_review_3 0 / waiting_for_review 2 / waiting_for_approve 0 / rejected 1 / editing 5 (12/26 09:56 sweep; includes 3 CNY 2027 drafts editing: 50660670 superseded / 50660790 animated+campaign841 / 50660818 static+campaign841)",
   "ledger_note": "12/05 ledger backfill: add 49761959 (Mochi Shiba Vol. 3, submitted 12/04 14:16+08) and 49778299 (Capybara Blue Tie Daily, submitted 12/05 00:19+08), both submitted_for_review via local ComfyUI :8188 before legacy container stop; 27->29 sets tracked. 12/05 08:48+08 idx-2 felt-tabby-cat preflight exit 3 root cause: unet/flux1-dev-fp8.safetensors is a 29-byte HF 401 placeholder -> wool_felt_macro temporarily flipped to flux-schnell/8 in styles.json (commit ac4dd94); felt-tabby resubmit in progress via h3 :8189.",
   "last_updated": "2026-12-26"
  },
  "line_earnings": {
-  "last_probed_at_utc": "2026-12-15T01:40:00Z",
+  "last_probed_at_utc": "2026-12-26T01:44:00Z",
   "ingested_at_utc": "2026-12-01T02:13:38.931687+00:00",
   "seller_token": "W92XqLPqBOQfJ2Ro",
   "probe_status": "live",
   "summary": {
-   "note": "No LINE revenue figure retrievable via API (v1 returns account config only; v2 endpoints 404/500). Cumulative LINE revenue = line_sales_total in ledger."
+   "note": "2026-12-26 update: per-set sales remain unmeasurable via API, but the server-rendered payment_request page yields the period revenue share: Nov 2026 = JPY 738 (tax 150; payout threshold JPY 1,000 not met). Dec 2026 period computes ~2027/01/01-10. See data/line-earnings.json endpoints.revenue_share_page and research/line-earnings-api.md. Cross-check: JPY 738 ~= NT$152-156 vs 11/30 dashboard read NT$149.46."
   },
   "raw": {
    "seller": {
