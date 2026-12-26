@@ -1573,5 +1573,18 @@
    }
   ],
   "note": "12/26 round 64 新發現之收入面：CNY 羊年 emoji 已上架（早於貼圖 CNY 包 12/31 submit）。per-set 銷售無法經 API 量測（與貼圖同缺口）；revenue_share_history 總額可能含 emoji 銷售、拆分未知。status 變動於 sweep session 手動檢查（sweep prompt 未含 emoji 步驟，不貿然修改）。 12/26 round 65 補證：detail 端點三種寫法（/emoji/{id}、/emoji/detail?id=、/emoji/{id}/stats）皆 404 → per-set 銷售確認無法量測；status 監控以 list 端點為唯一訊號。"
+ },
+ "line_theme_sets": {
+  "probed_at": "2026-12-26T10:36+08:00",
+  "api": "creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/theme（read-only probe）",
+  "total": 1,
+  "items": [
+   {
+    "id": 6073385,
+    "title": "Polar Bear Shoushou: Cozy Scarf Days",
+    "status": "waiting_for_review"
+   }
+  ],
+  "note": "12/26 round 66 盤點封閉：帳號產品線＝貼圖（95 上架）＋emoji（1 上架＋1 審查）＋theme（1 審查，未上架）。material/item 端點 404、sticker/theme 400 → 無其他产品线。theme per-set 銷售同缺口無法量測。status 監控列於 12/27 runbook。"
  }
 }

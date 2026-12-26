@@ -21,6 +21,7 @@
 | Clips | 245 views（kill 門檻 5,000；D1 queue 從未 post） | `reports/kill-precheck-2026-12-27.md` |
 | Fleet AdSense | 143 工具頁已接 AdSense；流量未測（dashboard＝用戶） | `research/fleet-traffic-inventory.md` |
 | LINE emoji | 2 套：1 上架（CNY 羊年 1065454）＋1 審查中（1067294）；per-set 銷售 API 無法量測；share 總額拆分未知 | `data/revenue.json` line_emoji_sets |
+| LINE theme | 1 套審查中（6073385 Cozy Scarf Days，未上架）；產品線盤點已封閉（material/item 404、sticker/theme 400） | `data/revenue.json` line_theme_sets |
 
 ## 檢查點（日期＋-owner）
 

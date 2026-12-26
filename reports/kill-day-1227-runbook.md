@@ -9,6 +9,7 @@
 - status 變動 → flip `data/revenue.json` 對應 entry ＋ commit/push；rejected → log。
 - probe：`scripts/line-earnings-probe.py` exit 0 → diff vs 前日、commit+push `data/line-earnings.json`；exit 2 → 報 operational error；exit 3 → 報 cookie 過期請重登。
 - emoji（12/26 round 64 新發現收入面）：順手 GET `api/v2/emoji?page=1&limit=20`（同 cookie 慣例）檢查 2 套 status（1065454 CNY 羊年＝上架中、1067294 everyday＝waiting_for_review）；變動 → 記 `data/revenue.json` line_emoji_sets ＋ commit/push。sweep prompt 未含此步（不貿然改 prompt），故列於本手冊。
+- theme（12/26 round 66 盤點）：同次 GET `api/v2/theme?page=1&limit=20` 檢查 6073385 status（waiting_for_review）；變動 → 記 `data/revenue.json` line_theme_sets ＋ commit/push。
 
 ## 2. Kill-day 護欄
 
