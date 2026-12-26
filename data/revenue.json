@@ -1549,5 +1549,9 @@
  "b2b_commissions_meta": {
   "comment": "Scaffold added 2026-12-26 (round 19). Entry schema: {date, prospect, type: restart|first_touch|referral|other, amount_usd_or_twd, currency, status: quoted|won|closed_lost|no_reply, source_thread, notes}. SOP: any B2B reply per marketing-assets/b2b-kaigong-restart-queue.md 发送后 SOP; IP hygiene applies to outbound, ledger internal.",
   "added": "2026-12-26"
+ },
+ "products_meta": {
+  "comment": "SPLIT-BRAIN GUARD (added 2026-12-26 round 22): 'products' below = PRE-PUBLICATION pipeline only (6 concepts, status pending is correct). The PUBLISHED Gumroad catalog (22 products, sales/revenue, source of truth) lives in data/gumroad-data.json, refreshed 2026-12-26 (sales_count 0, revenue 0). Do NOT read 'products' statuses as the whole portfolio; cross-check gumroad-data.json for published state.",
+  "as_of": "2026-12-26T09:57:00+08:00"
  }
 }
