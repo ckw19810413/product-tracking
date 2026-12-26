@@ -14,9 +14,9 @@
 >
 > 發送後 SOP：任何回覆 → [b2b-cny-proposal.md](./b2b-cny-proposal.md) §4（`data/revenue.json` 加 `b2b_commissions`、週報 B2B 段記錄）。
 > **B2B 產品隨貨文件（12/26 發現＋prepared）**：兩個 B2B Gumroad 產品目前 `has_file=false`（週報 ⚠️ 待檢查旗標正確）—
-> $2,500 sprint 頁面無隨貨交付物。已 prepared 交付文件：`marketing-assets/b2b-sprint-scope-and-delivery-contract.pdf`（2 頁 zh-TW/EN scope/SOW）。
+> $2,500 sprint 頁面無隨貨交付物。已 prepared 交付文件：`marketing-assets/b2b-sprint-scope-and-delivery-contract.pdf`（1 頁 zh-TW/EN scope/SOW；12/26 round 39 重渲染）。
 > _attach_ = 用戶在 Gumroad dashboard 各產品附加檔案（一步/產品）；或 token auth 格式確認後走 API（12/26 Basic-auth  probe 401，未深挖）。
-> 同次拜訪一併貼页面文案升級：`marketing-assets/b2b-gumroad-page-copy.md`（兩產品 description；12/26 round 38 prepared）。
+> 同次拜訪一併貼頁面文案升級：`marketing-assets/b2b-gumroad-page-copy.md`（兩產品 description；12/26 round 38 prepared）。
 > 附加後週報旗標自動轉 ✅。發送前完成最理想（prospect 點連結時頁面完整）。
 > （12/26 註：`weekly-revenue-track.py` 不会自動生成 B2B／LINE 段 — 週報的 B2B 段與 LINE 檔期摘要由 session 於每週一週報產出後手動 appended；`b2b_commissions` scaffold 已存在 `data/revenue.json`。）
 > 1 月仍未回覆 → 記 `no_reply_kaigong_closed`，名單轉 prospect-list 的 11 家新落點搜索法。
