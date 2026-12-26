@@ -1,5 +1,5 @@
 # B2B 春節案 12/06 追一輪（send-ready）
-> **⚠ 歷史文件（12/26 標記）**：12/06 chase 輪紀錄；數值為 12/22 前快照。未來跟進話術見 [`b2b-kaigong-restart-queue.md`](./b2b-kaigong-restart-queue.md) 发送後 SOP。
+> **⚠ 歷史文件（12/26 標記）**：12/06 chase 輪紀錄；數值為 12/22 前快照。未來跟進話術見 [`b2b-kaigong-restart-queue.md`](./b2b-kaigong-restart-queue.md) 發送後 SOP。
 
 
 > 用途：首發 5 封（[b2b-outreach-queue.md](./b2b-outreach-queue.md) #1–5）發出後若未回覆，12/06 排程觸發時**同一 case / 同一 thread 回貼一輪**，不新開 case。

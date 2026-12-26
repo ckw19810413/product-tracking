@@ -14,7 +14,7 @@
 ## 第一發 5 封（今天就能發，<15 分鐘）
 
 ### #1 美勢科技 Digital Origin（代營運渠道，B/C 混合）
-- **定位**：台北 LINE OA 代營運商（digitalorigin.tw/services/line/）→ 代營運最缺「持續產出新內容」，貼圖吧是他們客戶的高价值加購。
+- **定位**：台北 LINE OA 代營運商（digitalorigin.tw/services/line/）→ 代營運最缺「持續產出新內容」，貼圖吧是他們客戶的高價值加購。
 - **渠道**：Email（官網連絡表單 / business@digitalorigin.tw 若可查得；找不到就表單）
 - **訊息（長版 email，主旨：貴司 LINE 官方帳號客戶的貼圖吧內容，我們可以直接代產）**：
 

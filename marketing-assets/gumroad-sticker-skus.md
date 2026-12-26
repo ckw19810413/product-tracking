@@ -158,7 +158,7 @@ Built by @slashman413 · [Kofi](https://ko-fi.com/ytstories0413)
 
 ## 2026-12-26 資產盤點 — 文件範圍 vs 實際存量（掛牌前必讀）
 
-> 結論：**三支 SKU 依本文原範圍皆無法誠實掛牌**。素材存量與文案承諾差距过大，且文件中的角色 set-id 有誤。
+> 結論：**三支 SKU 依本文原範圍皆無法誠實掛牌**。素材存量與文案承諾差距過大，且文件中的角色 set-id 有誤。
 > 建議：先推高產出槓桿（Custom LINE Sticker Set 服務上架、B2B 外聯、LINE 目錄複利），bundle 列為第二優先。
 
 ### 逐支差距
@@ -170,7 +170,7 @@ Built by @slashman413 · [Kofi](https://ko-fi.com/ytstories0413)
 | #3 Office Moods $16 | 160 PNG（4 包）+ 24 APNG + 桌布 | 僅 2/4 包有 zip：capy vol2（49513803，LINE  rejects 但檔案屬我們）+ frog vol1（49390325）；capy vol1、frog vol2 缺 | 80/160；APNG 0 |
 
 ### 文案不實之處（掛牌前必改）
-1. **「512×512 高解析」不實**：LINE 上傳規格檔案實際為 變寬×320px 透明 PNG（实测 202–280×320）。
+1. **「512×512 高解析」不實**：LINE 上傳規格檔案實際為 變寬×320px 透明 PNG（實測 202–280×320）。
 2. **APNG 張數不實**：靜態 pack zip 內 0 支 APNG；現有動態檔僅 main-image-redo/ 的 A/B 主圖 APNG（每組 2 支）。
    （procedural APNG 可對任意 pack 生成——CNY-2027  precedent——不需 H3。）
 3. **桌布不存在**：需從 A/B 主圖生成 1080×1920 版。
@@ -182,7 +182,7 @@ Built by @slashman413 · [Kofi](https://ko-fi.com/ytstories0413)
 - frog vol2 / Peach 全部：本地無 zip；需重跑產線或 scrape。
 
 ### 建議優先序（對 $10K/月 目標的槓桿排序）
-1. **Custom LINE Sticker Set 服務**（$79–189/單）：產品已完整（文案/變體/預覽齊），仅差 dashboard 一鍵 publish（API 不支援 published 欄位，12/26 实测）。
-2. **B2B sprint $2,500**：cover ✓（public-files CDN 已验证）、rich content ✓（现行 intentional 文案）、price ✓、tags ✓；仅差 onboarding PDF  attachment（dashboard 拖檔，`marketing-assets/b2b-sprint-onboarding-kit.pdf`）。
+1. **Custom LINE Sticker Set 服務**（$79–189/單）：產品已完整（文案/變體/預覽齊），仅差 dashboard 一鍵 publish（API 不支援 published 欄位，12/26 實測）。
+2. **B2B sprint $2,500**：cover ✓（public-files CDN 已验证）、rich content ✓（現行 intentional 文案）、price ✓、tags ✓；仅差 onboarding PDF  attachment（dashboard 拖檔，`marketing-assets/b2b-sprint-onboarding-kit.pdf`）。
 3. **LINE 目錄複利**：95 組銷售中（12/26 盤點：目錄 107 條），每日 sweep 追蹤。
 4. Bundle SKU：低產出槓桿（$7.5–16 × 少量），待素材重建再議，或改「40 PNG 誠實包」低價重定位。
