@@ -4,6 +4,7 @@
 > Voice reference: "Christmas Eve Dispatch" (682w) / "Christmas Night Dispatch" (715w) / STUDIO50 promo (79w)
 > Post as: newsletter, audience: everyone. Suggested title below.
 > NOTE: agent-drafted; user edits before sending. No sales numbers, catalog counts only (B2B IP hygiene).
+> LINK CHECK before posting: confirm https://slashmaster6.gumroad.com/l/b2b-ai-implementation resolves — registration is a pending user-side action (send kit, ~15 min).
 
 ---
 
@@ -15,7 +16,7 @@
 
 Two things happened while we weren't looking.
 
-**First: the sticker shelf hit 95 sets on sale.** One hundred and two sets submitted since the studio started; ninety-five of them are live on the LINE Creators shop right now — Polar Bear Shoushou, Mochi Shiba, Deadpan Office Capybara, Grumpy Little Frog, Whale Paopao, and a growing cast of small animals with opinions about work. Every set is original characters, hand-curated, checked against LINE's guidelines, and free to add as a friend.
+**First: the sticker shelf hit 95 sets on sale.** One hundred and two sets submitted since the studio started; ninety-five of them are live on the LINE Creators shop right now — Polar Bear Shoushou, Mochi Shiba, Deadpan Office Capybara, Grumpy Little Frog, Whale Paopao, and a growing cast of small animals with opinions about work. Every set is original characters, hand-curated, and checked against LINE's guidelines — and adding the studio as a LINE friend is free.
 
 If you've been meaning to support a small sticker shop instead of the big ones: this is the week. Browse the whole shelf here —
 👉 https://store.line.me/stickershop/author/6564520
