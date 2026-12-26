@@ -58,5 +58,6 @@
 - sweep 計數契約：kill-precheck 讀 `status=="live"`；probe entry 保持 additive。
 - 歷史文件（b2b-prospect-list.md、b2b-outreach-queue.md、b2b-chase-1206.md）帶 superseded banner；勿從中複製數值。
 - `scripts/kill-precheck.py` 預設**拒絕覆寫**既有報告（--force 才可；12/26 實測 exit 2、brief hash 不變）— 12-27 brief 含手併內容，重產前須先 re-merge。
-- `scripts/weekly-revenue-track.py` 同護欄（guard 在 fetch/write/push 之前；12/26 實測 exit 2、W52 與 gumroad-data hash 不變）— 週一手動 append 的 B2B／LINE 段不会被重跑吃掉；--force 才覆寫。
+- `scripts/weekly-revenue-track.py` 同護欄（guard 在 fetch/write/push 之前；12/26 實測 exit 2、W52 與 gumroad-data hash 不變）— 週一手動 append 的 B2B／LINE 段不會被重跑吃掉；--force 才覆寫。
+- 週收追蹤 cron：12/26 round 98 發現系統 crontab 無此項目（W52 為 12/21 10:00 最後一次自動產出；其後被某次清理移除）— 已重新安裝：`0 10 * * 1 flock -n /tmp/weekly-revenue-track.lock …/weekly-track.sh >> /tmp/weekly-revenue-track.log 2>&1`；若再消失，重裝同一行（12/28 週一 10:00 為下次自動跑）。
 - 脚本寫入語義盤點（12/26 round 44）：`line-earnings-ingest.py`＝merge（保留所有既有 ledger keys）、`apply-clip-views.py`＝append（保歷史）、`line-sweep-api.py`＝只寫 /tmp argv 輸出 — 無其他覆寫危害；僅 kill-precheck／weekly-tracker 需 guard（已加）。
