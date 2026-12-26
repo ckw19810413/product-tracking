@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-26",
   "week": "2026-W52",
   "account": {
     "name": "Kai Wei Chang",
@@ -12,6 +12,30 @@
   "sales_count": 0,
   "total_revenue_cents": 0,
   "products": [
+    {
+      "name": "台灣自由工作者接案行政包｜Freelancer Admin Pack Taiwan — Quote, Contract & Tax Templates",
+      "price": "$32",
+      "sales_count": 0,
+      "sales_usd_cents": 0.0,
+      "short_url": "https://slashmaster6.gumroad.com/l/tw-freelancer-admin-pack",
+      "has_cover": true,
+      "has_file": true,
+      "files_count": 1,
+      "has_rich_content": true,
+      "tags_count": 6
+    },
+    {
+      "name": "蝦皮賣家利潤 OS｜Seller Profit OS — Shopee Seller Profit Spreadsheet Template",
+      "price": "$25",
+      "sales_count": 0,
+      "sales_usd_cents": 0.0,
+      "short_url": "https://slashmaster6.gumroad.com/l/seller-profit-os",
+      "has_cover": true,
+      "has_file": true,
+      "files_count": 1,
+      "has_rich_content": true,
+      "tags_count": 6
+    },
     {
       "name": "KDP AI Publishing Pipeline",
       "price": "$99",
@@ -133,7 +157,7 @@
       "tags_count": 8
     },
     {
-      "name": "AI Prompt Library — Free Sample (12 Real Prompts)",
+      "name": "AI Prompt Library — Free Sample (12 Real Prompts, 繁體中文)",
       "price": "$0+",
       "sales_count": 0,
       "sales_usd_cents": 0.0,
@@ -177,7 +201,7 @@
       "has_cover": true,
       "has_file": true,
       "files_count": 1,
-      "has_rich_content": false,
+      "has_rich_content": true,
       "tags_count": 20
     },
     {
@@ -205,7 +229,7 @@
       "tags_count": 10
     },
     {
-      "name": "AI Prompt Library — 95+ Battle-Tested Prompts, Copy-Paste Ready",
+      "name": "AI Prompt Library (繁體中文) — 95+ Battle-Tested Prompts, Copy-Paste Ready",
       "price": "$39",
       "sales_count": 0,
       "sales_usd_cents": 0.0,
