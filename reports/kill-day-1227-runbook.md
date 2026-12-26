@@ -26,6 +26,6 @@
 
 ## 4. 決定後接續
 
-- (a)/(a+b)：12/28 週報 W53 自動產出後手動 append B2B／LINE 段；1 月照 `reports/january-2027-execution-timeline.md`。
+- (a)/(a+b)：12/28 週報 W53 自動產出；B2B／LINE 段手動 append 起手點照 timeline（首 send 後的第一份週報，預期 ≥01/11；W53 可選記 pre-send baseline）；1 月照 `reports/january-2027-execution-timeline.md`。
 - (b)：需用戶給 TikTok credentials 才能 post queue（24 clips 在 disk）；未給 credentials 前只記錄不執行。
 - (c)：LINE 生產列作廢（CNY 上架檢查、kaigong 提交停）；B2B 列照 timeline 不變；更新 STATUS.md＋timeline 標記作廢範圍。
