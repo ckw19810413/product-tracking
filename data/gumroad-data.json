@@ -278,13 +278,13 @@
   }
  ],
  "live_probe_2026-12-26": {
-  "method": "Bearer token via curl -K stdin (same as weekly tracker); products deduped by name; sales paginated",
-  "unique_products": 10,
-  "published": 9,
-  "drafts": 1,
+  "method": "Bearer token via curl -K stdin; products paginated via page_key= (Gumroad ignores page=); sales paginated same",
+  "unique_products": 24,
+  "published": 21,
+  "drafts": 3,
   "sales_rows": 0,
   "revenue_cents": 0,
-  "divergence": "ledger products name-set (22) diverges from live (10): 6+ ledger names absent live (AI course/prompt library/workflow builder/automation news…), 1 live name absent ledger (Custom LINE Sticker Set…). Ledger entries carry no published flag. Divergence auto-reconciles on Monday 12/28 tracker run (rebuilds products from live fetch). Revenue figure ($0 sales) confirmed live either way.",
-  "implication": "user pending item \"publish 3 Gumroad drafts\" may now be 1 draft per live — confirm on next dashboard visit."
+  "divergence": "Round-73 first probe undercounted (10 unique) because it paginated with page= which Gumroad ignores; corrected page_key probe = 24 unique (21 published / 3 drafts), 0 sales. Ledger name-set (22) is a strict subset of live: ledger missing 2 published names (AI Developer Stack Bundle; Custom LINE Sticker Set). Monday 12/28 tracker run rebuilds from live and reconciles. Drafts = 3 confirmed live (user pending item stands).",
+  "implication": "user pending item \"publish 3 Gumroad drafts\" CONFIRMED still 3 drafts live; ledger missing 2 published product names (auto-reconciles Monday)."
  }
 }
