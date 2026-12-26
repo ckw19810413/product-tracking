@@ -31,5 +31,5 @@
 - 12/27 09:00 sweep 自動跑（ledger + earnings probe）。
 - Ko-fi 商店公開性瀏覽器確認（12/26 probe 403 to bots）。
 - 12/31 CNY submit runbook（僅在選 a/b 時執行；cookie 先 re-login）。
-- Gumroad dashboard 拜訪一次：附 scope PDF＋貼 page copy 到兩個 B2B 商品（`marketing-assets/b2b-gumroad-page-copy.md`）；順帶確認 3 草稿。
+- Gumroad dashboard 拜訪一次：附 scope PDF＋貼 page copy 到兩個 B2B 商品（`marketing-assets/b2b-gumroad-page-copy.md`）；順帶 publishing 3 草稿（Custom LINE Sticker Set $79／Cowork Pro $59／AI Developer Stack Bundle $79）。注意：$79 自訂貼圖是消費導向定位，pitch 引的是 NT$18k／包企業委託—— publishing 前確認兩者並陳無衝突（或先留草稿）。
 - Credential 輪換：IG 密碼＋TOTP、Bluesky 密碼（先前 session log 曾明文出現；STATUS 安全旗標有記）。
