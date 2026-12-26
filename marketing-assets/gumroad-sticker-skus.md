@@ -184,5 +184,5 @@ Built by @slashman413 · [Kofi](https://ko-fi.com/ytstories0413)
 ### 建議優先序（對 $10K/月 目標的槓桿排序）
 1. **Custom LINE Sticker Set 服務**（$79–189/單）：產品已完整（文案/變體/預覽齊），仅差 dashboard 一鍵 publish（API 不支援 published 欄位，12/26 实测）。
 2. **B2B sprint $2,500**：cover ✓（public-files CDN 已验证）、rich content ✓（现行 intentional 文案）、price ✓、tags ✓；仅差 onboarding PDF  attachment（dashboard 拖檔，`marketing-assets/b2b-sprint-onboarding-kit.pdf`）。
-3. **LINE 目錄複利**：95/104 銷售中，每日 sweep 追蹤。
+3. **LINE 目錄複利**：95 組銷售中（12/26 盤點：目錄 107 條），每日 sweep 追蹤。
 4. Bundle SKU：低產出槓桿（$7.5–16 × 少量），待素材重建再議，或改「40 PNG 誠實包」低價重定位。

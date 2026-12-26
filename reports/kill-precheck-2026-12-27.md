@@ -41,7 +41,7 @@ _12/26 更新：clip 觀看已改为实测值 245（YouTube API），不再是�
 
 ## 數據誠實度備註（解讀前必读）
 
-1. **LINE 銷售是「無法測量」，不等於「0 筆」。** LINE v2 收入 API（revenue_share_history / requested_history）全 404、seller 端點持續 500、v1 payment_request 只回帳號設定 — 這是 LINE 端 API 缺口（W51 週報已記錄），重登也修不好。最后一次 LIVE 讀值是 11/30 13:34：trailing30d 723 JPY ≈ NT$149.46，但该窗口主要在 launch（11/29）之前。11/29–12/27 窗口內的 LINE 成交无任何 API 证据；帳冊 104 組的 sales_count 全為 0。唯一可靠路徑是用戶登入 LINE Creator 後台「收入」頁截圖/匯出。
+1. **LINE 銷售是「無法測量」，不等於「0 筆」。** LINE v2 收入 API（revenue_share_history / requested_history）全 404、seller 端點持續 500、v1 payment_request 只回帳號設定 — 這是 LINE 端 API 缺口（W51 週報已記錄），重登也修不好。最后一次 LIVE 讀值是 11/30 13:34：trailing30d 723 JPY ≈ NT$149.46，但该窗口主要在 launch（11/29）之前。11/29–12/27 窗口內的 LINE 成交无任何 API 证据；帳冊 line_sticker_sets 的 per-set sales_count 全為 0。唯一可靠路徑是用戶登入 LINE Creator 後台「收入」頁截圖/匯出。
 2. **Clip 觀看現在是實數（YouTube 側 245），TikTok 側仍未知。** 即使把 TikTok 全算進來，要規避 AND 邏輯的觸發，用戶需額外回報 ≥4,755 TikTok views。以 AI 007 的受眾规模（~20 views/clip）與 D1 queue 从未在 YouTube 跑過的事實，2 週內達到 5k 的期望值很低（需 ~340 views/day，是當前速率的 ~17 倍）。
 3. **「KILL」依 playbook §三 原意是「重審渠道、轉重 B2B」**，不是立即關燈；12/04 預檢 already 觸發過 EARLY RE-EVAL，渠道重審已在進行中。
 4. **自動化限制（影响選項 b 的成本）**：所有 YouTube token 只有 youtube.readonly + yt-analytics.readonly（无 upload scope），TikTok 无 credentials — clip posting 无法从 host 自動执行，選項 (b) 的 posting 是用戶手動工（queue 已 copy-paste 就緒）。
@@ -50,7 +50,7 @@ _12/26 更新：clip 觀看已改为实测值 245（YouTube API），不再是�
 
 - [x] B2B CNY 提案：12/12 硬期限過 → 5 prospects（Digital Origin、Sky Digital、DogCat Star、MroBoss、12CM）全數 no_reply_cny_closed；reschedule 至 2027/02 開工包 slot（schedule-3b53955c，2027-02-15 active）
 - [x] B2B 修復包完成：2 個 B2B SKU 的 cover/PDF/rich content/tags 全部 pre-generated（marketing-assets/b2b-service-listing-copy.md + covers/）— **剩 Gumroad dashboard 註冊 ~30 min（用戶側）**
-- [x] 目錄擴張：68 組（11/30）→ 104 組（12/26 sweep），95 組 on sale
+- [x] 目錄擴張：68 組（11/30）→ 107 組（12/26 sweep，含 5 編輯中），95 組 on sale
 - [x] CNY-2027 包 production 中：statics 已建成、procedural APNG zip 已驗證（26 entries / 6 APNG / CRC OK）、12/31 提交（spec §6 窗口；Stage 2 QC 窗口 12/28–30）
 - [x] Clip 觀看數據缺口：12/26 已用 YouTube API 實測（245）；D1 queue 从未執行是根因，不是「用戶未回報」
 - [ ] Clip 產線：queue 存在但从未跑 → 見選項 (b) 的重新計價
@@ -61,7 +61,7 @@ _12/26 更新：clip 觀看已改为实测值 245（YouTube API），不再是�
 |---|---|---|
 | **(a) B2B 轉向執行**（playbook 預設方向） | 用戶完成 2 個 B2B SKU + 3 個 Gumroad SKU 註冊（~1h）；開工包 2027/02 照排程；B2B outreach 以開工包為新鉤子重啟 | 低；但 B2B 首筆成交历史上需數週至數月 |
 | **(b) 延長 2 週 + clip 衝刺** | 用戶手動 post 24-clip queue（copy-paste 就緒，無法自動化 — 無 upload scope/TikTok creds）；1/10 重檢 | 中；用戶每日時間成本；**誠實期望值低**：需 +4,755 views/14 天（當前速率 ~17x），除非病毒式傳播或加付費推廣，否則 5k 門檻大概率仍不達 |
-| **(c) Kill/restart** | 停止 clip-driven LINE growth 投入；104 組目錄被動續收；資源全集中 B2B + Gumroad | 中；認列 LINE clip 漏斗失敗 — **12/26 實測讓此選項的事實基礎更堅實**（產線从未真正跑過） |
+| **(c) Kill/restart** | 停止 clip-driven LINE growth 投入；目錄（107 組、95 組銷售中）被動續收；資源全集中 B2B + Gumroad | 中；認列 LINE clip 漏斗失敗 — **12/26 實測讓此選項的事實基礎更堅實**（產線从未真正跑過） |
 
 **Agent 建議（12/26 實測後更新）：(a) 為主 + (b) 降規為「低期望實驗」。**
 - (a) 是 no-regret：B2B 線任何情況下都要補完，且實測數據顯示 clip 漏斗在當前資源下不會自己好轉。
