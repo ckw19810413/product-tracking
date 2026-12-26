@@ -1,52 +1,75 @@
 # Kill-Criterion Pre-Check — 2026-12-27
 
-**Verdict:** **KILL** — KILL 觸發：4 週銷售 <10 筆 且 clip 觀看 <5k → 重審渠道，轉重 B2B
+**Verdict:** **KILL（觸發）** — 4 週銷售 <10 筆 且 clip 觀看 <5k → 重審渠道，轉重 B2B
+_12/26 更新：clip 觀看已改为实测值 245（YouTube API），不再是「未回報記 0」。觸發結論不變，但現在是實數。_
 
 - Check date: 2026-12-27（launch Day-1 = 2026-11-29，第 29 天）
 - Full kill check date (Day-28): 2026-12-27
 - Kill criterion: 4 週銷售 <10 筆 **且** clip 觀看 <5,000 → 重審渠道、轉重 B2B
 - Pre-check trigger (12/04): 累計 clip 觀看 <5,000 → 提前復評（12/07 已發 EARLY RE-EVAL，見 reports/kill-precheck-2026-12-07.md）
-- 本報告 12/25 12:45+08 預製（scripts/kill-precheck.py --date 2026-12-27，exit 1）；12/27 當日如有新數據重跑即可更新
+- 本報告 12/25 12:45+08 預製（exit 1）；**12/26 09:4x 以 YouTube API 實測數據重跑（exit 1，TRIGGERED）**
 
 ## Data table
 
 | 指標 | 數值 | 來源 |
 |---|---|---|
-| 累計 clip 觀看 | 0 as of 2026-12-15 | data/clip-views.json |
+| 累計 clip 觀看 | **245**（實測，as of 2026-12-26） | data/clip-views.json（YouTube Data API，4 個频道全 scanned） |
+| ├ YouTube Shorts | 245（7 支貼圖promo片段 @ AI 007 频道） | 見下方實測明細 |
+| └ TikTok | **無法測量**（host 無 TikTok credentials） | 若用戶曾手動 post D1 queue 至 TikTok，回報數字可改判 |
 | Gumroad 銷售 | 0 筆 / $0.00（as of 12/21） | data/gumroad-data.json |
 | LINE 銷售 | 無法測量（API 缺口，非 session 問題） | data/line-earnings.json（status: ok） |
 | 總銷售 | 0 筆（帳冊可測部分） | 加總 |
 | 距 4 週全檢 | 28 / 28 天 | launch 11/29 |
 
+## 12/26 YouTube 實測明細（agent-measured，refreshed analytics tokens）
+
+4 個频道（slashman413=KWC Life VLog / kwc1933=KWC News / ai_gaowan=AI 007 / gentle_soul=Gentle Soul）
+自 11/29 以來的全部 uploads 已扫描。**貼圖相關片段只有 7 支，全部在 AI 007（6 訂閱、AI 內容受眾）：**
+
+| 日期 | 片段 | views |
+|---|---|---|
+| 12/23 | 北極熊秀秀 拜託拜託 / 摸摸頭抱抱 / 職場禮貌三連發 / 早安晚安 / 抱歉晚回救場（5 支） | 110 |
+| 12/10 | 別再回「辛苦了」！無尾熊拍拍秒回 | 124 |
+| 12/01 | 朋友說好累？無尾熊拍拍秒療癒 | 11 |
+| **合計** | **7 支** | **245** |
+
+**关键发现：D1 排程（clip-posting-queue.md 的 24 支喜氣拜年 clips，11/29–12/04 雙發 TikTok+Shorts）从未 post 到 YouTube** — 任何频道都无标题匹配。即：kill criterion 的「clip 產線」實際只跑过 7 支 ad-hoc 片段（3 週、245 views），排程引擎从未启动。
+
 ## 數據誠實度備註（解讀前必读）
 
-1. **LINE 銷售是「無法測量」，不等於「0 筆」。** LINE v2 收入 API（revenue_share_history / requested_history）全 404、seller 端點持續 500、v1 payment_request 只回帳號設定 — 這是 LINE 端 API 缺口（W51 週報已記錄），重登也修不好。最后一次 LIVE 讀值是 11/30 13:34（data/line-revenue-snapshot-2026-11-30.json）：trailing30d 723 JPY ≈ NT$149.46，但该窗口主要在 launch（11/29）之前。11/29–12/27 窗口內的 LINE 成交无任何 API 证据；帳冊 103 組的 sales_count 全為 0（新上架組尚无成交纪录）。
-2. **Clip 觀看是判决的关键输入。** 用户自 12/15 起未再回報 TikTok/Shorts 累計觀看；目前記 0。**若累計觀看 ≥5,000，依 killing criterion 的 AND 邏輯，本條不觸發**（銷售 <10 但觀看 ≥5k → NOT TRIGGERED）。12/27 前回報實際數字即可改變結論。
+1. **LINE 銷售是「無法測量」，不等於「0 筆」。** LINE v2 收入 API（revenue_share_history / requested_history）全 404、seller 端點持續 500、v1 payment_request 只回帳號設定 — 這是 LINE 端 API 缺口（W51 週報已記錄），重登也修不好。最后一次 LIVE 讀值是 11/30 13:34：trailing30d 723 JPY ≈ NT$149.46，但该窗口主要在 launch（11/29）之前。11/29–12/27 窗口內的 LINE 成交无任何 API 证据；帳冊 104 組的 sales_count 全為 0。唯一可靠路徑是用戶登入 LINE Creator 後台「收入」頁截圖/匯出。
+2. **Clip 觀看現在是實數（YouTube 側 245），TikTok 側仍未知。** 即使把 TikTok 全算進來，要規避 AND 邏輯的觸發，用戶需額外回報 ≥4,755 TikTok views。以 AI 007 的受眾规模（~20 views/clip）與 D1 queue 从未在 YouTube 跑過的事實，2 週內達到 5k 的期望值很低（需 ~340 views/day，是當前速率的 ~17 倍）。
 3. **「KILL」依 playbook §三 原意是「重審渠道、轉重 B2B」**，不是立即關燈；12/04 預檢 already 觸發過 EARLY RE-EVAL，渠道重審已在進行中。
+4. **自動化限制（影响選項 b 的成本）**：所有 YouTube token 只有 youtube.readonly + yt-analytics.readonly（无 upload scope），TikTok 无 credentials — clip posting 无法从 host 自動执行，選項 (b) 的 posting 是用戶手動工（queue 已 copy-paste 就緒）。
 
 ## 12/04 提前觸發後已完成的事
 
 - [x] B2B CNY 提案：12/12 硬期限過 → 5 prospects（Digital Origin、Sky Digital、DogCat Star、MroBoss、12CM）全數 no_reply_cny_closed；reschedule 至 2027/02 開工包 slot（schedule-3b53955c，2027-02-15 active）
 - [x] B2B 修復包完成：2 個 B2B SKU 的 cover/PDF/rich content/tags 全部 pre-generated（marketing-assets/b2b-service-listing-copy.md + covers/）— **剩 Gumroad dashboard 註冊 ~30 min（用戶側）**
-- [x] 目錄擴張：68 組（11/30）→ 103 組（12/25 sweep），93 組 on sale
-- [x] CNY-2027 包 production 中：statics 已建成、APNG 12/25 升級 H3 品質、12/31 提交（spec §6 窗口）
-- [ ] Clip 產線：clip-posting-queue.md 存在但無觀看數據回報 — 這是本判决最大的數據缺口
+- [x] 目錄擴張：68 組（11/30）→ 104 組（12/26 sweep），95 組 on sale
+- [x] CNY-2027 包 production 中：statics 已建成、procedural APNG zip 已驗證（26 entries / 6 APNG / CRC OK）、12/31 提交（spec §6 窗口；Stage 2 QC 窗口 12/28–30）
+- [x] Clip 觀看數據缺口：12/26 已用 YouTube API 實測（245）；D1 queue 从未執行是根因，不是「用戶未回報」
+- [ ] Clip 產線：queue 存在但从未跑 → 見選項 (b) 的重新計價
 
 ## Options（12/27 用戶決定）
 
 | 選項 | 內容 | 成本/風險 |
 |---|---|---|
 | **(a) B2B 轉向執行**（playbook 預設方向） | 用戶完成 2 個 B2B SKU + 3 個 Gumroad SKU 註冊（~1h）；開工包 2027/02 照排程；B2B outreach 以開工包為新鉤子重啟 | 低；但 B2B 首筆成交历史上需數週至數月 |
-| **(b) 延長 2 週 + clip 衝刺** | 用户回報實際 TikTok/Shorts 數字；clip 產線集中posting 2 週（queue 已備）；1/10 重檢。若觀看 ≥5k → criterion 不觸發 | 低；給 clip 線最后一次公平機會 |
-| **(c) Kill/restart** | 停止 clip-driven LINE growth 投入；103 組目錄被動續收；資源全集中 B2B + Gumroad | 中；認列 LINE clip 漏斗失敗 |
+| **(b) 延長 2 週 + clip 衝刺** | 用戶手動 post 24-clip queue（copy-paste 就緒，無法自動化 — 無 upload scope/TikTok creds）；1/10 重檢 | 中；用戶每日時間成本；**誠實期望值低**：需 +4,755 views/14 天（當前速率 ~17x），除非病毒式傳播或加付費推廣，否則 5k 門檻大概率仍不達 |
+| **(c) Kill/restart** | 停止 clip-driven LINE growth 投入；104 組目錄被動續收；資源全集中 B2B + Gumroad | 中；認列 LINE clip 漏斗失敗 — **12/26 實測讓此選項的事實基礎更堅實**（產線从未真正跑過） |
 
-**Agent 建議：(a)+(b) 混合** — B2B SKU 註冊（用戶 1h）先做（這是 no-regret：B2B 線任何情況下都要補完）；同時給 clip 線 2 週延長並請用户回報觀看數字；CNY-2027（12/31 提交）與開工包（2027/02）日曆不動。No destructive action without explicit user decision.
+**Agent 建議（12/26 實測後更新）：(a) 為主 + (b) 降規為「低期望實驗」。**
+- (a) 是 no-regret：B2B 線任何情況下都要補完，且實測數據顯示 clip 漏斗在當前資源下不會自己好轉。
+- (b) 若用戶仍想給 clip 線機會：只 post queue 中与 CNY-2027 上架窗口重合的部分（12/28–31），把 YouTube 侧当免费实验，**不设 5k 門檻作为继续条件**；或考虑小额付费推广（预算用户定）。
+- CNY-2027（12/31 提交）與開工包（2027/02）日曆不動。No destructive action without explicit user decision.
 
 ## Next actions
 
-- [ ] 用户：12/27 前回報 TikTok/Shorts 累計觀看（若 ≥5k → 改判 NOT TRIGGERED）；並選 (a)/(b)/(c) 或混合
-- [ ] 用户：Gumroad dashboard 註冊 2 個 B2B SKU（fix kit 已全備，~15 min/項）+ 3 個 sticker SKU
-- [ ] 12/27 當日重跑 `python3 scripts/kill-precheck.py --date 2026-12-27`（如有新 clip-views 數據先寫入 data/clip-views.json）
-- [ ] LINE 收入能見度：唯一可靠路徑是用戶登入 LINE Creator 後台「收入」頁截圖/匯出（v2 API 缺口非 auth 問題，重登无效）
+- [ ] 用户：12/27 選 (a)/(b)/(c) 或混合；若曾手動 post D1 clips 至 TikTok，回報累計觀看（≥4,755 → 改判 NOT TRIGGERED）
+- [ ] 用户：Gumroad dashboard 註冊 2 個 B2B SKU（fix kit 已全備，~15 min/項）+ Custom LINE Sticker Set service publish（1-click，/l/olhar 已完整但未published）+ B2B sprint PDF attach（~2 min）
+- [ ] 用户：LINE Creator 後台「收入」頁截圖/匯出（LINE 收入能見度的唯一可靠路徑；v2 API 缺口非 auth 問題，重登无效）
+- [ ] 12/27 當日如有新數據重跑 `python3 scripts/kill-precheck.py --date 2026-12-27`（clip-views 已於 12/26 更新為實測 245）
+- [ ] CNY-2027 Stage 2 QC（12/28–30 窗口；procedural zip 已驗證）→ Stage 3 提交 12/31 HARD（cookie 需先重登，file 已 ~3 天）
 
 Built by @slashman413 · [Kofi](https://ko-fi.com/ytstories0413)
