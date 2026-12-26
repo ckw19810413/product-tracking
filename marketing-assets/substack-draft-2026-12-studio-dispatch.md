@@ -4,7 +4,7 @@
 > Voice reference: "Christmas Eve Dispatch" (682w) / "Christmas Night Dispatch" (715w) / STUDIO50 promo (79w)
 > Post as: newsletter, audience: everyone. Suggested title below.
 > NOTE: agent-drafted; user edits before sending. No sales numbers, catalog counts only (B2B IP hygiene).
-> LINK CHECK before posting: confirm https://slashmaster6.gumroad.com/l/b2b-ai-implementation resolves — registration is a pending user-side action (send kit, ~15 min).
+> LINK CHECK done 12/26: https://slashmaster6.gumroad.com/l/b2b-ai-implementation and -deposit both resolve (HTTP 200, published). Remaining dashboard polish (optional before posting): PDF attach + rich-content paste per `b2b-gumroad-page-copy.md`.
 
 ---
 

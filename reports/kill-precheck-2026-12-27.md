@@ -49,7 +49,7 @@ _12/26 更新：clip 觀看已改為實測值 245（YouTube API），不再是�
 ## 12/04 提前觸發後已完成的事
 
 - [x] B2B CNY 提案：12/12 硬期限過 → 5 prospects（Digital Origin、Sky Digital、DogCat Star、MroBoss、12CM）全數 no_reply_cny_closed；reschedule 至 2027/02 開工包 slot（schedule-3b53955c，2027-02-15 active）
-- [x] B2B 修復包完成：2 個 B2B SKU 的 cover/PDF/rich content/tags 全部 pre-generated（marketing-assets/b2b-service-listing-copy.md + covers/）— **剩 Gumroad dashboard 註冊 ~30 min（用戶側）**
+- [x] B2B 修復包完成：2 個 B2B SKU 的 cover/PDF/rich content/tags 全部 pre-generated（marketing-assets/b2b-service-listing-copy.md + covers/）— **B2B 兩產品已上架（live 12/26 probe：published、URL 200）；剩 dashboard PDF attach＋rich content 貼上 ~5 min（用戶側）**
 - [x] 目錄擴張：68 組（11/30）→ 107 組（12/26 sweep，含 5 編輯中），95 組 on sale
 - [x] CNY-2027 包 production 中：statics 已建成、procedural APNG zip 已驗證（26 entries / 6 APNG / CRC OK）、12/31 提交（spec §6 窗口；Stage 2 QC 窗口 12/28–30）
 - [x] Clip 觀看數據缺口：12/26 已用 YouTube API 實測（245）；D1 queue 從未執行是根因，不是「用戶未回報」
@@ -59,7 +59,7 @@ _12/26 更新：clip 觀看已改為實測值 245（YouTube API），不再是�
 
 | 選項 | 內容 | 成本/風險 |
 |---|---|---|
-| **(a) B2B 轉向執行**（playbook 預設方向） | 用戶完成 2 個 B2B SKU + 3 個 Gumroad SKU 註冊（~1h）；開工包 2027/02 照排程；B2B outreach 以開工包為新鉤子重啟 | 低；但 B2B 首筆成交歷史上需數週至數月 |
+| **(a) B2B 轉向執行**（playbook 預設方向） | 用戶完成 3 個 Gumroad 草稿 publishing＋B2B 頁面上鏈（PDF attach＋rich content，~20 min；B2B 兩產品已上架）；開工包 2027/02 照排程；B2B outreach 以開工包為新鉤子重啟 | 低；但 B2B 首筆成交歷史上需數週至數月 |
 | **(b) 延長 2 週 + clip 衝刺** | 用戶手動 post 24-clip queue（copy-paste 就緒，無法自動化 — 無 upload scope/TikTok creds）；1/10 重檢 | 中；用戶每日時間成本；**誠實期望值低**：需 +4,755 views/14 天（當前速率 ~17x），除非病毒式傳播或加付費推廣，否則 5k 門檻大概率仍不達 |
 | **(c) Kill/restart** | 停止 clip-driven LINE growth 投入；目錄（107 組、95 組銷售中）被動續收；資源全集中 B2B + Gumroad | 中；認列 LINE clip 漏斗失敗 — **12/26 實測讓此選項的事實基礎更堅實**（產線從未真正跑過） |
 
@@ -71,7 +71,7 @@ _12/26 更新：clip 觀看已改為實測值 245（YouTube API），不再是�
 ## Next actions
 
 - [ ] 用戶：12/27 選 (a)/(b)/(c) 或混合；若曾手動 post D1 clips 至 TikTok，回報累計觀看（≥4,755 → 改判 NOT TRIGGERED）
-- [ ] 用戶：Gumroad dashboard 註冊 2 個 B2B SKU（fix kit 已全備，~15 min/項）+ Custom LINE Sticker Set service publish（1-click，/l/olhar 已完整但未published）+ B2B sprint PDF attach（~2 min）
+- [ ] 用戶：Gumroad dashboard 貼 B2B rich content＋附 scope PDF（`b2b-gumroad-page-copy.md`；兩產品已上架 live 12/26 驗證 URL 200）+ 3 個草稿 publishing；Custom LINE Sticker Set 已上架（live probe published=True）
 - [ ] 用戶：LINE Creator 後台「收入」頁截圖/匯出（LINE 收入能見度的唯一可靠路徑；v2 API 缺口非 auth 問題，重登無效）
 - [ ] 12/27 當日如有新數據重跑 `python3 scripts/kill-precheck.py --date 2026-12-27`（clip-views 已於 12/26 更新為實測 245）
 - [ ] CNY-2027 Stage 2 QC（12/28–30 窗口；procedural zip 已驗證）→ Stage 3 提交 12/31 HARD（cookie 需先重登，file 已 ~3 天）
