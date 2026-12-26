@@ -10,6 +10,11 @@ Inputs (all under product-tracking/):
   data/line-earnings.json— probe state; usable LINE sales only when status == "live"
 
 Outputs: reports/kill-precheck-<YYYY-MM-DD>.md (verdict + data table + next actions)
+
+SAFETY: refuses to overwrite an existing output file unless --force is passed.
+reports/kill-precheck-2026-12-27.md carries hand-merged sections (measured LINE
+share, options table, decision-card cross-refs) that the template would destroy;
+regenerate that date only after re-merge, or pass --force deliberately.
 Exit codes: 0 = not triggered, 1 = early re-eval / kill triggered, 2 = inconclusive (missing data).
 
 Usage: python3 scripts/kill-precheck.py [--date YYYY-MM-DD]   (default: today, Asia/Taipei)
@@ -30,6 +35,8 @@ def main():
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=None, help="check date YYYY-MM-DD (default: today)")
+    ap.add_argument("--force", action="store_true",
+                    help="overwrite an existing report file (default: refuse; briefs may carry hand-merged content)")
     a = ap.parse_args()
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8)))
     check_date = datetime.date.fromisoformat(a.date) if a.date else now.date()
@@ -111,6 +118,10 @@ def main():
     report += "\n".join(actions) + "\n\nBuilt by @slashman413 · [Kofi](https://ko-fi.com/ytstories0413)\n"
 
     out = ROOT / "reports" / f"kill-precheck-{check_date.isoformat()}.md"
+    if out.exists() and not a.force:
+        print(f"REFUSING to overwrite existing {out.name}: hand-merged content risk. "
+              f"Re-merge rich sections first, or re-run with --force deliberately.", file=sys.stderr)
+        sys.exit(2)
     out.write_text(report)
     print(f"{verdict}: {out} (exit {code})")
     sys.exit(code)
