@@ -16,7 +16,7 @@
 ##  Docs（user-facing adversarial passes）
 - Kill card + brief：figure corrections（Gumroad counts rounds 75/88/89/90）、script clean（rounds 80–81）、tables consistent、append-start reconciled with timeline（round 86）
 - January timeline：weekly cadence row fixed（Mondays 04/11/18/25，round 83，commit 2782d58）
-- Send kit：页面→頁面 + scope-PDF page count（round 84，commit a279580）
+- Send kit：simplified-glyph slip fixed + scope-PDF page count corrected（round 84，commit a279580）
 - Prospect list：figures + gates consistent（round 85）
 - Substack draft：friend-add phrasing + link caveat（round 87，commit 373da5b）；caveat corrected round 88（9100a5a）
 - Runbook：W53 append start reconciled（round 86，commit 0474ab1）
