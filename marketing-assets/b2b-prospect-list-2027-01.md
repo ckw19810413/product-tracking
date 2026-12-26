@@ -57,3 +57,33 @@ brand that already sells stickers kills the commission pitch regardless.
 **Jan 4 session plan**: run gate (2) in a browser session or ask the user to spot-check the
 5 end-client names in the LINE app store search (5 minutes); gates (1)+(3) via brand-site
 fetches in the same session. Do not send to any name failing gate (2).
+
+## First-touch drafts (drafted 2026-12-26 round 14 — SEND ONLY AFTER GATES PASS)
+
+Same rules as restart queue: IP hygiene（catalog counts + sweep date only, never sales numbers）,
+store link `https://store.line.me/stickershop/author/6564520`, 30-min briefing + free concept
+sketch close. Route per table above.
+
+### 喜鴻旅行社（節慶檔期委託）
+你好，看到貴司週年慶以 LAP 加好友廣告＋OA 分眾行銷的檔期操作 — 補一個內容側缺口：LINE 貼圖的
+節慶檔期素材（春節／週年慶／暑假情境包）是好友分眾裡低成本低頻寬的高频回訪入口；我們做 24 張
+包（含 APNG 動畫），2–3 週產能＋LINE 審查，可接下一檔期。作品：
+https://store.line.me/stickershop/author/6564520（104 組已提交、95 組銷售中，12/26 盤點；CNY 2027
+包 participating 羊年賀歲特輯）。約 30 分鐘線上簡報？免費先幫貴司品牌角色出一張概念草圖。
+
+### 鵬福有限公司／大鵬灣（區域 IP 聯名）
+你好，看到大鵬灣觀光業者以 OA Plus 票券助手＋LAP 的案例 — 從區域 IP 角度：大鵬灣地景／活動角色
+貼圖包（在地聯名）可作加好友免費下載入口＋票券情境的回訪內容；我們做 24 張包（含 APNG），
+2–3 週產能＋LINE 審查。作品：https://store.line.me/stickershop/author/6564520（104 組已提交、
+95 組銷售中，12/26 盤點）。約 30 分鐘線上簡報？免費先幫大鵬灣出一張概念草圖。
+
+### 奇步應用有限公司／彰化旅行+（區域 IP 聯名）
+你好，看到彰化旅行+ 布丁地圖連結在地產業的案例 — 區域 IP 聯名角度：彰化／布丁主題的區域角色貼圖包，
+ participating 店家可作加好友鉤子與回訪內容；聯名模式（分潤／委託產）可談；我們做 24 張包（含
+ APNG 動畫），2–3 週產能＋LINE 審查。作品：https://store.line.me/stickershop/author/6564520
+（104 組已提交、95 組銷售中，12/26 盤點）。約 30 分鐘線上簡報？免費先幫彰化出一張概念草圖。
+
+### 未起草（刻意）
+- 夏帕義大利麵：僅經 12CM 生態轉介路徑，12CM no_reply → 無起草價值。
+- Cancell：low_fit，僅當會員經營需求明確時另起文案。
+- 經銷通道（GodAds/EFUN）：白標／轉介分潤文案另稿，優先序低。
