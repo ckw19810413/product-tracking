@@ -12,6 +12,8 @@ on 401/403/login-HTML the session is expired — report and ask for re-login at
 http://localhost:6868/line-login.html; never print cookie values.
 """
 
+import json, re, urllib.request, urllib.error
+
 cookies = json.load(open('/home/wayne/.priv/line_creators_cookies.json'))
 cookie_str = '; '.join(f"{c['name']}={c['value']}" for c in cookies)
 base = 'https://creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/sticker'
