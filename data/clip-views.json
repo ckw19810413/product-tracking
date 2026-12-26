@@ -27,6 +27,14 @@
       "total": 0,
       "source": "agent-recorded",
       "note": "No new clip-view report from user on 12/15. TikTok/Shorts views remain unreported; cumulative still 0. LINE: no NEW sticker sets since 12/13 sweep; 49513803 (Capybara Vol.2) rejected by LINE, 50130331 (Lamb Miemie: Year of the Goat) newly submitted and in review. LINE revenue API still has no revenue figures (v1 returns account info only, v2 payment endpoints 404/500)."
+    },
+    {
+      "date": "2026-12-26",
+      "tiktok_total": null,
+      "shorts_total": 245,
+      "total": 245,
+      "source": "agent-measured-youtube-api",
+      "note": "Measured 2026-12-26 via YouTube Data API (refreshed analytics tokens, all 4 channels scanned). 7 sticker-promo clips on channel AI 007 (UCADDoyvSb2xji8Boo9sUSZw): 5x Polar Bear Shoushou 12/23 (110 views) + 2x koala PatPat 12/01+12/10 (135 views) = 245 total. D1 xiuxiu_newyear 24-clip queue (clip-posting-queue.md) NEVER posted to YouTube (no title matches on any channel since 11/29). TikTok component UNKNOWN - no TikTok credentials on host; if user posted D1 clips to TikTok manually, report numbers to revise. Upload tokens are youtube.readonly-only (no upload scope), so automated posting not possible from here."
     }
   ]
 }
