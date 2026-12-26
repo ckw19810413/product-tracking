@@ -45,3 +45,24 @@ a zero-revenue asset by construction; it is an unmeasured one.
 Dead ends recorded 12/26 (rounds 11–12): DDG html search (CAPTCHA), LINE STORE web search route
 (400, app-only), GitHub repo traffic as Pages proxy (endpoint excludes Pages). Do not retry
 without new information.
+## Hermes 7-line portfolio status (measured 2026-12-26, round 13)
+
+hermes-make-money README (July-era strategy, $500/day target) lists 7 revenue lines. Verified
+state 12/26 — all pages LIVE, all crons DORMANT, booked $0 since July (hermes-pro snapshot):
+
+| Line | Repo | Pages | Last commit | Last workflow run | Verdict |
+|---|---|---|---|---|---|
+| ShortsGen Pro SaaS | hermes-shortsgen | slashmantools.us/hermes-shortsgen/ 200 | 2026-08-06 | 2026-08-06 success | dormant |
+| SEO farm (AdSense/aff) | hermes-seo-farm | …/hermes-seo-farm/ 200 | 2026-07-09 | 2026-07-08 success | dormant |
+| Lead magnet | hermes-lead-magnet | …/hermes-lead-magnet/ 200 | 2026-07-13 | — | dormant |
+| Content recycle | hermes-content-recycle | …/hermes-content-recycle/ 200 | 2026-07-16 | — | dormant |
+| Deal finder (affiliate) | hermes-deal-finder | no Pages | 2026-07-21 | — | dormant |
+| Pixabay shorts bot | pixabay-shorts-bot | no Pages | 2026-08-02 | 2026-10-05 success | dormant |
+| Dashboard | hermes-pro | stale scaffold (July) | — | — | reporting-only |
+
+**Revival decision is gated behind the 12/27 kill-day verdict** (option b clip sprint touches
+the same YouTube/Shorts channel; option c kill would void revival). If user chooses (b) or
+"continue", revival candidates ranked by expected value: (1) pixabay-shorts-bot (proven cron
+success Oct 5, affiliate links in descriptions), (2) hermes-seo-farm (feeds AdSense fleet).
+Revival = re-enable cron workflows + review first-run output before public publishing; not
+done pre-decision because it publishes to public properties autonomously.
