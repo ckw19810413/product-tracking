@@ -66,3 +66,15 @@ the same YouTube/Shorts channel; option c kill would void revival). If user choo
 success Oct 5, affiliate links in descriptions), (2) hermes-seo-farm (feeds AdSense fleet).
 Revival = re-enable cron workflows + review first-run output before public publishing; not
 done pre-decision because it publishes to public properties autonomously.
+
+## Outbound link integrity (probed 2026-12-26, round 15)
+
+URLs embedded in every outbound asset (restart bodies, first-touch drafts, capability sheet):
+- `store.line.me/stickershop/author/6564520` → 200 ✓
+- `slashmaster6.gumroad.com/l/b2b-ai-implementation` → 200 ✓ (JS-rendered; no server-side title)
+- `slashmaster6.gumroad.com/l/olhar` → 200 shell but page payload contains draft markers ×4 →
+  still DRAFT; correctly NOT linked in outbound assets (re-verify at publish time).
+- `ko-fi.com/ytstories0413` → **403 even with browser UA** (Cloudflare bot-block or private/
+  unlisted shop). Pre-existing fleet footer convention link, not introduced by our assets.
+  **User check (non-blocking)**: open the Ko-fi shop in a real browser; if dead/private, fix or
+  drop the footer line fleet-wide before January sends reference it.
