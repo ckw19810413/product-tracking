@@ -1,4 +1,6 @@
 # B2B 春節案 12/06 追一輪（send-ready）
+> **⚠ 歷史文件（12/26 標記）**：12/06 chase 輪紀錄；數值為 12/22 前快照。未來跟進話術見 [`b2b-kaigong-restart-queue.md`](./b2b-kaigong-restart-queue.md) 发送後 SOP。
+
 
 > 用途：首發 5 封（[b2b-outreach-queue.md](./b2b-outreach-queue.md) #1–5）發出後若未回覆，12/06 排程觸發時**同一 case / 同一 thread 回貼一輪**，不新開 case。
 > 發送規則：每家的追訊 = 該家原訊息（queue #1–5 或 [b2b-cny-proposal.md](./b2b-cny-proposal.md) §3.1–3.4 對應版）**不動**，在下方「追加行」選一句貼在訊息最上方或最下方。LINE OA 客服直接回同一對話窗；Email 用回覆同一 thread（Re: 原主旨）。

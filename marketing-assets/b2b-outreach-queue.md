@@ -1,4 +1,6 @@
 # B2B 外聯發射隊列（send-ready queue）— 2026-11-29
+> **⚠ 歷史文件（12/26 標記）**：本隊列為 12/22 發送輪的紀錄（數值為 12/22 sweep 現值 98/91，訊息已發出）。_future sends_ 一律改用 [`b2b-kaigong-restart-queue.md`](./b2b-kaigong-restart-queue.md)（102/95 IP 衛生＋1 月新名單）。
+
 
 > 用途：把 [b2b-prospect-list.md](./b2b-prospect-list.md) 的「11 個目標搜索法」落成**具名、可直接複製貼上的訊息**，
 > 讓用戶把「找名單 + 寫訊息」壓縮成「複製 → 貼 → 發」。配合 [b2b-sticker-commission-pitch.md](./b2b-sticker-commission-pitch.md) 的模板 §4 使用。
