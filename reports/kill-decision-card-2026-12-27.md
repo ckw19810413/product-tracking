@@ -8,7 +8,7 @@
 | 線 | 實測 | 備註 |
 |---|---|---|
 | LINE 貼圖 | 2026-11 檔期分潤 **JPY 738**（≈NT$152）；12 月檔期 ~01/01–10 結算 | 請款門檻 JPY 1,000 未達；per-set 銷量 LINE 不開放測量 |
-| Gumroad | **$0**（22 上架 / 3 草稿） | 草稿 publishing 是用戶動作 |
+| Gumroad | **$0**（live 12/26：21 上架 / 3 草稿；ledger 清單為子集） | 草稿 publishing 是用戶動作 |
 | B2B | **0 closes**（5 家 no_reply 待 1 月重啟訊） | send window 01/05–15；send kit 已全 drafted |
 | Clip/Shorts | **245 views**（kill 門檻 5,000） | TikTok 無 credentials；D1 24-clip queue 從未 post |
 
