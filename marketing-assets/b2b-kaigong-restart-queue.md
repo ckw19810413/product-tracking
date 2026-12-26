@@ -69,7 +69,7 @@
 
 - [ ] 確認發送日在 2027-01-05～01-15 窗口內（產線＋审核 Lead time）
 - [ ] 同 thread 規則（OA 回同一對話窗／Email Re: 原主旨）
-- [ ] 數值為發送當日最新 sweep 值（重跑 `python3 /tmp/line_sweep2.py` 或看週報；勿直接用本文件的 12/26 值超過兩週）
+- [ ] 數值為發送當日最新 sweep 值（重跑 `python3 scripts/line-sweep-api.py` 或看週報；勿直接用本文件的 12/26 值超過兩週）
 - [ ] 不引用銷量（IP 衛生）
 - [ ] 回覆 → proposal §4 SOP；1 月未回覆 → `no_reply_kaigong_closed` + 轉新落點搜索
 
