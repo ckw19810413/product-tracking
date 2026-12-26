@@ -20,6 +20,7 @@
 | B2B | 0 closes（5 家 no_reply 待 1 月重啟訊；7 新 leads 待驗證） | `marketing-assets/b2b-*` |
 | Clips | 245 views（kill 門檻 5,000；D1 queue 從未 post） | `reports/kill-precheck-2026-12-27.md` |
 | Fleet AdSense | 143 工具頁已接 AdSense；流量未測（dashboard＝用戶） | `research/fleet-traffic-inventory.md` |
+| LINE emoji | 2 套：1 上架（CNY 羊年 1065454）＋1 審查中（1067294）；per-set 銷售 API 無法量測；share 總額拆分未知 | `data/revenue.json` line_emoji_sets |
 
 ## 檢查點（日期＋-owner）
 

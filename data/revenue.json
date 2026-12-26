@@ -1553,5 +1553,25 @@
  "products_meta": {
   "comment": "SPLIT-BRAIN GUARD (added 2026-12-26 round 22): 'products' below = PRE-PUBLICATION pipeline only (6 concepts, status pending is correct). The PUBLISHED Gumroad catalog (22 products, sales/revenue, source of truth) lives in data/gumroad-data.json, refreshed 2026-12-26 (sales_count 0, revenue 0). Do NOT read 'products' statuses as the whole portfolio; cross-check gumroad-data.json for published state.",
   "as_of": "2026-12-26T09:57:00+08:00"
+ },
+ "line_emoji_sets": {
+  "probed_at": "2026-12-26T10:33+08:00",
+  "api": "creator.line.me/my/W92XqLPqBOQfJ2Ro/api/v2/emoji（read-only probe；/emoji/list 為 404）",
+  "total": 2,
+  "items": [
+   {
+    "id": 1065454,
+    "title": "Shoushou Polar Bear Goat New Year Emoji",
+    "status": "ready_for_sale",
+    "type": "static"
+   },
+   {
+    "id": 1067294,
+    "title": "Polar Bear Shoushou Everyday Emoji",
+    "status": "waiting_for_review",
+    "type": "static"
+   }
+  ],
+  "note": "12/26 round 64 新發現之收入面：CNY 羊年 emoji 已上架（早於貼圖 CNY 包 12/31 submit）。per-set 銷售無法經 API 量測（與貼圖同缺口）；revenue_share_history 總額可能含 emoji 銷售、拆分未知。status 變動於 sweep session 手動檢查（sweep prompt 未含 emoji 步驟，不冒然修改）。"
  }
 }
