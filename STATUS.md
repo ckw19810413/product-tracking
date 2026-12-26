@@ -9,8 +9,9 @@
   本旗標此前僅存於 session context（repo 內無記錄）；12/26 round 40 補記於此。輪換後在本行後標記完成日期。
 - LINE cookie 為唯一 auth 來源：`~/.priv/line_creators_cookies.json`；**永不**在 playwright 開 creator.line.me 登入頁；
   401/403/空/登入 HTML → 報 cookie 過期＋請用戶於 `http://localhost:6868/line-login.html` 重登。cookie 值永不打印。
-- **Observation（12/26 round 97，用戶決定）**：login helper（node pid 3483984） listens on **0.0.0.0:6868**（all interfaces），非僅 127.0.0.1。
-  若 host 暴露於 tailnet/LAN 以外網路，建議 rebind 至 127.0.0.1 或加 firewall 規則；helper 為用戶自有服務，agent 未擅動。
+- **Observation（12/26 round 97＋105 暴露範圍實測，用戶決定）**：login helper（node pid 3483984） listens on **0.0.0.0:6868**（all interfaces），非僅 127.0.0.1。
+  實測暴露範圍：LAN（enP7s7 192.168.31.93/24）＋ tailnet（tailscale0）＋ docker bridges；無公開 Internet 暴露（NAT behind 路由器）。
+  建議：rebind 至 127.0.0.1 或加 firewall 規則限 loopback/特定來源；helper 為用戶自有服務，agent 未擅動。
 
 ## 實測現況（12/26）
 
