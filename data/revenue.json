@@ -65,7 +65,7 @@
     }
   },
   "weekly_revenue": [],
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "line_sticker_sets": {
     "line_mochi_shiba_vol1": {
       "name": "麻糬柴犬系列 第一彈 (set 49342233)",
@@ -360,11 +360,11 @@
       "id": 49653803,
       "title": "Polar Bear Xiuxiu New Year Countdown Red",
       "status": "in_review_1",
-      "notes": "pack polar-bear-xiuxiu-nye-20261201-1134 (theme 12, 24 stickers, +5 procedural APNGs 08/09/14/19/23 submitted separately as dynamic product); submitted 2026-12-01 03:42Z, waiting_for_review | sweep 12/19: in_review -> in_review_1; 12/20: in_review_1 x8 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set); 12/21: in_review_1 x9 consecutive sweeps; 12/22: in_review_1 x10 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set)",
+      "notes": "pack polar-bear-xiuxiu-nye-20261201-1134 (theme 12, 24 stickers, +5 procedural APNGs 08/09/14/19/23 submitted separately as dynamic product); submitted 2026-12-01 03:42Z, waiting_for_review | sweep 12/19: in_review -> in_review_1; 12/20: in_review_1 x8 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set); 12/21: in_review_1 x9 consecutive sweeps; 12/22: in_review_1 x10 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set) | 12/26 sweep: in_review_1 x14 consecutive sweeps; recovery upload held (D5 lapsed)",
       "last_promoted_utc": "2026-12-06T01:38:45.552436Z",
       "source": "line-api-sweep-2026-12-06",
       "sticker_type": "static",
-      "last_swept": "2026-12-22"
+      "last_swept": "2026-12-26"
     },
     "49653975": {
       "id": 49653975,
@@ -1418,15 +1418,15 @@
     "50557939": {
       "id": 50557939,
       "title": "Penguin Maji: New Year Survival",
-      "status": "waiting_for_approve",
+      "status": "ready_for_sale",
       "line_set_id": "50557939",
       "channel": "line_creators_tw",
       "fx": "jpy",
       "sales_count": 0,
       "revenue_jpy": 0,
       "sticker_type": "animation",
-      "notes": "12/24 sweep: NEW set, status waiting_for_review | 12/25 sweep: waiting_for_review -> waiting_for_approve (approver review stage)",
-      "last_swept": "2026-12-25"
+      "notes": "12/24 sweep: NEW set, status waiting_for_review | 12/25 sweep: waiting_for_review -> waiting_for_approve (approver review stage) | 12/26 sweep: waiting_for_approve -> ready_for_sale (LIVE)",
+      "last_swept": "2026-12-26"
     },
     "50534832": {
       "id": 50534832,
@@ -1438,21 +1438,21 @@
       "sales_count": 0,
       "revenue_jpy": 0,
       "sticker_type": "animation",
-      "notes": "12/24 sweep: NEW set, status editing; NOTE: same title as 50534803 (Polar Bear Shoushou: Say It Nicely) which is waiting_for_review — possible duplicate submission; watch for rc-5 title conflict on the next pipeline run",
-      "last_swept": "2026-12-24"
+      "notes": "12/24 sweep: NEW set, status editing; NOTE: same title as 50534803 (Polar Bear Shoushou: Say It Nicely) which is waiting_for_review — possible duplicate submission; watch for rc-5 title conflict on the next pipeline run | 12/26 sweep: still editing; sibling 50534803 went LIVE 12/26 (rc-5 duplicate-title resolution: keep one live, this one in edit)",
+      "last_swept": "2026-12-26"
     },
     "50534803": {
       "id": 50534803,
       "title": "Polar Bear Shoushou: Say It Nicely",
-      "status": "waiting_for_approve",
+      "status": "ready_for_sale",
       "line_set_id": "50534803",
       "channel": "line_creators_tw",
       "fx": "jpy",
       "sales_count": 0,
       "revenue_jpy": 0,
       "sticker_type": "animation",
-      "notes": "12/24 sweep: NEW set, status waiting_for_review; NOTE: duplicate title with 50534832 (editing) | 12/25 sweep: waiting_for_review -> waiting_for_approve (approver review stage)",
-      "last_swept": "2026-12-25"
+      "notes": "12/24 sweep: NEW set, status waiting_for_review; NOTE: duplicate title with 50534832 (editing) | 12/25 sweep: waiting_for_review -> waiting_for_approve (approver review stage) | 12/26 sweep: waiting_for_approve -> ready_for_sale (LIVE); duplicate-title sibling 50534832 remains editing (rc-5: one live, one in edit)",
+      "last_swept": "2026-12-26"
     },
     "50606700": {
       "id": 50606700,
@@ -1466,16 +1466,29 @@
       "sticker_type": "animation",
       "notes": "12/25 sweep: NEW set, status waiting_for_review",
       "last_swept": "2026-12-25"
+    },
+    "50649944": {
+      "id": 50649944,
+      "title": "Capybara Lulu: Chill Goat Year",
+      "status": "waiting_for_review",
+      "line_set_id": "50649944",
+      "channel": "line_creators_tw",
+      "fx": "jpy",
+      "sales_count": 0,
+      "revenue_jpy": 0,
+      "sticker_type": "animation",
+      "notes": "2026-12-26 sweep: NEW set, status waiting_for_review",
+      "last_swept": "2026-12-26"
     }
   },
   "line_sticker_sets_meta": {
     "channel": "line_creators_tw",
     "fx": "jpy",
     "payout_note": "LINE Pay creator payout settles in JPY; >JPY 1,000 threshold, ~90-day lag",
-    "as_of": "2026-12-25T12:35:00+08:00",
-    "catalog_note": "total 103 / ready_for_sale 93 / in_review_1 4 / in_review_3 0 / waiting_for_review 1 / waiting_for_approve 2 / rejected 1 / editing 2",
+    "as_of": "2026-12-26T09:08:00+08:00",
+    "catalog_note": "total 104 / ready_for_sale 95 / in_review_1 4 / in_review_3 0 / waiting_for_review 2 / waiting_for_approve 0 / rejected 1 / editing 2",
     "ledger_note": "12/05 ledger backfill: add 49761959 (Mochi Shiba Vol. 3, submitted 12/04 14:16+08) and 49778299 (Capybara Blue Tie Daily, submitted 12/05 00:19+08), both submitted_for_review via local ComfyUI :8188 before legacy container stop; 27->29 sets tracked. 12/05 08:48+08 idx-2 felt-tabby-cat preflight exit 3 root cause: unet/flux1-dev-fp8.safetensors is a 29-byte HF 401 placeholder -> wool_felt_macro temporarily flipped to flux-schnell/8 in styles.json (commit ac4dd94); felt-tabby resubmit in progress via h3 :8189.",
-    "last_updated": "2026-12-25T04:35:00Z"
+    "last_updated": "2026-12-26"
   },
   "line_earnings": {
     "last_probed_at_utc": "2026-12-15T01:40:00Z",
