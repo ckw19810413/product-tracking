@@ -16,7 +16,7 @@
 |---|---|---|
 | LINE 貼圖 | 2026-11 檔期分潤 JPY 738（稅 150；請款門檻 JPY 1,000 未達）；12 月檔期 ~01/01–10 結算 | `data/line-earnings.json`（revenue_share_page probe） |
 | LINE 目錄 | 107 條（95 銷售中／5 編輯中／4 in_review_1／2 waiting／1 rejected） | `scripts/line-sweep-api.py` 每日 09:00 |
-| Gumroad | **live 12/26（page_key 修正探測）：24 unique（21 上架／3 草稿）、sales $0 確認**；ledger 22 names 為子集（缺 2 上架名，12/28 週報自動調和）；「3 草稿 publishing」確認仍為 3 | `data/gumroad-data.json` live_probe_2026-12-26 |
+| Gumroad | **live 12/26（page_key 修正探測）：24 unique（21 上架／3 草稿）、sales $0 確認**；ledger 22 names 為子集（缺 2 草稿名：Custom Sticker Set／AI Dev Stack Bundle；上架集合 21 一致；12/28 週報自動調和）；「3 草稿 publishing」確認仍為 3 | `data/gumroad-data.json` live_probe_2026-12-26 |
 | B2B | 0 closes（5 家 no_reply 待 1 月重啟訊；7 新 leads 待驗證） | `marketing-assets/b2b-*` |
 | Clips | 245 views（kill 門檻 5,000；D1 queue 從未 post） | `reports/kill-precheck-2026-12-27.md` |
 | Fleet AdSense | 143 工具頁已接 AdSense；流量未測（dashboard＝用戶） | `research/fleet-traffic-inventory.md` |

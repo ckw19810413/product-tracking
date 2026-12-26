@@ -284,7 +284,7 @@
   "drafts": 3,
   "sales_rows": 0,
   "revenue_cents": 0,
-  "divergence": "Round-73 first probe undercounted (10 unique) because it paginated with page= which Gumroad ignores; corrected page_key probe = 24 unique (21 published / 3 drafts), 0 sales. Ledger name-set (22) is a strict subset of live: ledger missing 2 published names (AI Developer Stack Bundle; Custom LINE Sticker Set). Monday 12/28 tracker run rebuilds from live and reconciles. Drafts = 3 confirmed live (user pending item stands).",
-  "implication": "user pending item \"publish 3 Gumroad drafts\" CONFIRMED still 3 drafts live; ledger missing 2 published product names (auto-reconciles Monday)."
+  "divergence": "Round-73 first probe undercounted (10 unique) because it paginated with page= which Gumroad ignores; corrected page_key probe = 24 unique (21 published / 3 drafts), 0 sales. Ledger 22-name list vs live: published set MATCHES (21); ledger missing 2 DRAFT names only (Custom LINE Sticker Set $79, AI Developer Stack Bundle $79) - rounds 74-88 notes wrongly called them published (round-90 correction). Monday 12/28 tracker run rebuilds from live and reconciles. Drafts = 3 confirmed live.",
+  "implication": "user pending item \"publish 3 Gumroad drafts\" confirmed: Custom LINE Sticker Set $79 / Cowork Pro $59 / AI Developer Stack Bundle $79. Ledger gap = 2 draft names (cosmetic; Monday reconcile)."
  }
 }
