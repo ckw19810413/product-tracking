@@ -15,7 +15,7 @@
 
 Two things happened while we weren't looking.
 
-**First: the sticker shelf hit 95 sets on sale.** One hundred and four sets submitted since the studio started; ninety-five of them are live on the LINE Creators shop right now — Polar Bear Shoushou, Mochi Shiba, Deadpan Office Capybara, Grumpy Little Frog, Whale Paopao, and a growing cast of small animals with opinions about work. Every set is original characters, hand-curated, checked against LINE's guidelines, and free to add as a friend.
+**First: the sticker shelf hit 95 sets on sale.** One hundred and two sets submitted since the studio started; ninety-five of them are live on the LINE Creators shop right now — Polar Bear Shoushou, Mochi Shiba, Deadpan Office Capybara, Grumpy Little Frog, Whale Paopao, and a growing cast of small animals with opinions about work. Every set is original characters, hand-curated, checked against LINE's guidelines, and free to add as a friend.
 
 If you've been meaning to support a small sticker shop instead of the big ones: this is the week. Browse the whole shelf here —
 👉 https://store.line.me/stickershop/author/6564520
@@ -31,7 +31,7 @@ Deliverable: a validated multi-agent workflow wired into your stack (up to 4 too
 
 Details and the deposit path (after a short agreement): 👉 https://slashmaster6.gumroad.com/l/b2b-ai-implementation
 
-**What ships before CNY:** the 2027 Lunar New Year pack (Polar Bear Shoushou, 喜气拜年 theme) submits to LINE on 12/31. If it clears review on the usual timeline, it lands on the shelf in mid-January — in time for the holiday. We'll post again when it's live.
+**What ships before CNY:** the 2027 Lunar New Year pack (Polar Bear Shoushou, 喜氣拜年 theme) submits to LINE on 12/31. If it clears review on the usual timeline, it lands on the shelf in late January (the Year-of-the-Goat campaign listing window opens 01/26) — in time for the holiday on Feb 6. We'll post again when it's live.
 
 That's the dispatch. Small catalog, fixed prices, no hype. See you on the shelf.
 
