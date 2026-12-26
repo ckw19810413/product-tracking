@@ -37,7 +37,7 @@ _12/26 更新：clip 觀看已改为实测值 245（YouTube API），不再是�
 | 12/01 | 朋友說好累？無尾熊拍拍秒療癒 | 11 |
 | **合計** | **7 支** | **245** |
 
-**关键发现：D1 排程（clip-posting-queue.md 的 24 支喜氣拜年 clips，11/29–12/04 雙發 TikTok+Shorts）从未 post 到 YouTube** — 任何频道都无标题匹配。即：kill criterion 的「clip 產線」實際只跑过 7 支 ad-hoc 片段（3 週、245 views），排程引擎从未启动。
+**关键发现：D1 排程（marketing-assets/clip-posting-queue.md（24 支 mp4 在 forgejo line-animated-sticker-pipeline/build/xiuxiu_newyear/videos/clips/，已驗證存在）的 24 支喜氣拜年 clips，11/29–12/04 雙發 TikTok+Shorts）从未 post 到 YouTube** — 任何频道都无标题匹配。即：kill criterion 的「clip 產線」實際只跑过 7 支 ad-hoc 片段（3 週、245 views），排程引擎从未启动。
 
 ## 數據誠實度備註（解讀前必读）
 
