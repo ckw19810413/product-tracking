@@ -1488,7 +1488,20 @@
   "as_of": "2026-12-26T09:56:00+08:00",
   "catalog_note": "total 107 / ready_for_sale 95 / in_review_1 4 / in_review_3 0 / waiting_for_review 2 / waiting_for_approve 0 / rejected 1 / editing 5 (12/26 09:56 sweep; includes 3 CNY 2027 drafts editing: 50660670 superseded / 50660790 animated+campaign841 / 50660818 static+campaign841)",
   "ledger_note": "12/05 ledger backfill: add 49761959 (Mochi Shiba Vol. 3, submitted 12/04 14:16+08) and 49778299 (Capybara Blue Tie Daily, submitted 12/05 00:19+08), both submitted_for_review via local ComfyUI :8188 before legacy container stop; 27->29 sets tracked. 12/05 08:48+08 idx-2 felt-tabby-cat preflight exit 3 root cause: unet/flux1-dev-fp8.safetensors is a 29-byte HF 401 placeholder -> wool_felt_macro temporarily flipped to flux-schnell/8 in styles.json (commit ac4dd94); felt-tabby resubmit in progress via h3 :8189.",
-  "last_updated": "2026-12-26"
+  "last_updated": "2026-12-26",
+  "public_shop_crosscheck_2026-12-26": {
+   "method": "GET store.line.me/stickershop/author/6564520?page=1..3 (browser UA); distinct product/NNN ids per page",
+   "pages": [
+    36,
+    36,
+    24
+   ],
+   "overlap": 0,
+   "union_distinct_ids": 96,
+   "api_on_sale": 95,
+   "delta": 1,
+   "note": "Public shop visibility corroborated (96 ids across 3 pages, zero overlap) vs API ready_for_sale 95. Delta 1 unexplained - grid may include a non-sticker item (emoji/theme) or a status mismatch; not chased (cosmetic). Shop title: Massor LINE stickers & emoji; HTTP 200 all pages."
+  }
  },
  "line_earnings": {
   "last_probed_at_utc": "2026-12-26T01:44:00Z",
