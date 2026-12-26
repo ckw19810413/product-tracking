@@ -13,6 +13,7 @@
 > 公開商店連結：`https://store.line.me/stickershop/author/6564520`（頁標題「Massor LINE stickers & emoji」）。
 >
 > 發送後 SOP：任何回覆 → [b2b-cny-proposal.md](./b2b-cny-proposal.md) §4（`data/revenue.json` 加 `b2b_commissions`、週報 B2B 段記錄）。
+> （12/26 註：`weekly-revenue-track.py` 不会自動生成 B2B／LINE 段 — 週報的 B2B 段與 LINE 檔期摘要由 session 於每週一週報產出後手動 appended；`b2b_commissions` scaffold 已存在 `data/revenue.json`。）
 > 1 月仍未回覆 → 記 `no_reply_kaigong_closed`，名單轉 prospect-list 的 11 家新落點搜索法。
 
 ---
