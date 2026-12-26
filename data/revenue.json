@@ -1586,5 +1586,11 @@
    }
   ],
   "note": "12/26 round 66 盤點封閉：帳號產品線＝貼圖（95 上架）＋emoji（1 上架＋1 審查）＋theme（1 審查，未上架）。material/item 端點 404、sticker/theme 400 → 無其他产品线。theme per-set 銷售同缺口無法量測。status 監控列於 12/27 runbook。"
+ },
+ "product_line_revenue_split": {
+  "state": "unmeasurable",
+  "probed_at": "2026-12-26T10:37+08:00",
+  "evidence": "revenue_share_history＝404 row_count 0（此 seller 無 payout rows）；revenue_share_page＝僅期間總額（sale_period/revenue_share_jpy/withholding/threshold，無 per-product rows）；emoji/theme detail 端點皆 404（round 65/66）。",
+  "implication": "各產品線（貼圖/emoji/theme）銷售拆分無法經 API 量測；僅能監控總額與各線 status。任何 per-line 收入陳述皆屬推測，文書不得引用。"
  }
 }
