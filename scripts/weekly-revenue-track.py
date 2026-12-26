@@ -429,6 +429,13 @@ def push_repo(repo_dir, msg):
 def main():
     print("🚀 Weekly Digital Product Revenue Tracker")
     print(f"📅 Week: {WEEK}, Date: {DATE}")
+    # Overwrite guard (12/26): reports/weekly-<WEEK>.md may carry manual B2B/LINE
+    # appends per the restart-queue SOP. Refuse to clobber before any fetch/write/push.
+    early_report = os.path.join(TRACKING_DIR, "reports", f"weekly-{WEEK}.md")
+    if os.path.exists(early_report) and "--force" not in sys.argv:
+        print(f"REFUSING to overwrite existing {os.path.basename(early_report)}: manual B2B/LINE appends live there. "
+              f"Re-append them first, or re-run with --force deliberately.", file=sys.stderr)
+        sys.exit(2)
 
     try:
         data = fetch_all_data()

@@ -52,3 +52,4 @@
 - sweep 計數契約：kill-precheck 讀 `status=="live"`；probe entry 保持 additive。
 - 历史文件（b2b-prospect-list.md、b2b-outreach-queue.md、b2b-chase-1206.md）帶 superseded banner；勿從中複製數值。
 - `scripts/kill-precheck.py` 預設**拒絕覆寫**既有報告（--force 才可；12/26 實測 exit 2、brief hash 不變）— 12-27 brief 含手併內容，重產前須先 re-merge。
+- `scripts/weekly-revenue-track.py` 同護欄（guard 在 fetch/write/push 之前；12/26 實測 exit 2、W52 與 gumroad-data hash 不變）— 週一手動 append 的 B2B／LINE 段不会被重跑吃掉；--force 才覆寫。
