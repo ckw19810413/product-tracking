@@ -44,3 +44,16 @@ leads, not send-ready — the Jan 5–15 session verifies first, sends second.
   搜尋頁/地圖類公開資訊；貼圖店 absence 用 LINE STORE 搜尋）。
 - 首發觸達：2027/01/05–15，與 restart 五件同窗但不同收件人；開工主題與 kaigong 檔期呼應。
 - 回無進展：單件跟進一次（+7 天），無回則移入 dormant，不重複打擾。
+## Endpoint feasibility notes (probed 2026-12-26, round 11)
+
+Gate (2)（LINE STORE 無貼圖店）cannot be automated with server-side fetches — do NOT retry:
+- `html.duckduckgo.com/html/?q=site:store.line.me ...` → HTTP 202 bot CAPTCHA challenge.
+- `store.line.me/search/sticker?keyword=...` → HTTP 400 "This page doesn't exist"（web store
+  has no search route; sticker search is LINE-app-only).
+Gate (1)（OA 存在性）and gate (3)（聯絡路由）remain automatable per-brand via the brand's own
+website fetch (footer/Contact 頁), but front-loading them without gate (2) adds little — a
+brand that already sells stickers kills the commission pitch regardless.
+
+**Jan 4 session plan**: run gate (2) in a browser session or ask the user to spot-check the
+5 end-client names in the LINE app store search (5 minutes); gates (1)+(3) via brand-site
+fetches in the same session. Do not send to any name failing gate (2).
