@@ -9,7 +9,7 @@
 > **IP 衛生（12/26 sweep 現值，替換舊隊列的 12/22 數值）**：只說
 > 「102 組已提交、95 組銷售中（12/26 盤點：目錄 107 條含 5 編輯中）、CNY 2027 包已入 LINE 審查 pipeline（羊年賀歲特輯活動 participating）」；
 > 不引用銷量（目前 0 件可測）。修正：[b2b-prospect-list.md](./b2b-prospect-list.md) 的「已在 Love Days 特輯（campaign 824）」
-> 為過時敘述 — 824 已關閉且我們未曾加入；正確敘述为上方 CNY 特輯句。
+> 為過時敘述 — 824 已關閉且我們未曾加入；正確敘述為上方 CNY 特輯句。
 > 公開商店連結：`https://store.line.me/stickershop/author/6564520`（頁標題「Massor LINE stickers & emoji」）。
 >
 > 發送後 SOP：任何回覆 → [b2b-cny-proposal.md](./b2b-cny-proposal.md) §4（`data/revenue.json` 加 `b2b_commissions`、週報 B2B 段記錄）。

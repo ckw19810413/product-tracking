@@ -19,7 +19,7 @@ leads, not send-ready — the Jan 5–15 session verifies first, sends second.
 | 夏帕義大利麵 | 餐飲（義式麵） | 2026-10 睿鼎數位（12CM）導入 OA 會員系統 | 品牌角色貼圖（餐飲主題） | ⚠ 經 12CM 生態；12CM no_reply → 僅當 12CM 線復活時經其轉介，否則跳過 |
 | 鵬福有限公司（大鵬灣） | 觀光（屏東大鵬灣） | OA Plus 票券助手 + LAP；好友成長案例 | 在地 IP 聯名（大鵬灣地景角色包） | OA 訊息 / 電話 |
 | 奇步應用有限公司（彰化旅行+） | 區域觀光平台（彰化） | 布丁地圖連結在地產業、為店家創造營收 | 區域 IP 聯名（彰化/布丁主題，C 通道同型） | OA 訊息 / 官網 |
-| Cancell | 銀髮照護 | 科技照護 + LINE 串聯醫護 | 低_fit（照護產業保守）；僅當其会员经营需求明確時跟進 | OA 訊息 |
+| Cancell | 銀髮照護 | 科技照護 + LINE 串聯醫護 | 低_fit（照護產業保守）；僅當其會員經營需求明確時跟進 | OA 訊息 |
 
 ## Reseller channel (leverage track — separate from direct commissions)
 
