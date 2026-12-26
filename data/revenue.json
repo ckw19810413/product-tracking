@@ -1551,8 +1551,8 @@
   "added": "2026-12-26"
  },
  "products_meta": {
-  "comment": "SPLIT-BRAIN GUARD (added 2026-12-26 round 22): 'products' below = PRE-PUBLICATION pipeline only (6 concepts, status pending is correct). The PUBLISHED Gumroad catalog (22 products, sales/revenue, source of truth) lives in data/gumroad-data.json, refreshed 2026-12-26 (sales_count 0, revenue 0). Do NOT read 'products' statuses as the whole portfolio; cross-check gumroad-data.json for published state.",
-  "as_of": "2026-12-26T09:57:00+08:00"
+  "comment": "SPLIT-BRAIN GUARD (added 2026-12-26 round 22): 'products' below = PRE-PUBLICATION pipeline only (6 concepts, status pending is correct). The PUBLISHED Gumroad catalog lives in data/gumroad-data.json (sales_count 0, revenue 0, refreshed 2026-12-26). Live probe 12/26 (page_key pagination): 24 unique products = 21 published + 3 drafts; the ledger's 22-name product list is a strict subset missing 2 published names (reconciles on Monday 12/28 tracker run). Counts cited in docs must use the live probe figures, not 22. Do NOT read 'products' statuses as the whole portfolio; cross-check gumroad-data.json for published state.",
+  "as_of": "2026-12-26T10:47:00+08:00"
  },
  "line_emoji_sets": {
   "probed_at": "2026-12-26T10:33+08:00",
