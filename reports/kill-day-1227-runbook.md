@@ -18,12 +18,12 @@
 ## 3. 向用戶呈現 verdict 材料（本 session 回訊格式）
 
 1. sweep 結果一行摘要（目錄計數＋status 變動＋probe exit）。
-2. 三選項重述＋各自動後件（a＝主線繼續；b＝低預期 add-on，+4,755 views/14d ≈17× 诚实預期、1/10 re-check；c＝kill 貼圖線轉 B2B）。
-3. 用户 pending 提醒：credential 輪換（STATUS 安全旗標）、Gumroad dashboard 拜訪、Ko-fi 可見性、Gumroad 3 草稿 publishing。
+2. 三選項重述＋各自動後件（a＝主線繼續；b＝低預期 add-on，+4,755 views/14d ≈17× 誠實預期、1/10 re-check；c＝kill 貼圖線轉 B2B）。
+3. 用戶 pending 提醒：credential 輪換（STATUS 安全旗標）、Gumroad dashboard 拜訪、Ko-fi 可見性、Gumroad 3 草稿 publishing。
 4. 請用戶給決定（a/b/c）；決定前**不**動 clip 產線或 B2B send window。
 
 ## 4. 決定後接續
 
 - (a)/(a+b)：12/28 週報 W53 自動產出後手動 append B2B／LINE 段；1 月照 `reports/january-2027-execution-timeline.md`。
-- (b)：需用戶给 TikTok credentials 才能 post queue（24 clips 在 disk）；未給 credentials 前只记录不執行。
+- (b)：需用戶給 TikTok credentials 才能 post queue（24 clips 在 disk）；未給 credentials 前只記錄不執行。
 - (c)：LINE 生產列作廢（CNY 上架檢查、kaigong 提交停）；B2B 列照 timeline 不變；更新 STATUS.md＋timeline 標記作廢範圍。

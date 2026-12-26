@@ -42,6 +42,7 @@
 - B2B checkout hook：`marketing-assets/b2b-sprint-scope-and-delivery-contract.{md,pdf}`＋`b2b-gumroad-page-copy.md`
 - 能力表（附件）：`marketing-assets/b2b-studio-capability-sheet.{html,pdf}`
 - Kill-day：`reports/kill-precheck-2026-12-27.md`（agent）＋`kill-decision-card-2026-12-27.md`（用戶）
+- 12/27 處理手冊：`reports/kill-day-1227-runbook.md`（sweep 到達時照此執行；護欄整併）
 - 1 月時間軸整併：`reports/january-2027-execution-timeline.md`（所有 Jan gates 單一 chronological view）
 - measurement：`scripts/line-sweep-api.py`、`scripts/line-earnings-probe.py`、`scripts/weekly-revenue-track.py`（週一 10:00）
 - ledger：`data/revenue.json`（含 `b2b_commissions` scaffold＋`products_meta` split-brain guard）
