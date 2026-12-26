@@ -71,7 +71,7 @@ _12/26 更新：clip 觀看已改為實測值 245（YouTube API），不再是�
 ## Next actions
 
 - [ ] 用戶：12/27 選 (a)/(b)/(c) 或混合；若曾手動 post D1 clips 至 TikTok，回報累計觀看（≥4,755 → 改判 NOT TRIGGERED）
-- [ ] 用戶：Gumroad dashboard 貼 B2B rich content＋附 scope PDF（`b2b-gumroad-page-copy.md`；兩產品已上架 live 12/26 驗證 URL 200）+ 3 個草稿 publishing；Custom LINE Sticker Set 已上架（live probe published=True）
+- [ ] 用戶：Gumroad dashboard 貼 B2B rich content＋附 scope PDF（`b2b-gumroad-page-copy.md`；兩產品已上架 live 12/26 驗證 URL 200）+ 3 個草稿 publishing（live 12/26  named：Custom LINE Sticker Set $79／Cowork Pro $59／AI Developer Stack Bundle $79；Custom LINE Sticker Set 為草稿非已上架 — round 88 誤記更正）
 - [ ] 用戶：LINE Creator 後台「收入」頁截圖/匯出（LINE 收入能見度的唯一可靠路徑；v2 API 缺口非 auth 問題，重登無效）
 - [ ] 12/27 當日如有新數據重跑 `python3 scripts/kill-precheck.py --date 2026-12-27`（clip-views 已於 12/26 更新為實測 245）
 - [ ] CNY-2027 Stage 2 QC（12/28–30 窗口；procedural zip 已驗證）→ Stage 3 提交 12/31 HARD（cookie 需先重登，file 已 ~3 天）
