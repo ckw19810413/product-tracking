@@ -14,15 +14,17 @@
 
 ## 三個選項
 
-- **(a) B2B pivot（建議）**：貼圖線維持現狀（CNY 包 12/31 submit、目錄長尾續積），主力資源改投 B2B sprint/委託外發（1 月窗口、send kit 已全 drafted）。
+> **Agent 建議（與 agent 版 brief 一致）：(a) 為主 + (b) 降規為「低期望實驗」——(b) 是 add-on 不是替代品；選 (a) 不等於放棄 (b)。**
+
+- **(a) B2B pivot（建議主軸）**：貼圖線維持現狀（CNY 包 12/31 submit、目錄長尾續積），主力資源改投 B2B sprint/委託外發（1 月窗口、send kit 已全 drafted）。
   需要用戶：1/4 前驗證 prospect gates、1/5–15 發送、Gumroad 草稿 publishing、Ko-fi 公開性確認。
-  預期：唯一有 $10k/mo 單位經濟的線（US$2,500/sprint ×N + NT$18k/包委託）。
-- **(b) Clip sprint（低預期）**：post D1 24-clip queue 至 TikTok/Shorts 衝 5,000 views 門檻。
-  需要用戶：TikTok credentials 或手動 post（host 無 credentials）。
-  預期：245→5,000 無保證；即使达标也只解 kill 門檻、不直接產收。
-- **(c) Kill 貼圖線**：停目錄擴張（kaigong 包不產、CNY 不 submit），資源全歸 B2B/其他。
+  預期：唯一有 $10k/mo 單位經濟的線（US$2,500/sprint ×N + NT$18k/包委託）；no-regret（任何情況下都要補完）。
+- **(b) Clip sprint（低期望實驗，add-on）**：手動 post D1 24-clip queue 至 TikTok/Shorts 衝 5,000 views 門檻，1/10 重檢。
+  需要用戶：TikTok credentials 或手動 post（host 無 upload scope/TikTok creds，無法自動化）。
+  預期：**誠實期望值低** — 需 +4,755 views/14 天（當前速率 ~17x），除非病毒式傳播或加付費推廣；即使達標也只解 kill 門檻、不直接產收。
+- **(c) Kill 貼圖線**：停 clip-driven growth 投入與目錄擴張（kaigong 包不產、CNY 不 submit）；目錄被動續收；資源全歸 B2B/其他。
   需要用戶：明確口頭確認；CNY 12/31 submit 作廢（runbook 作廢標記已預埋）。
-  預期：放棄目錄長尾復利（現 ~NT$152/mo 且隨特輯檔期波動）。
+  預期：放棄目錄長尾復利（現 ~NT$152/mo 且隨特輯檔期波動）；12/26 實測（產線从未真正跑過）讓此選項的事實基礎更堅實。
 
 ## 無論選什麼都要做的事（與決定無關）
 

@@ -9,6 +9,8 @@ _12/26 更新：clip 觀看已改为实测值 245（YouTube API），不再是�
 - Pre-check trigger (12/04): 累計 clip 觀看 <5,000 → 提前復評（12/07 已發 EARLY RE-EVAL，見 reports/kill-precheck-2026-12-07.md）
 - 本報告 12/25 12:45+08 預製（exit 1）；**12/26 09:4x 以 YouTube API 實測數據重跑（exit 1，TRIGGERED）**
 
+> 用戶決策卡（2 分鐘版，選項與建議一致）：`reports/kill-decision-card-2026-12-27.md`
+
 ## Data table
 
 | 指標 | 數值 | 來源 |
