@@ -25,6 +25,7 @@ Usage:
   python3 scripts/line-earnings-probe.py [--max-pages N]
 """
 import json
+import re
 import os
 import sys
 import time
@@ -71,6 +72,14 @@ def is_session_dead(body: str, content_type: str) -> bool:
     if "text/html" in (content_type or "").lower() or low.startswith("<!doctype") or low.startswith("<html"):
         return True
     return False
+
+
+def _looks_like_login_page(body: str) -> bool:
+    """Login-form signature for HTML bodies. Unlike is_session_dead() this is
+    safe for pages that are legitimately HTML on a live session (e.g. the
+    server-rendered /payment_request/ page)."""
+    low = (body or "").lower()
+    return "<form" in low and ("password" in low or "login" in low)
 
 
 def fetch(url: str, cookie_header: str, timeout: int = 20):
@@ -129,6 +138,60 @@ def probe_history(url_base: str, cookie_header: str, max_pages: int):
         if len(items) == 0:
             break
     return {"state": "ok", "rows": rows}
+
+
+def probe_revenue_share_page(cookie_header: str):
+    """Scrape the server-rendered /payment_request/ page for revenue-share figures.
+
+    The v2 payout-history endpoints 404 on this seller until a payout request
+    exists, but the page itself server-renders the current sale period's
+    revenue share (verified 2026-12-26: Nov 2026 share JPY 738, tax JPY 150,
+    payout-request threshold JPY 1,000). Pure urllib + cookie header, no
+    browser. Additive endpoint entry: never affects the liveness/status
+    contract or kill-precheck's sales-count input."""
+    url = f"{BASE}/payment_request/"
+    try:
+        code, ctype, body = fetch(url, cookie_header)
+    except urllib.error.HTTPError as e:
+        if _looks_like_login_page(getattr(e, "body", "") or ""):
+            return {"url": url, "state": "session_dead", "http": e.code}
+        return {"url": url, "state": "error", "http": e.code,
+                "note": f"page fetch failed: {e.reason}"}
+    except Exception as e:  # defensive: never abort the whole sweep
+        return {"url": url, "state": "error", "note": f"{type(e).__name__}: {e}"}
+
+    # The page server-renders labels and values in separate table cells; strip
+    # tags so label/value pairs become whitespace-adjacent (mirrors innerText).
+    text = re.sub(r"<[^>]+>", " ", body)
+
+    def num(pat):
+        m = re.search(pat, text)
+        return int(m.group(1).replace(",", "")) if m else None
+
+    period = re.search(r'Sale Period\s*([0-9]{4}\.[0-9.]+\s*-\s*[0-9.]+)', text)
+    share = num(r'Revenue Share\s*JPY(?:&nbsp;?)?\s*([\d,]+)')
+    tax = num(r'Withholding Tax\s*(?:\([^)]*\))?\s*JPY(?:&nbsp;?)?\s*([\d,]+)')
+    threshold = num(r'exceeds JPY(?:&nbsp;?)?\s*([\d,]+)')
+    if share is None:
+        # This page is legitimately HTML on a live session (unlike the JSON
+        # API endpoints), so is_session_dead() must not be applied here;
+        # detect an expired session by login-form markers instead.
+        if _looks_like_login_page(body):
+            return {"url": url, "state": "session_dead", "http": code,
+                    "note": "login form served — re-login at http://localhost:6868/line-login.html"}
+        return {"url": url, "state": "not_present", "http": code,
+                "note": "page rendered but no revenue-share block (no sale period yet?)"}
+    return {
+        "url": url,
+        "state": "measured",
+        "sale_period": period.group(1).strip() if period else None,
+        "revenue_share_jpy": share,
+        "withholding_tax_jpy": tax,
+        "payment_request_threshold_jpy": threshold,
+        "note": ("server-rendered page; each sale period closes ~10th of the "
+                 "following month; payout request only once a period's share "
+                 "exceeds the threshold"),
+    }
 
 
 def liveness_check(cookie_header: str):
@@ -271,6 +334,17 @@ def main():
                 "url": url, "state": "error",
                 "note": f"unhandled {type(e).__name__}: {e}",
             }
+
+    # Additive: server-rendered revenue-share page. The v2 payout-history
+    # family 404s until a payout request exists, but the page carries the
+    # measured per-period revenue share; recorded as its own endpoint entry
+    # so kill-precheck's status/sales-count contract stays untouched.
+    try:
+        record["endpoints"]["revenue_share_page"] = probe_revenue_share_page(cookie_header)
+    except Exception as e:  # defensive
+        record["endpoints"]["revenue_share_page"] = {
+            "state": "error", "note": f"unhandled {type(e).__name__}: {e}",
+        }
 
     # Decide the run status from the independent liveness check.
     if alive is False:

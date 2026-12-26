@@ -1,5 +1,5 @@
 {
-  "probed_at_utc": "2026-12-26T01:07:15.424139+00:00",
+  "probed_at_utc": "2026-12-26T01:41:27.512337+00:00",
   "seller_token": "W92XqLPqBOQfJ2Ro",
   "cookie_file_mtime_utc": "2026-12-26T00:53:29.438348+00:00",
   "cookie_count": 16,
@@ -39,16 +39,25 @@
       "state": "ok",
       "payload": {
         "seller": {
+          "has_failed_request": false,
           "current_account": {
-            "fullname": "張凱為",
+            "paypal_email": "slashman413@gmail.com",
             "mode": "paypal",
-            "paypal_email": "slashman413@gmail.com"
-          },
-          "has_failed_request": false
+            "fullname": "張凱為"
+          }
         }
       }
+    },
+    "revenue_share_page": {
+      "url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/payment_request/",
+      "state": "measured",
+      "sale_period": "2026.11.01-2026.11.30",
+      "revenue_share_jpy": 738,
+      "withholding_tax_jpy": 150,
+      "payment_request_threshold_jpy": 1000,
+      "note": "server-rendered page; each sale period closes ~10th of the following month; payout request only once a period's share exceeds the threshold"
     }
   },
-  "cookie_age_hours": 0.23,
+  "cookie_age_hours": 0.8,
   "session_alive": true
 }

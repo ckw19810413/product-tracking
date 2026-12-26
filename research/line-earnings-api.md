@@ -92,3 +92,31 @@ Exit 0 ingested / 2 bad input / 3 probe record not live (re-login + re-probe fir
 - Copy claims only "71 組在架、64 組銷售中、LINE 特輯參與"（12/01 sweep 71 sets / 64 ready_for_sale）.
   實測 sales 並非全 0：最後 live 讀取（11/30 13:34+08）MTD ¥723 ≈ NT$149（見 `data/line-revenue-snapshot-2026-11-30.json`），可引用。
 - JPY payout threshold > ¥1,000, ~90-day settlement lag, TW net ≈ 35% pre-tax.
+
+## Server-rendered revenue page (discovered 2026-12-26, round 6)
+
+The v2 payout-history family (`/api/v2/payment_request*`) 404s on this seller until a payout
+request exists — that is a *payout* gap, not a *sales* gap. The dashboard page
+`https://creator.line.me/my/<SELLER>/payment_request/` server-renders the current sale
+period's figures in plain HTML (no JS needed; plain urllib + cookie header suffices):
+
+- `Sale Period  2026.11.01-2026.11.30`
+- `Revenue Share  JPY 738`
+- `Withholding Tax (20.42%)  JPY 150`
+- payout-request threshold: "revenue share exceeds JPY 1,000"; transfers within 90 days
+- each sale period closes ~10th of the following month ("total sales calculated between
+  the first and tenth of each month, Japan time")
+
+Integration (line-earnings-probe.py, 2026-12-26): `probe_revenue_share_page()` strips HTML
+tags (`re.sub(r'<[^>]+>', ' ', body)`) so label/value pairs become whitespace-adjacent —
+raw markup puts them in separate table cells (`Revenue Share</td><td>JPY&nbsp;738`), and
+entities arrive as `&nbsp`/`&nbsp;` variants (regex allows both). Recorded as additive
+endpoint entry `endpoints.revenue_share_page` (state measured/not_present/session_dead/
+error); top-level `status` and liveness contract unchanged, kill-precheck sales-count
+input untouched. Session-dead detection on this page uses login-form markers
+(`_looks_like_login_page`), NOT `is_session_dead()` — the page is legitimately HTML on a
+live session.
+
+Measured 2026-12-26: Nov 2026 period share JPY 738 / tax 150 / threshold 1,000 (not met).
+Cross-check: JPY 738 ≈ NT$152–156 vs the one-off 11/30 dashboard read of cumulative
+NT$149.46 — consistent. December 2026 period computes ~2027/01/01–10; re-probe then.

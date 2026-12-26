@@ -16,8 +16,10 @@ _12/26 更新：clip 觀看已改为实测值 245（YouTube API），不再是�
 | 累計 clip 觀看 | **245**（實測，as of 2026-12-26） | data/clip-views.json（YouTube Data API，4 個频道全 scanned） |
 | ├ YouTube Shorts | 245（7 支貼圖promo片段 @ AI 007 频道） | 見下方實測明細 |
 | └ TikTok | **無法測量**（host 無 TikTok credentials） | 若用戶曾手動 post D1 queue 至 TikTok，回報數字可改判 |
-| Gumroad 銷售 | 0 筆 / $0.00（as of 12/21） | data/gumroad-data.json |
-| LINE 銷售 | 無法測量（API 缺口，非 session 問題） | data/line-earnings.json（status: ok） |
+| Gumroad 銷售 | 0 筆 / $0.00（as of 12/26，ledger 当日刷新；22 上架/3 草稿） | data/gumroad-data.json |
+| LINE 營收分潤 | **JPY 738**（2026-11 檔期，12/26 實測；預扣 150；請款門檻 JPY 1,000 未達→無法請款） | data/line-earnings.json `endpoints.revenue_share_page`（server-rendered page probe，12/26 新增） |
+| ├ 交叉驗證 | JPY 738 ≈ NT$152–156，與 11/30 dashboard 手讀累計 NT$149.46 吻合 | 兩獨立來源 |
+| └ 12 月檔期 | 約 2027/01/01–10 結算；kill-day 僅能用 11 月實測值 | 同 probe，下月自動刷新 |
 | 總銷售 | 0 筆（帳冊可測部分） | 加總 |
 | 距 4 週全檢 | 28 / 28 天 | launch 11/29 |
 
