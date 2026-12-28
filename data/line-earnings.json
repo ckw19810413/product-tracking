@@ -1,5 +1,5 @@
 {
-  "probed_at_utc": "2026-12-27T01:03:09.367558+00:00",
+  "probed_at_utc": "2026-12-28T01:00:48.391784+00:00",
   "seller_token": "W92XqLPqBOQfJ2Ro",
   "cookie_file_mtime_utc": "2026-12-26T13:06:55.120266+00:00",
   "cookie_count": 19,
@@ -42,8 +42,8 @@
           "has_failed_request": false,
           "current_account": {
             "fullname": "張凱為",
-            "mode": "paypal",
-            "paypal_email": "slashman413@gmail.com"
+            "paypal_email": "slashman413@gmail.com",
+            "mode": "paypal"
           }
         }
       }
@@ -58,6 +58,6 @@
       "note": "server-rendered page; each sale period closes ~10th of the following month; payout request only once a period's share exceeds the threshold"
     }
   },
-  "cookie_age_hours": 11.94,
+  "cookie_age_hours": 35.9,
   "session_alive": true
 }
