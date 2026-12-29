@@ -499,7 +499,7 @@
    "submitted_at": "2026-12-01T11:43:17+08:00",
    "sales_count": 0,
    "revenue_jpy": 0,
-   "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-20261201-1134, submitted_for_review); status pending a live sweep to confirm in_review/on_sale; 2026-12-20: pending -> in_review_1; 12/20: in_review_1 x8 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set); 12/21: in_review_1 x9 consecutive sweeps; 12/22: in_review_1 x10 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set) | 12/23 sweep: in_review_1 x11 consecutive; D5 lapsed per STATUS-2026-12-23.md — notes-only, no re-upload; watch-and-act | 12/24 sweep: in_review_1 x12 consecutive sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/25 sweep: in_review_1 x13 consecutive sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/27 sweep: in_review_1 x15 consecutive observed sweeps (x13 as of 12/25 note; 12/26 x14 unnoted); recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/28 sweep: in_review_1 x16 consecutive observed sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol",
+   "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-20261201-1134, submitted_for_review); status pending a live sweep to confirm in_review/on_sale; 2026-12-20: pending -> in_review_1; 12/20: in_review_1 x8 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set); 12/21: in_review_1 x9 consecutive sweeps; 12/22: in_review_1 x10 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set) | 12/23 sweep: in_review_1 x11 consecutive; D5 lapsed per STATUS-2026-12-23.md — notes-only, no re-upload; watch-and-act | 12/24 sweep: in_review_1 x12 consecutive sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/25 sweep: in_review_1 x13 consecutive sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/27 sweep: in_review_1 x15 consecutive observed sweeps (x13 as of 12/25 note; 12/26 x14 unnoted); recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/28 sweep: in_review_1 x16 consecutive observed sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/29 sweep: in_review_1 x17 consecutive observed sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol",
    "sticker_type": "static",
    "last_swept": "2026-12-25"
   },
@@ -1505,6 +1505,18 @@
    "revenue_jpy": 0,
    "sticker_type": "static",
    "notes": "recorded at 12/27 09:00 sweep; present in api/v2/sticker since 12/26 sweep (editing) but previously unrecorded; CNY 2027 Red Envelope draft (primary lane static+campaign841 per DRAFT_UPLOAD.md)"
+  },
+  "line_set_50746208": {
+   "name_en": "Java Sparrow Jiumi: Lucky Goat Year",
+   "name": "Java Sparrow Jiumi: Lucky Goat Year",
+   "line_set_id": "50746208",
+   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/50746208",
+   "channel": "line_creators_tw",
+   "fx": "jpy",
+   "status": "waiting_for_review",
+   "sales_count": 0,
+   "revenue_jpy": 0,
+   "notes": "recorded at 12/29 09:00 sweep; NEW set vs ledger (submitted overnight 12/28->12/29); waiting_for_review; sticker_type not in sweep payload"
   }
  },
  "line_sticker_sets_meta": {
@@ -1651,5 +1663,5 @@
   },
   "use": "12/31 submit-day baseline: re-hash and compare; any change = investigate before submit"
  },
- "catalog_note": "total 104 / ready_for_sale 96 / in_review_1 4 / rejected 1 / editing 3 (12/28 09:00 sweep; 50606700 flipped waiting_for_review->ready_for_sale; CNY drafts editing: 50660670 superseded v1 / 50660818 static+campaign841; 50660790/50534832/50649944 removed from API overnight 12/26->12/27)"
+ "catalog_note": "total 105 / ready_for_sale 96 / in_review_1 4 / waiting_for_review 1 / rejected 1 / editing 3 (12/29 09:00 sweep; NEW 50746208 Java Sparrow Jiumi: Lucky Goat Year waiting_for_review; CNY drafts editing: 50660670 superseded v1 / 50660818 static+campaign841; 50660790/50534832/50649944 removed from API overnight 12/26->12/27)"
 }
