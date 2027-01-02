@@ -499,7 +499,7 @@
    "submitted_at": "2026-12-01T11:43:17+08:00",
    "sales_count": 0,
    "revenue_jpy": 0,
-   "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-20261201-1134, submitted_for_review); status pending a live sweep to confirm in_review/on_sale; 2026-12-20: pending -> in_review_1; 12/20: in_review_1 x8 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set); 12/21: in_review_1 x9 consecutive sweeps; 12/22: in_review_1 x10 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set) | 12/23 sweep: in_review_1 x11 consecutive; D5 lapsed per STATUS-2026-12-23.md — notes-only, no re-upload; watch-and-act | 12/24 sweep: in_review_1 x12 consecutive sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/25 sweep: in_review_1 x13 consecutive sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/27 sweep: in_review_1 x15 consecutive observed sweeps (x13 as of 12/25 note; 12/26 x14 unnoted); recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/28 sweep: in_review_1 x16 consecutive observed sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/29 sweep: in_review_1 x17 consecutive observed sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/30 sweep (re-run post re-login): in_review_1 x18 consecutive observed sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/31 sweep: in_review_1 x19 consecutive observed sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 01/01 sweep: in_review_1 x20 consecutive observed sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol",
+   "notes": "seeded 2026-12-05 from runs.jsonl (polar-bear-xiuxiu-nye-20261201-1134, submitted_for_review); status pending a live sweep to confirm in_review/on_sale; 2026-12-20: pending -> in_review_1; 12/20: in_review_1 x8 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set); 12/21: in_review_1 x9 consecutive sweeps; 12/22: in_review_1 x10 consecutive sweeps; NYE recovery upload held pending D5 (rc-5 duplicate-title vs this set) | 12/23 sweep: in_review_1 x11 consecutive; D5 lapsed per STATUS-2026-12-23.md — notes-only, no re-upload; watch-and-act | 12/24 sweep: in_review_1 x12 consecutive sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/25 sweep: in_review_1 x13 consecutive sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/27 sweep: in_review_1 x15 consecutive observed sweeps (x13 as of 12/25 note; 12/26 x14 unnoted); recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/28 sweep: in_review_1 x16 consecutive observed sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/29 sweep: in_review_1 x17 consecutive observed sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/30 sweep (re-run post re-login): in_review_1 x18 consecutive observed sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 12/31 sweep: in_review_1 x19 consecutive observed sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 01/01 sweep: in_review_1 x20 consecutive observed sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol | 01/02 sweep: in_review_1 x21 consecutive observed sweeps; recovery upload held (D5 lapsed); notes-only per lapse protocol",
    "sticker_type": "static",
    "last_swept": "2026-12-25"
   },
@@ -1553,6 +1553,18 @@
    "sales_count": 0,
    "revenue_jpy": 0,
    "notes": "recorded at 01/01 09:00 sweep; NEW set vs ledger; waiting_for_review"
+  },
+  "line_set_50884008": {
+   "name_en": "Hamster Yuanyuan: Goat Year Luck",
+   "name": "Hamster Yuanyuan: Goat Year Luck",
+   "line_set_id": "50884008",
+   "manage_url": "https://creator.line.me/my/W92XqLPqBOQfJ2Ro/sticker/50884008",
+   "channel": "line_creators_tw",
+   "fx": "jpy",
+   "status": "waiting_for_review",
+   "sales_count": 0,
+   "revenue_jpy": 0,
+   "notes": "recorded at 01/02 09:00 sweep; NEW set vs ledger; waiting_for_review"
   }
  },
  "line_sticker_sets_meta": {
@@ -1700,5 +1712,5 @@
   "use": "12/31 submit-day baseline: re-hash and compare; any change = investigate before submit",
   "qc_rehash_1231": "12/31 09:0x +08: statics 2134959B/83354e457e8c3409, dynamic 3113536B/da3431a52c2fe640, twin identical - all match baseline; submit = user action per DRAFT_UPLOAD.md (go-ahead pending)"
  },
- "catalog_note": "total 108 / ready_for_sale 99 / in_review_1 4 / waiting_for_review 2 / editing 2 / rejected 1 (01/01 09:00 sweep; NEW 50848171 waiting_for_review; 50789597 -> ready_for_sale; CNY primary 50660818 STILL editing as of 01/01 - 12/31 submit not executed, user decision needed)"
+ "catalog_note": "total 109 / ready_for_sale 99 / in_review_1 4 / waiting_for_review 3 / editing 2 / rejected 1 (01/02 09:00 sweep; NEW 50884008 waiting_for_review; no flips; CNY primary 50660818 STILL editing as of 01/02 - 12/31 submit not executed, user decision needed)"
 }
